@@ -40,6 +40,12 @@
     margin-right: auto;
   }
 
+  // Index pages list titles without underlines, deliberately: on the
+  // reading lists a title may or may not lead to a review.
+  .listing a.title {
+    text-decoration: none;
+  }
+
   .listing {
     min-width: 10rem;
   }
