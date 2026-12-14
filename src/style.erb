@@ -1,0 +1,172 @@
+---
+layout: page
+title: Style
+display_title: House style
+permalink: /style/
+sitemap: false
+---
+
+<p>Every element of this site's house style on one page, for this site and the apps that share it. Switch your system between light and dark mode to see both themes. Press <kbd>Tab</kbd> to see focus.</p>
+
+<section class="specimen" aria-labelledby="type">
+  <h2 id="type">Type</h2>
+  <p>Body text is the main reading size: 17px on a phone rising to 19px on a wide screen, at a line height of 1.6. Paragraphs are separated by space rather than indentation, and lines stop at about 70 characters.</p>
+  <p>A second paragraph shows the space between them. It contains a <a href="/">link to the home page</a>, some <strong>bold text</strong>, some <em>italic text</em> and a piece of <code>inline code</code>.</p>
+  <h3>A third-level heading</h3>
+  <p>Headings sit closer to the text they introduce than to the text before them, so each one clearly belongs to what follows.</p>
+  <h4>A fourth-level heading</h4>
+  <p>Fourth-level headings are bold at body size.</p>
+</section>
+
+<section class="specimen" aria-labelledby="lists">
+  <h2 id="lists">Lists, quotes and rules</h2>
+  <p>A bulleted list:</p>
+  <ul>
+    <li>introduced by a line ending in a colon</li>
+    <li>with items starting in lowercase</li>
+    <li>and long enough that this item wraps onto a second line on a phone, to show the hanging indent</li>
+  </ul>
+  <ol>
+    <li>Numbered lists hold steps in order.</li>
+    <li>Each item is a full sentence.</li>
+  </ol>
+  <blockquote>
+    <p>A quotation, set off by a rule rather than italics, so long quotes stay easy to read.</p>
+  </blockquote>
+  <hr>
+  <p>The short heavy rule above separates sections within a page.</p>
+</section>
+
+<section class="specimen" aria-labelledby="colour">
+  <h2 id="colour">Colour</h2>
+  <p>Colours are roles, not values. Each swatch shows its current value and its contrast against the page.</p>
+  <ul class="swatches">
+    <li><span class="swatch" style="background: var(--ink)"></span>Ink<br><span class="swatch-meta" data-contrast="--ink"></span></li>
+    <li><span class="swatch" style="background: var(--ink-2)"></span>Secondary ink<br><span class="swatch-meta" data-contrast="--ink-2"></span></li>
+    <li><span class="swatch" style="background: var(--paper)"></span>Paper<br><span class="swatch-meta" data-contrast="--paper --ink"></span></li>
+    <li><span class="swatch" style="background: var(--paper-2)"></span>Secondary paper<br><span class="swatch-meta" data-contrast="--paper-2 --ink"></span></li>
+    <li><span class="swatch" style="background: var(--accent)"></span>Accent<br><span class="swatch-meta" data-contrast="--accent"></span></li>
+    <li><span class="swatch" style="background: var(--rule-faint)"></span>Faint rule<br><span class="swatch-meta" data-contrast="--rule-faint"></span></li>
+    <li><span class="swatch" style="background: var(--error)"></span>Error<br><span class="swatch-meta" data-contrast="--error"></span></li>
+    <li><span class="swatch" style="background: var(--success)"></span>Success<br><span class="swatch-meta" data-contrast="--success"></span></li>
+  </ul>
+  <p>The swatch for paper shows ink against paper, and secondary paper shows ink against secondary paper. The faint rule is decorative only and is expected to fail.</p>
+</section>
+
+<section class="specimen" aria-labelledby="spacing">
+  <h2 id="spacing">Spacing</h2>
+  <p>A small set of named steps on a 0.25rem base.</p>
+  <ul class="spacing-scale">
+    <li><span>s-1</span><span style="width: var(--s-1)"></span></li>
+    <li><span>s-2</span><span style="width: var(--s-2)"></span></li>
+    <li><span>s-3</span><span style="width: var(--s-3)"></span></li>
+    <li><span>s-4</span><span style="width: var(--s-4)"></span></li>
+    <li><span>s-5</span><span style="width: var(--s-5)"></span></li>
+    <li><span>s-6</span><span style="width: var(--s-6)"></span></li>
+    <li><span>s-7</span><span style="width: var(--s-7)"></span></li>
+    <li><span>s-8</span><span style="width: var(--s-8)"></span></li>
+    <li><span>s-9</span><span style="width: var(--s-9)"></span></li>
+  </ul>
+</section>
+
+<section class="specimen" aria-labelledby="actions">
+  <h2 id="actions">Buttons</h2>
+  <p>One primary action per view. Labels say what happens.</p>
+  <div class="button-group">
+    <button type="button" class="button button--primary">Save and continue</button>
+    <button type="button" class="button">Add another book</button>
+    <a href="/" class="button">Back to home</a>
+  </div>
+</section>
+
+<section class="specimen" aria-labelledby="forms">
+  <h2 id="forms">Forms and errors</h2>
+  <p>An example after a failed submission. The summary at the top links to each field with a problem.</p>
+  <div class="error-summary" role="alert">
+    <h2>There’s a problem with this form</h2>
+    <ul>
+      <li><a href="#rating">Enter a rating from 1 to 5</a></li>
+    </ul>
+  </div>
+  <form novalidate onsubmit="return false">
+    <div class="field">
+      <label class="label" for="book-title">Book title</label>
+      <input class="input" id="book-title" name="book-title" type="text" value="Wolf Hall" autocomplete="off">
+    </div>
+    <div class="field field--error">
+      <label class="label" for="rating">Rating</label>
+      <p class="hint" id="rating-hint">A whole number from 1 to 5</p>
+      <p class="error-message" id="rating-error">Enter a rating from 1 to 5</p>
+      <input class="input input--short" id="rating" name="rating" type="text" inputmode="numeric" value="7" aria-describedby="rating-hint rating-error">
+    </div>
+    <div class="field">
+      <label class="label" for="notes">Notes (optional)</label>
+      <textarea class="input" id="notes" name="notes" rows="3"></textarea>
+    </div>
+    <fieldset>
+      <legend>Format</legend>
+      <label class="choice"><input type="radio" name="format" value="book" checked> Book</label>
+      <label class="choice"><input type="radio" name="format" value="audiobook"> Audiobook</label>
+    </fieldset>
+    <p class="button-group"><button type="submit" class="button button--primary">Save review</button></p>
+  </form>
+</section>
+
+<section class="specimen" aria-labelledby="tables">
+  <h2 id="tables">Tables and status</h2>
+  <p>Numbers line up on the right. Only the state that needs attention is marked.</p>
+  <div class="table-wrap">
+    <table>
+      <caption class="visually-hidden">Reading progress</caption>
+      <thead>
+        <tr><th scope="col">Book</th><th scope="col" class="numeric">Pages</th><th scope="col" class="numeric">Read</th><th scope="col">Status</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Wolf Hall</td><td class="numeric">653</td><td class="numeric">653</td><td><span class="status">Finished</span></td></tr>
+        <tr><td>Bring Up the Bodies</td><td class="numeric">411</td><td class="numeric">212</td><td><span class="status">Reading</span></td></tr>
+        <tr><td>The Mirror and the Light</td><td class="numeric">883</td><td class="numeric">40</td><td><span class="status status--attention">Overdue at library</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="specimen" aria-labelledby="figures">
+  <h2 id="figures">Figures</h2>
+  <figure>
+    <img src="/public/chargestop.png" alt="A map of the UK with a route across it and a charging stop marked" width="400" height="300">
+    <figcaption>Captions use secondary ink at a smaller size, never below 14px.</figcaption>
+  </figure>
+  <pre><code>:root {
+  --ink: #111111;
+  --paper: #f5f7fa;
+}</code></pre>
+</section>
+
+<section class="specimen" aria-labelledby="tool">
+  <h2 id="tool">Tool density</h2>
+  <p>The same tokens, tighter, for apps such as learn_hanzi.</p>
+  <div class="tool tool-sample">
+    <h3>Struggling characters</h3>
+    <p>Characters you’ve missed most often in the last 30 days.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Character</th><th scope="col">Pinyin</th><th scope="col">Meaning</th><th scope="col" class="numeric">Lapses</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="hanzi" lang="zh-Hans">喝</span></td><td>hē</td><td>to drink</td><td class="numeric">6</td></tr>
+          <tr><td><span class="hanzi" lang="zh-Hans">渴</span></td><td>kě</td><td>thirsty</td><td class="numeric">5</td></tr>
+          <tr><td><span class="hanzi" lang="zh-Hans">歌</span></td><td>gē</td><td>song</td><td class="numeric">3</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="button-group"><a href="#tool" class="button button--primary">Review these</a></p>
+  </div>
+</section>
+
+<section class="specimen" aria-labelledby="chinese">
+  <h2 id="chinese">Chinese text</h2>
+  <p>Characters being taught use a regular-script face, with pinyin above:</p>
+  <p class="hanzi-display" lang="zh-Hans"><ruby>学<rt>xué</rt></ruby><ruby>习<rt>xí</rt></ruby></p>
+  <p>In running text, Chinese such as <span lang="zh-Hans">我在学习中文</span> uses a sans face at a slightly larger size.</p>
+</section>

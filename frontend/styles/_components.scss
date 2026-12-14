@@ -1,0 +1,273 @@
+// Components used on the style page, and ready for the rest of the site.
+
+// Buttons: bordered ink; the primary is filled; hover inverts
+
+.button {
+	display: inline-flex;
+	align-items: center;
+	min-height: var(--target-min);
+	padding: var(--s-2) var(--s-4);
+	border: var(--rule) solid var(--ink);
+	border-radius: var(--corner);
+	background: transparent;
+	color: var(--ink);
+	font: inherit;
+	font-weight: 700;
+	line-height: 1.2;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.button:hover {
+	background: var(--ink);
+	color: var(--paper);
+}
+
+.button--primary {
+	border-color: var(--primary);
+	background: var(--primary);
+	color: var(--paper);
+}
+
+.button--primary:hover {
+	background: transparent;
+	color: var(--primary);
+}
+
+.button-group {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--s-4);
+}
+
+// Forms
+
+.field {
+	display: flex;
+	flex-direction: column;
+	gap: var(--s-1);
+}
+
+.field + .field,
+fieldset + fieldset {
+	margin-top: var(--s-5);
+}
+
+.label,
+legend {
+	font-weight: 700;
+}
+
+.hint {
+	color: var(--ink-2);
+}
+
+.input {
+	min-height: var(--target-min);
+	max-width: 100%;
+	padding: var(--s-2);
+	border: var(--rule) solid var(--ink);
+	border-radius: var(--corner);
+	background: var(--paper);
+	color: var(--ink);
+	font: inherit;
+}
+
+.input--short {
+	width: 10ch;
+}
+
+.field--error {
+	padding-left: var(--s-4);
+	border-left: var(--rule-heavy) solid var(--error);
+
+	.input {
+		border-color: var(--error);
+	}
+}
+
+.error-message {
+	color: var(--error);
+	font-weight: 700;
+}
+
+.error-summary {
+	padding: var(--s-4);
+	border: var(--rule-heavy) solid var(--error);
+	border-radius: var(--corner);
+
+	h2 {
+		font-size: 1.2em;
+	}
+
+	ul {
+		list-style: none;
+		padding: 0;
+		margin-top: var(--s-2);
+	}
+
+	a {
+		color: var(--error);
+		font-weight: 700;
+	}
+}
+
+fieldset {
+	border: 0;
+}
+
+.choice {
+	display: flex;
+	align-items: center;
+	gap: var(--s-2);
+	min-height: var(--target-min);
+
+	input {
+		width: 1.25em;
+		height: 1.25em;
+		accent-color: var(--ink);
+	}
+}
+
+// Status: plain text; only the exceptional state is marked
+
+.status {
+	white-space: nowrap;
+}
+
+.status--attention {
+	font-weight: 700;
+
+	&::before {
+		content: "";
+		display: inline-block;
+		width: 0.6em;
+		height: 0.6em;
+		margin-right: 0.4em;
+		background: var(--accent);
+		border-radius: var(--corner);
+	}
+}
+
+// Tables
+
+.post table {
+	width: 100%;
+	border-collapse: collapse;
+	font-variant-numeric: tabular-nums;
+}
+
+.table-wrap {
+	overflow-x: auto;
+}
+
+.post th,
+.post td {
+	padding: var(--s-2) var(--s-3) var(--s-2) 0;
+	border-bottom: var(--rule-thin) solid var(--rule-faint);
+	text-align: left;
+	vertical-align: top;
+}
+
+.post thead th {
+	border-bottom: var(--rule) solid var(--ink);
+}
+
+.post .numeric {
+	text-align: right;
+}
+
+// Chinese text
+
+:lang(zh) {
+	font-family: var(--typeface-han);
+	letter-spacing: 0;
+}
+
+.hanzi {
+	font-family: var(--typeface-han-teach);
+	font-size: 1.25em;
+	line-height: 1.7;
+}
+
+.hanzi-display {
+	font-family: var(--typeface-han-teach);
+	font-size: 4rem;
+	line-height: 1.2;
+}
+
+ruby rt {
+	font-family: var(--typeface-text);
+	font-size: 0.5em;
+}
+
+// Style page specimens
+
+.specimen {
+	padding-top: var(--s-4);
+	border-top: var(--rule) solid var(--ink);
+}
+
+.swatches {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+	gap: var(--s-4);
+	list-style: none;
+	padding: 0;
+}
+
+.swatch {
+	display: block;
+	height: 3rem;
+	margin-bottom: var(--s-2);
+	border: var(--rule-thin) solid var(--ink);
+	border-radius: var(--corner);
+}
+
+.swatch-meta {
+	color: var(--ink-2);
+	font-size: max(0.875em, var(--text-min));
+}
+
+.spacing-scale {
+	list-style: none;
+	padding: 0;
+
+	li {
+		display: flex;
+		align-items: center;
+		gap: var(--s-4);
+	}
+
+	span:first-child {
+		width: 3.5rem;
+		font-family: var(--typeface-mono);
+	}
+
+	span:last-child {
+		height: var(--s-4);
+		background: var(--ink);
+	}
+}
+
+.tool-sample {
+	padding: var(--s-5);
+	background: var(--paper-2);
+	border-radius: var(--corner);
+}
+
+// Hidden visually, still read by screen readers
+
+.visually-hidden {
+	position: absolute !important;
+	width: 1px !important;
+	height: 1px !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	overflow: hidden !important;
+	clip: rect(0 0 0 0) !important;
+	clip-path: inset(50%) !important;
+	border: 0 !important;
+	white-space: nowrap !important;
+}
