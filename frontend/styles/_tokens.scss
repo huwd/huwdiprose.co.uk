@@ -11,6 +11,7 @@
 	--paper-2: #1f2330;
 	--rule-faint: #3a4050;
 	--accent: #76cbff;  // 9.7:1 on paper
+	--link-visited: #d0a6ff; // lilac, 8.8:1
 	--error: #ff8a9a;
 	--success: #7fd49a;
 }
@@ -39,7 +40,7 @@
 	--link-colour: var(--ink);
 	--link-underline: var(--accent);
 	--link-hover: var(--accent);
-	--link-visited: var(--ink-2); // a muted underline; still above 3:1
+	--link-visited: #7b3fa8; // violet, 6.3:1 on paper
 
 	// Type. The system face differs by device: San Francisco, Segoe UI,
 	// Roboto, or whatever the desktop uses.

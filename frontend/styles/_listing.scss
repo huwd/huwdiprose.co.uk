@@ -5,6 +5,16 @@
   padding-bottom: 0.75rem;
 }
 
+// Index titles have no underline on wide screens (below), so visited
+// titles change colour instead. Hover still turns them blue.
+.listing a.title:visited {
+  color: var(--link-visited);
+}
+
+.listing a.title:hover {
+  color: var(--link-hover);
+}
+
 .listing time {
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
