@@ -20,7 +20,7 @@ One I'll return to if I'm ever in the midst of one.
 
 The book offers a distinction between:
 
-### Emergency
+## Emergency
 
 Something you can anticipate, and control.
 
@@ -32,7 +32,7 @@ With a good mind for nightmares you can likely anticipate a lot of bad things, b
 
 An emergency may be bad, but it differs from the others in using that planning to make the situation controllable. So here we are concerned with the creative foresight to anticipate consequence, balanced as risks, with a quality of preparation and rehersal to ensure those plans actually work.
 
-### Crisis
+## Crisis
 
 An escalation from emergency, it's an unstable situation you don't control featuring high levels of uncertainty.
 
@@ -55,7 +55,7 @@ The book isn't fatalistic though, there's still an opportunity presented here. I
 
 On the other side, there's the risk that poor handling could see a slide into disaster.
 
-### Disaster
+## Disaster
 
 Disaster is beyond control, with limitation as the main option.
 
