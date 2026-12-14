@@ -156,7 +156,11 @@ PAGES = [
   {
     name: 'projects',
     file: 'projects/index.html',
-    checks: listing_checks("Things I've made", '/projects/') + [
+    checks: [
+      ['title includes "Things I\'ve made"', ->(html) { has?(html, '<title>') && has?(html, "Things I've made") }],
+      ['renders inside <section class="post">', ->(html) { has?(html, '<section class="post">') }],
+      ['renders a title in <h1>', ->(html) { has?(html, "<h1>Things I've made</h1>") }],
+    ] + seo_checks('/projects/') + [
       ['renders the project box', ->(html) { has?(html, 'class="project-box"') }],
       ['links out to at least one project', ->(html) { has?(html, /class="project"/) }],
     ],

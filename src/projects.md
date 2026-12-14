@@ -1,9 +1,7 @@
 ---
-layout: listing
+layout: page
 title: Things I've made
 ---
-
-<h2>Things I've made</h2>
 
 <p>Experiments, prototypes ect.</p>
 <div class="project-box">
