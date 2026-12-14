@@ -3,7 +3,7 @@
     <ul>
       <li><%= metadata.name %></li>
       <% navigation.links.each do |item| %>
-        <li><a href="<%= item.url %>"<% if item.url == resource.relative_url %> aria-current="page"<% end %>><%= item.title %></a></li>
+        <li><a href="<%= item.url %>"<% if item.url == resource.relative_url %> aria-current="page"<% elsif item.url.start_with?("/reading/") && resource.relative_url.to_s.start_with?("/reading") %> aria-current="true"<% end %>><%= item.title %></a></li>
       <% end %>
     </ul>
   </nav>

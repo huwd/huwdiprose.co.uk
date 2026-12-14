@@ -210,7 +210,8 @@ pre {
 	}
 }
 
-img {
+img,
+video {
 	max-width: 100%;
 	height: auto;
 }
@@ -227,16 +228,35 @@ figcaption {
 	color: var(--ink-2);
 }
 
-// Where you are: the current page is the one place in the accent colour,
-// bold, with a heavy underline echoing the rule under the title. :root
-// keeps it ahead of the navigation's own link rules.
+// Where you are: the current page, or the section you're in, is the one
+// place in the accent colour, bold, with a heavy underline echoing the
+// rule under the title. :root keeps it ahead of the navigation's own link
+// rules.
 
-:root a[aria-current="page"] {
+:root a[aria-current] {
 	color: var(--current);
 	font-weight: 700;
 	text-decoration: underline currentColor;
 	text-decoration-thickness: var(--rule-heavy);
 	text-underline-offset: 0.3em;
+}
+
+// Skip link: hidden until it receives keyboard focus
+
+.skip-link {
+	position: absolute;
+	top: var(--s-2);
+	left: var(--s-2);
+	z-index: 1;
+	padding: var(--s-2) var(--s-4);
+	background: var(--paper);
+	color: var(--ink);
+	font-weight: 700;
+	transform: translateY(-200%);
+}
+
+.skip-link:focus {
+	transform: none;
 }
 
 // Site header and navigation
@@ -245,7 +265,10 @@ figcaption {
 	width: 100%;
 	border-bottom: var(--rule-thin) solid var(--ink);
 
+	// Padding lifts each link to the 24px minimum target size
 	a {
+		display: inline-block;
+		padding-block: var(--s-1);
 		color: var(--link-colour);
 		text-decoration: none;
 	}

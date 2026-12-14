@@ -20,7 +20,10 @@
       <%= time_for(book.data.date_finished).strftime("%Y-%m-%d") %>
     </time>
     <div class="rating">
-      <%= "\u2605" * book.data.rating.to_i if book.data.rating %>
+      <% if book.data.rating %>
+      <span class="visually-hidden">Rated <%= book.data.rating.to_i %> out of 5</span>
+      <span aria-hidden="true"><%= "\u2605" * book.data.rating.to_i %></span>
+      <% end %>
     </div>
   </li>
   <% end %>
