@@ -5,10 +5,6 @@
   padding-bottom: 0.75rem;
 }
 
-a.listing a.title {
-  text-decoration: underline;
-}
-
 .listing time {
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
@@ -35,11 +31,9 @@ a.listing a.title {
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
-    text-decoration: none;
   }
 
   .listing .title {
-    text-decoration: unset;
     min-width: 13rem;
     max-width: 15rem;
     width: 100%;

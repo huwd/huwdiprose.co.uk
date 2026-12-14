@@ -1,9 +1,9 @@
-<header role="banner">
-  <nav class="site-nav" role="navigation">
+<header class="site-header">
+  <nav class="site-nav" aria-label="Site">
     <ul>
       <li><%= metadata.name %></li>
       <% navigation.links.each do |item| %>
-        <li><a href="<%= item.url %>"<% if item.url == resource.relative_url %> class="active"<% end %>><%= item.title %></a></li>
+        <li><a href="<%= item.url %>"<% if item.url == resource.relative_url %> aria-current="page"<% end %>><%= item.title %></a></li>
       <% end %>
     </ul>
   </nav>

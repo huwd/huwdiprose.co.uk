@@ -2,9 +2,9 @@
 <html lang="<%= site.locale %>">
   <%= render "head", metadata: site.metadata, title: data.title, tag: data.tag %>
   <body>
-    <main role="main">
-      <%= render Shared::Navbar.new(metadata: site.metadata, resource: resource, navigation: site.data.navigation) %>
+    <%= render Shared::Navbar.new(metadata: site.metadata, resource: resource, navigation: site.data.navigation) %>
 
+    <main>
       <%= yield %>
     </main>
   </body>

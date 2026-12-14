@@ -1,243 +1,277 @@
-:root {
-	--sans-font: -apple-system, BlinkMacSystemFont, "avenir next", avenir, helvetica, "helvetica neue", ubuntu, roboto,
-		noto, "segoe ui", arial, sans-serif;
-}
-
-@media (prefers-color-scheme: dark) {
-	:root {
-		--color-accent: #76cbff;
-		--color-background-1: #171a23;
-		--color-background-2: #f9f9f9;
-		--color-typography: #ffffff;
-	}
-}
-
-@media (prefers-color-scheme: light) {
-	:root {
-		--color-accent: #176da5;
-		--color-background-1: #f9f9f9;
-		--color-background-2: #171a23;
-		--color-typography: #000000;
-	}
-}
-
-// Colour variables to elements
-
-a {
-	color: var(--color-accent);
-}
-
-body {
-	background: var(--color-background-1);
-	color: var(--color-typography);
-}
-
-nav a,
-ul a {
-	color: var(--color-typography);
-}
-
-body {
-	color: var(--color-typography);
-}
-
-nav a {
-	color: var(--color-typography);
-}
-
-pre {
-	background: var(--color-background-1);
-}
-
-hr {
-	background: var(--color-typography);
-}
-
-header {
-	border-color: var(--color-typography);
-}
-
-@media screen and (min-width: 64rem) {
-	nav ul {
-		border-color: var(--color-background-2);
-	}
-}
+// Base styles on the house style tokens (see _tokens.scss).
 
 *,
-:after,
-:before {
+::before,
+::after {
 	box-sizing: border-box;
-	background-color: inherit;
-	color: inherit;
 	margin: 0;
 	padding: 0;
 }
 
+html {
+	background: var(--paper);
+	color: var(--ink);
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+}
+
+body,
+.tool {
+	font-family: var(--typeface-text);
+	font-size: var(--text-size);
+	line-height: var(--leading);
+}
+
 body {
-	font-family: var(--sans-font);
 	-webkit-font-smoothing: antialiased;
 	text-rendering: optimizeLegibility;
-	line-height: 1.5;
-	font-size: 1rem;
 }
+
+// Links: ink and underlined; colour is never the only signal
 
 a {
+	color: var(--link-colour);
+	text-decoration: underline;
+	text-decoration-color: var(--link-underline);
+	text-decoration-thickness: var(--rule);
+	text-underline-offset: 0.2em;
 	text-decoration-skip-ink: auto;
-	text-decoration: underline;
 }
 
-.meta {
-	margin: 1rem 0;
+a:visited {
+	text-decoration-color: var(--link-visited);
 }
 
-.meta,
-em {
-	font-style: italic;
+a:hover {
+	color: var(--link-hover);
+	text-decoration-color: currentColor;
 }
 
-code,
-code {
-	padding: 0.1rem;
+// Focus: visible on everything, in the focus colour
+
+:focus-visible {
+	outline: var(--focus-width) solid var(--focus);
+	outline-offset: 2px;
 }
 
-pre code {
-	border: none;
-}
-
-pre {
-	margin: 0.5rem 0;
-	padding: 1rem;
-	overflow-x: auto;
-}
-
-img {
-	max-width: 100%;
-}
-
-hr {
-	height: 1px;
-	border: 0;
-}
-
-header {
-	border-bottom: 1px solid;
-}
-
-header,
-section {
-	width: 100%;
-}
-
-header a {
-	text-decoration: none;
-}
-
-header ul,
-.listing,
-.post {
-	max-width: 43rem;
-	display: flex;
-	flex-direction: column;
-}
-
-.post ol,
-.post ul {
-	margin-left: 1rem;
-	list-style-position: inside;
-	> li {
-		margin-bottom: 0.75rem;
-	}
-}
-
-.post ol {
-	list-style: symbols;
-}
-.post ul {
-	list-style: disc;
-}
-
-.listing a:hover {
-	text-decoration: underline;
-}
-
-header ul {
-	margin: 0 auto;
-	list-style: none;
-	padding: 0 2rem 2rem 2rem;
-}
-
-header li {
-	display: inline;
-	margin-right: 0 1rem 0.2rem 0;
-}
-
-header li:first-child {
-	font-weight: bold;
-	margin-bottom: 0.4rem;
-}
-
-header a.active {
-	text-decoration: underline;
-}
-
-blockquote {
-	font-style: italic;
-	border-left: 5px solid #ececec;
-	padding-left: 1rem;
-}
-
-figcaption {
-	font-size: smaller;
-}
+// Headings
 
 h1,
 h2,
 h3,
 h4,
 h5 {
-	line-height: 1;
-	margin: 1rem 0;
-	font-weight: 600;
+	font-weight: 700;
+	line-height: 1.2;
 }
 
 h1 {
-	margin-top: 0;
-	font-size: 2rem;
+	font-size: var(--title);
+	line-height: var(--title-leading);
+	letter-spacing: var(--title-tracking);
 }
 
 h2 {
-	font-size: 1.75rem;
+	font-size: var(--h2);
 }
 
 h3 {
-	font-size: 1.5rem;
+	font-size: var(--h3);
+}
+
+h4,
+h5 {
+	font-size: 1em;
 }
 
 strong,
 b {
-	font-weight: bold;
+	font-weight: 700;
 }
+
+em,
+i,
+cite {
+	font-style: italic;
+}
+
+// Page structure
 
 main {
 	display: flex;
 	flex-wrap: wrap;
-	padding: 2rem 0;
+	padding: var(--s-6) 0 var(--s-8);
 }
 
-section,
-article {
+main > section,
+main > article {
 	width: 100%;
-	padding: 2rem 2rem 0 2rem;
+	padding: 0 var(--s-5);
 	margin: 0 auto;
 }
 
-section,
-article h1:first-child {
-	margin-top: 0;
+.listing,
+.post {
+	max-width: var(--measure);
+	display: flex;
+	flex-direction: column;
 }
 
-p {
-	margin: 0.5rem 0;
+// Flow: space between blocks depends on what kind of block it is
+
+$flow: ".post, .listing, .specimen, .tool-sample, blockquote, .error-summary";
+
+:is(#{$flow}) > * {
+	margin-block: 0;
+}
+
+:is(#{$flow}) > * + * {
+	margin-top: var(--flow);
+}
+
+:is(#{$flow}) > :is(h2, h3, h4, h5):not(:first-child) {
+	margin-top: var(--flow-heading);
+}
+
+:is(#{$flow}) > :is(h2, h3, h4, h5) + * {
+	margin-top: var(--flow-after-heading);
+}
+
+:is(#{$flow}) > :is(figure, table, blockquote, hr, pre, form, .project-box, .specimen, .table-wrap, .tool-sample, .error-summary),
+:is(#{$flow}) > :is(figure, table, blockquote, hr, pre, form, .project-box, .specimen, .table-wrap, .tool-sample, .error-summary) + * {
+	margin-top: var(--flow-break);
+}
+
+// Title and its motif
+
+.post > h1,
+.listing > h1 {
+	margin-bottom: var(--s-2);
+}
+
+.post > h1::after,
+.listing > h1::after {
+	content: "";
+	display: block;
+	width: 3rem;
+	height: var(--rule-heavy);
+	margin-top: var(--s-4);
+	background: var(--ink);
+}
+
+// Text elements
+
+.post ol,
+.post ul {
+	padding-left: 1.25em;
+
+	> li + li {
+		margin-top: var(--s-2);
+	}
+}
+
+.post ul {
+	list-style: disc;
+}
+
+.post ol {
+	list-style: decimal;
+}
+
+blockquote {
+	border-left: var(--rule) solid var(--ink);
+	padding-left: var(--s-4);
+}
+
+hr {
+	border: 0;
+	height: var(--rule);
+	width: 3em;
+	background: var(--ink);
+}
+
+code {
+	font-family: var(--typeface-mono);
+	font-size: 0.9em;
+	padding: 0.1em 0.25em;
+	background: var(--paper-2);
+	border-radius: var(--corner);
+}
+
+pre {
+	padding: var(--s-4);
+	overflow-x: auto;
+	background: var(--paper-2);
+	border-radius: var(--corner);
+
+	code {
+		padding: 0;
+		background: none;
+	}
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+figcaption {
+	margin-top: var(--s-2);
+	color: var(--ink-2);
+	font-size: max(0.875em, var(--text-min));
+}
+
+.meta {
+	display: block;
+	margin-top: var(--flow-break);
+	color: var(--ink-2);
+}
+
+// Where you are: the current page is the one place in the accent colour,
+// bold, with a heavy underline echoing the rule under the title. :root
+// keeps it ahead of the navigation's own link rules.
+
+:root a[aria-current="page"] {
+	color: var(--current);
+	font-weight: 700;
+	text-decoration: underline currentColor;
+	text-decoration-thickness: var(--rule-heavy);
+	text-underline-offset: 0.3em;
+}
+
+// Site header and navigation
+
+.site-header {
+	width: 100%;
+	border-bottom: var(--rule-thin) solid var(--ink);
+
+	a {
+		color: var(--link-colour);
+		text-decoration: none;
+	}
+
+	a:hover {
+		text-decoration: underline;
+		text-decoration-thickness: var(--rule);
+	}
+
+	ul {
+		max-width: var(--measure);
+		margin: 0 auto;
+		list-style: none;
+		padding: var(--s-5) var(--s-5) var(--s-4);
+	}
+
+	li {
+		display: inline-block;
+		margin-right: var(--s-4);
+	}
+
+	li:first-child {
+		display: block;
+		font-weight: 700;
+		margin-bottom: var(--s-2);
+	}
 }
 
 @media screen and (min-width: 64rem) {
@@ -245,27 +279,22 @@ p {
 		flex-direction: row;
 	}
 
-	header {
+	.site-header {
 		position: absolute;
 		top: 40px;
 		right: 50%;
-		margin-right: 340px !important;
-		letter-spacing: -0.009em;
-		border-bottom: none;
+		margin-right: 360px;
 		width: unset;
-	}
+		border-bottom: none;
 
-	header ul {
-		padding: 1.3rem 2rem 2rem 2rem;
-	}
+		ul {
+			padding: var(--s-2) var(--s-5) var(--s-5);
+			border-right: var(--rule-thin) solid var(--ink);
+		}
 
-	section,
-	article {
-		margin-left: auto;
-		margin-right: auto;
-	}
-
-	nav.site-nav ul {
-		border-right: 1px solid;
+		li {
+			display: block;
+			margin: 0 0 var(--s-1);
+		}
 	}
 }
