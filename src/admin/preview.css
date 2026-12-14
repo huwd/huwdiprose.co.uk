@@ -1,4 +1,4 @@
 .frame-content {
-  background: var(--color-background-1);
-  color: var(--color-typography);
+  background: var(--paper);
+  color: var(--ink);
 }

@@ -10,10 +10,10 @@ hr + .book-nav-group {
 }
 
 .book-nav {
-  font-size: 1.75rem;
+  font-size: var(--h2);
   line-height: 1;
   margin: 1rem 0;
-  font-weight: 600;
+  font-weight: 700;
 
   ul {
     display: flex;
@@ -26,11 +26,10 @@ hr + .book-nav-group {
 
   a {
     text-decoration: none;
-    color: var(--color-accent);
+    color: var(--link-colour);
   }
 
-  a.active {
-    color: var(--color-typography);
+  a:hover {
     text-decoration: underline;
   }
 }

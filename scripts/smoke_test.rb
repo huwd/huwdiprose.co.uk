@@ -149,7 +149,8 @@ PAGES = [
     name: "reading/#{CURRENT_YEAR} (current year, from navigation.json)",
     file: "reading/#{CURRENT_YEAR}/index.html",
     checks: listing_checks("What I read in #{CURRENT_YEAR}", "/reading/#{CURRENT_YEAR}/") + [
-      ['book-nav marks the current year active', ->(html) { has?(html, /class="active" href="\/reading\/#{CURRENT_YEAR}"/) }],
+      ['book-nav marks the current year as the current page',
+       ->(html) { has?(html, /aria-current="page" href="\/reading\/#{CURRENT_YEAR}"/) }],
     ],
   },
   {

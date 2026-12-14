@@ -7,7 +7,7 @@
 	margin: 1.5rem 0;
 
 	dt {
-		font-weight: 600;
+		font-weight: 700;
 		margin-top: 1rem;
 	}
 
@@ -33,7 +33,7 @@
 
 	.webid-image {
 		display: block;
-		border-radius: 0.5rem;
+		border-radius: var(--corner);
 	}
 }
 

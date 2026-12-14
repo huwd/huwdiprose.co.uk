@@ -1,0 +1,111 @@
+// House style tokens. /style/ shows every one of them in use.
+//
+// Colours are roles, not values, and are hex so the style page can compute
+// their contrast. Light mode is the default; dark mode follows the reader's
+// system setting.
+
+@mixin dark-roles {
+	--ink: #ececec;
+	--ink-2: #a3a3a3;
+	--paper: #171a23;
+	--paper-2: #1f2330;
+	--rule-faint: #3a4050;
+	--accent: #76cbff;  // 9.7:1 on paper
+	--error: #ff8a9a;
+	--success: #7fd49a;
+}
+
+:root {
+	color-scheme: light dark;
+
+	// Colour roles, light values. The paper is a blue-tinted off-white, the
+	// light partner of the dark paper.
+	--ink: #111111;
+	--ink-2: #555555;
+	--paper: #f5f7fa;
+	--paper-2: #e9edf3;
+	--rule-faint: #c5ccd6;
+	--accent: #2b4fb8;  // royal blue, 6.7:1 on paper; clear of GOV.UK blue
+	--error: #a4001f;
+	--success: #1f6b3a;
+	--print-ink: #000000;
+
+	// The accent has one job: marking the current page. Links are ink with
+	// an accent underline; the underline is the link cue, so it must reach
+	// 3:1 against the paper.
+	--focus: var(--ink);
+	--current: var(--accent);
+	--primary: var(--ink);
+	--link-colour: var(--ink);
+	--link-underline: var(--accent);
+	--link-hover: var(--accent);
+	--link-visited: var(--ink-2); // a muted underline; still above 3:1
+
+	// Type. The system face differs by device: San Francisco, Segoe UI,
+	// Roboto, or whatever the desktop uses.
+	--typeface-system: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, "Helvetica Neue", Arial, sans-serif;
+	--typeface-text: var(--typeface-system);
+	--typeface-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+	--typeface-han: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+	--typeface-han-teach: "LXGW WenKai", "Kaiti SC", "STKaiti", KaiTi, serif;
+
+	// Spacing: 0.25rem base, named steps
+	--s-1: 0.25rem;
+	--s-2: 0.5rem;
+	--s-3: 0.75rem;
+	--s-4: 1rem;
+	--s-5: 1.5rem;
+	--s-6: 2rem;
+	--s-7: 3rem;
+	--s-8: 4rem;
+	--s-9: 6rem;
+
+	// Measurements
+	--rule-thin: 1px;
+	--rule: 2px;
+	--rule-heavy: 5px;
+	--focus-width: 3px;
+	--corner: 3px;
+	--target-min: 44px;
+	--measure: 43rem;
+	--text-min: 0.875rem;
+
+	// Density: reading
+	--text-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem); // 17–19px
+	--leading: 1.6;
+	--flow: 1.25em;
+	--flow-break: 2em;
+	--flow-heading: 2em;
+	--flow-after-heading: 0.5em;
+	--title: clamp(2rem, 1.6rem + 2vw, 2.75rem); // 32–44px
+	--title-leading: 1.15;
+	--title-tracking: -0.01em;
+	--h2: 1.5em;
+	--h3: 1.2em;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		@include dark-roles;
+	}
+}
+
+// Density: tool, for apps. Put .tool on a wrapper.
+.tool {
+	--text-size: 1rem;
+	--leading: 1.5;
+	--flow: 1em;
+	--flow-break: 1.5em;
+	--flow-heading: 1.5em;
+	--title: 2rem;
+	--h2: 1.35em;
+	--h3: 1.15em;
+}
+
+@media print {
+	:root {
+		color-scheme: light;
+		--ink: var(--print-ink);
+		--paper: #ffffff;
+	}
+}
