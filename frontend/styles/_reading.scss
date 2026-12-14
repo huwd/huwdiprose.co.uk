@@ -18,10 +18,8 @@ hr + .book-nav-group {
   ul {
     display: flex;
     flex-direction: row;
-  }
-
-  li:not(:first-child) {
-    margin-left: 1rem;
+    flex-wrap: wrap;
+    gap: var(--s-2) var(--s-4);
   }
 
   a {

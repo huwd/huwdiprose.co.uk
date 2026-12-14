@@ -2,9 +2,10 @@
 <html lang="<%= site.locale %>">
   <%= render "head", metadata: site.metadata, title: data.title, tag: data.tag %>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <%= render Shared::Navbar.new(metadata: site.metadata, resource: resource, navigation: site.data.navigation) %>
 
-    <main>
+    <main id="main">
       <%= yield %>
     </main>
   </body>

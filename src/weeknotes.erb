@@ -3,6 +3,8 @@ layout: listing
 title: What I did in 2020, by week
 ---
 
+<h1>What I did in 2020, by week</h1>
+
 <ul>
   <% weeknotes = site.collections["weeknotes"].resources.select { |w| Array(w.data.categories).first != "review" } %>
   <% weeknotes.each do |weeknote| %>
