@@ -31,10 +31,10 @@
 	--success: #1f6b3a;
 	--print-ink: #000000;
 
-	// The accent has one job: marking the current page. Links are ink with
-	// an accent underline; the underline is the link cue, so it must reach
-	// 3:1 against the paper.
-	--focus: var(--ink);
+	// The accent means "you are here": the current page and keyboard focus.
+	// Links are ink with an accent underline; the underline is the link
+	// cue, so it must reach 3:1 against the paper, as must the focus ring.
+	--focus: var(--accent);
 	--current: var(--accent);
 	--primary: var(--ink);
 	--link-colour: var(--ink);
