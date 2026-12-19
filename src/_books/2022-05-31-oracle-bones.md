@@ -7,8 +7,7 @@ work_iri: https://www.wikidata.org/wiki/Q117480335
 edition_iri: https://www.wikidata.org/wiki/Q140237140
 format:
   type: Audiobook
-  identifier:
-    membership: B004FTAUE8
+  asin: B004FTAUE8
   narrators:
     - Peter Berkrot
   runtime: 18 hours and 32 minutes

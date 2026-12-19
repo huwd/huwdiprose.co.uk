@@ -7,8 +7,7 @@ format:
   type: Audiobook
   narrators:
     - Merlin Sheldrake
-  aisn:
-    membership: "1980035962"
+  asin: '147358082X'
   runtime: 9 hours and 32 minutes
   publisher:
     name: Penguin Audio

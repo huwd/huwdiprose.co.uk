@@ -8,8 +8,7 @@ authors:
   - Lee Berger
   - John Hawks
 format:
-  aisn:
-    membership: B07L9F4CFG
+  asin: B07L9F4CFG
   narrators:
     - Donald Corren
   runtime: 6 hours and 34 minutes

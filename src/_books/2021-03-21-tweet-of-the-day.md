@@ -5,9 +5,7 @@ subtitle: A Year of British Birds
 authors:
   - BBC Natural History Radio
 format:
-  aisn:
-    product: B07BFWVFQK
-    membership: B07BVZK3XQ
+  asin: B07BFWVFQK
   narrators:
     - Bill Oddie
     - Brett Westwood

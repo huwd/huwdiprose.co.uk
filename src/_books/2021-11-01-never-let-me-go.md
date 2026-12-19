@@ -4,8 +4,7 @@ title: Never Let Me Go
 authors:
   - Kazuo Ishiguro
 format:
-  aisn:
-    membership: B00LCHY9AM
+  asin: B00LCHY9AM
   narrators:
     - Kerry Fox
   language: English

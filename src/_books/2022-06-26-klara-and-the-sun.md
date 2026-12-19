@@ -4,8 +4,7 @@ title: Klara and the Sun
 authors:
   - Kazuo Ishiguro
 format:
-  aisn:
-    membership: B08BPJHNCG
+  asin: '0571365507'
   narrators:
     - Sura Siu
   language: English

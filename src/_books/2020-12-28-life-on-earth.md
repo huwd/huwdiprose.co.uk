@@ -5,9 +5,7 @@ authors:
 date_started: "2020-12-26T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q117480025
 format:
-  aisn:
-    product: B07DY76BPC
-    membership: B07BVZK3XQ
+  asin: B07DY76BPC
   narrators:
     - David Attenborough
   runtime: 12 hours and 26 minutes

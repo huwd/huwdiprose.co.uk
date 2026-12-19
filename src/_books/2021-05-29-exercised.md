@@ -5,9 +5,7 @@ subtitle: The Science of Physical Activity, Rest and Health
 authors:
   - Daniel Lieberman
 format:
-  aisn:
-    product: "0242370960"
-    membership: B07BVZK3XQ
+  asin: '0241503620'
   narrators:
     - Sean Runnette
   runtime: 13 hours and 13 minutes

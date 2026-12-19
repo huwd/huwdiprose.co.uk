@@ -7,8 +7,7 @@ date_started: "2021-12-28T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q4240572
 series: The Witcher Saga
 format:
-  aisn:
-    membership: B00JF6BFBS
+  asin: B00JF6BFBS
   narrators:
     - Peter Kenny
   language: English

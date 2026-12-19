@@ -7,8 +7,7 @@ authors:
 date_started: "2021-09-13T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q85803121
 format:
-  aisn:
-    membership: 147358275X
+  asin: '147358275X'
   narrators:
     - Elliot Levey
     - Leighton Pugh

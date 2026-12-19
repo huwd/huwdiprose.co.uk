@@ -8,9 +8,7 @@ work_iri: https://www.wikidata.org/wiki/Q74362
 edition_iri: https://www.wikidata.org/wiki/Q140237106
 series: Culture Series
 format:
-  aisn:
-    product: B00BIPQV0Y
-    membership: B07BVZK3XQ
+  asin: B00BIPQV0Y
   narrators:
     - Peter Kenny
   runtime: 15 hours and 55 minutes

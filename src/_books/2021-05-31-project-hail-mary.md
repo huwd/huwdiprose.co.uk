@@ -4,9 +4,7 @@ title: Project Hail Mary
 authors:
   - Andy Weir
 format:
-  aisn:
-    product: B08GB2RLKM
-    membership: B07BVZK3XQ
+  asin: B08GB2RLKM
   narrators:
     - Ray Porter
   runtime: 16 hours and 10 minutes

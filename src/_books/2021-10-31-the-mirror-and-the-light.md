@@ -8,8 +8,7 @@ work_iri: https://www.wikidata.org/wiki/Q7751674
 edition_iri: https://www.wikidata.org/wiki/Q140237118
 series: The Wolf Hall Trilogy
 format:
-  aisn:
-    membership: "1528880005"
+  asin: '1528880005'
   narrators:
     - Ben Miles
   runtime: 38 hours and 11 minutes

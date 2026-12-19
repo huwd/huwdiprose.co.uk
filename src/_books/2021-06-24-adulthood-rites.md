@@ -8,9 +8,7 @@ work_iri: https://www.wikidata.org/wiki/Q11889107
 edition_iri: https://www.wikidata.org/wiki/Q140237109
 series: Lilith's Brood
 format:
-  aisn:
-    product: B00I3K0SLU
-    membership: B07BVZK3XQ
+  asin: B00I3K0SLU
   narrators:
     - Aldrich Barrett
   runtime: 10 hours and 12 minutes

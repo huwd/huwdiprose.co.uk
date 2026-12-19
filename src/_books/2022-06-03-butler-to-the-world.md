@@ -7,8 +7,7 @@ work_iri: https://www.wikidata.org/wiki/Q114397287
 edition_iri: https://www.wikidata.org/wiki/Q140237141
 format:
   type: Audiobook
-  identifier:
-    membership: B09TMB36H6
+  asin: B09TMB36H6
   narrators:
     - Oliver Bullough
   runtime: 8 hours and 6 minutes

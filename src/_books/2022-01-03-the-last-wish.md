@@ -7,8 +7,7 @@ work_iri: https://www.wikidata.org/wiki/Q2414756
 edition_iri: https://www.wikidata.org/wiki/
 series: The Witcher Saga
 format:
-  aisn:
-    membership: B00HWCA2VG
+  asin: B00HWCA2VG
   narrators:
     - Peter Kenny
   language: English

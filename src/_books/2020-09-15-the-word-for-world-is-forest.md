@@ -9,8 +9,7 @@ edition_iri: https://www.wikidata.org/wiki/Q140236416
 series: Hanish Cycle
 format:
   type: Audiobook
-  aisn:
-    product: B00305CHQM
+  asin: B00305CHQM
   narrators:
     - Kevin Pariseau
   publisher:

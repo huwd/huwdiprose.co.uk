@@ -4,8 +4,7 @@ title: Look to Windward
 authors:
   - Iain M. Banks
 format:
-  aisn:
-    membership: B00HRIMRO0
+  asin: B00HRIMRO0
   narrators:
     - Peter Kenny
   runtime: 12 hours and 11 minutes

@@ -7,8 +7,7 @@ work_iri: https://www.wikidata.org/wiki/Q4658878
 edition_iri: https://www.wikidata.org/wiki/Q140237655
 format:
   type: Audiobook
-  aisn:
-    product: B00CEF576G
+  asin: B00CEF576G
   narrators:
     - Jonathan Keeble
 date_started: 2025-08-13T22:26:00.000Z
