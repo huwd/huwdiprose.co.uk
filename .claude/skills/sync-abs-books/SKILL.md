@@ -58,6 +58,11 @@ anything suspicious to the user rather than silently proceeding:
   future, and `date_finished` (if present) should be after `date_started`.
 - **Title/author quality** — no empty author list, no obviously mangled
   encoding (mojibake, stray escape sequences).
+- **Subtitles** — the script splits a subtitle out of the title (front matter
+  keeps `title` and `subtitle` separate) and drops candidates that look like
+  series labels, edition notes, narrator credits or marketing copy. Check each
+  `subtitle:` line in the preview is a real subtitle, and that a book whose
+  printed title has one did not lose it.
 - **Duplicates** — check the candidate title isn't already a stub in
   `_books/` under a different slug or filename date (the script only
   dedupes on normalized title match — a near-miss could slip through).
