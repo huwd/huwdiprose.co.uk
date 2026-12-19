@@ -21,6 +21,21 @@ task :validate_books, [:files] do |_, args|
   ruby "scripts/validate_books.rb #{args[:files]}".strip
 end
 
+desc 'Validate only the book files changed against a base (default origin/main), including uncommitted and untracked ones'
+task :validate_changed_books, [:base] do |_, args|
+  base = args[:base] || 'origin/main'
+  changed = [
+    `git diff --name-only --diff-filter=d #{base} -- src/_books`,
+    `git ls-files --others --exclude-standard -- src/_books`,
+  ].join.split("\n").grep(/\.md\z/).uniq.sort
+
+  if changed.empty?
+    puts "No book files changed against #{base}."
+  else
+    ruby 'scripts/validate_books.rb', *changed
+  end
+end
+
 desc 'Run the unit tests in test/'
 task :test do
   Dir['test/**/*_test.rb'].sort.each { |file| ruby file }
