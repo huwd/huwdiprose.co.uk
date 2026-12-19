@@ -1,6 +1,7 @@
 require 'yaml'
 require 'dotenv/load'
 require 'wikidata_adaptor'
+require_relative 'user_agent'
 
 module Helpers
   class UnknownInstanceType < StandardError; end
