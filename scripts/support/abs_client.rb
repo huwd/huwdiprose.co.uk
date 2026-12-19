@@ -47,14 +47,14 @@ class ABSClient
   private
 
   # Prefer the LAN address. Away from home it times out, so fall back to
-  # AUDIOBOOKSTORE_HOST_PUBLIC when that is set. Names the variable used,
+  # AUDIOBOOKSTORE_HOST when that is set. Names the variable used,
   # never its value.
   def choose_base
     lan    = ENV.fetch("AUDIOBOOKSTORE_HOST_LAN")
-    public = ENV["AUDIOBOOKSTORE_HOST_PUBLIC"].to_s.strip
+    public = ENV["AUDIOBOOKSTORE_HOST"].to_s.strip
     return lan if public.empty? || reachable?(lan)
 
-    warn "LAN host unreachable; using AUDIOBOOKSTORE_HOST_PUBLIC"
+    warn "LAN host unreachable; using AUDIOBOOKSTORE_HOST"
     public
   end
 
