@@ -1,7 +1,7 @@
 ---
 layout: book
 title: Involution
-full_title: "Involution: A Worker Inquiry Amid China’s Youth Unemployment Wave"
+subtitle: A Worker Inquiry Amid China’s Youth Unemployment Wave
 authors:
 - Gonglao Collective
 - Eli Friedman (translator)

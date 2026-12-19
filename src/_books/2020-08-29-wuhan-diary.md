@@ -3,7 +3,6 @@ layout: book
 authors:
   - Fang Fang
   - Michael Berry (translator)
-full_title: "Wuhan Diary: Dispatches from the Original Epicenter"
 year_published: 2020
 date_started: "2020-08-20T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q91452788
@@ -21,6 +20,7 @@ format:
     name: HarperCollins
   year_released: 2020
 title: Wuhan Diary
+subtitle: Dispatches from the Original Epicenter
 rating: 4
 date_published: "2020-05-26T00:00:00Z"
 date: 2020-10-18

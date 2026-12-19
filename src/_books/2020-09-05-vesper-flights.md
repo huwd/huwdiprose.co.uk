@@ -2,7 +2,6 @@
 layout: book
 authors:
   - Helen Macdonald
-full_title: Vesper Flights
 year_published: 2020
 date_started: "2020-08-28T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q117479865
