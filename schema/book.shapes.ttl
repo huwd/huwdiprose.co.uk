@@ -142,11 +142,16 @@ hd:FilenameDateShape
   sh:severity sh:Warning ;
   sh:sparql [
     a sh:SPARQLConstraint ;
-    sh:message "filename date does not match date_started (convention undecided, see #292)" ;
+    sh:message "filename date should be date_finished (or date_started while in progress)" ;
     sh:select """
       SELECT $this ?value WHERE {
-        $this <https://www.huwdiprose.co.uk/ns/book#filenameDate> ?fd ;
-              <https://schema.org/startTime> ?value .
+        $this <https://www.huwdiprose.co.uk/ns/book#filenameDate> ?fd .
+        {
+          $this <https://schema.org/endTime> ?value .
+        } UNION {
+          $this <https://schema.org/startTime> ?value .
+          FILTER NOT EXISTS { $this <https://schema.org/endTime> ?end }
+        }
         FILTER (SUBSTR(STR(?value), 1, 10) != STR(?fd))
       }
     """ ;
