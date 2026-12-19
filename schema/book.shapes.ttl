@@ -129,7 +129,8 @@ hd:BookRecordShape
   sh:property [ sh:path old:publisher_link ; sh:maxCount 0 ; sh:severity sh:Warning ;
     sh:message "publisher_link is deprecated: a store search URL" ] .
 
-# Filenames carry the start date, by design (issue #83). A shape of its own,
+# Most filenames carry the start date, but 2025 files use the finish date and
+# the convention is undecided (issue #292). Until then this only warns. A shape of its own,
 # because SHACL takes severity from the shape, not the SPARQL constraint.
 # The gem does not fill {?var} templates, so the message is plain text.
 hd:FilenameDateShape
@@ -138,7 +139,7 @@ hd:FilenameDateShape
   sh:severity sh:Warning ;
   sh:sparql [
     a sh:SPARQLConstraint ;
-    sh:message "filename date does not match date_started (filenames use the start date, see #83)" ;
+    sh:message "filename date does not match date_started (convention undecided, see #292)" ;
     sh:select """
       SELECT $this ?value WHERE {
         $this <https://www.huwdiprose.co.uk/ns/book#filenameDate> ?fd ;
