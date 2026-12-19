@@ -8,8 +8,13 @@ class WikidataWriter
   include Helpers
 
   class CaptchaRequired < StandardError
-    HOW_TO_FIX = "Use a token for an account with skipcaptcha, such as an approved bot account " \
-                 "(Wikidata:Requests for permissions/Bot)."
+    # Wikidata stops honouring skipcaptcha for accounts with fewer than 10
+    # local edits or no recent edits; one edit through the website restores
+    # it. Accounts with the bot right are exempt. See
+    # https://www.mediawiki.org/wiki/Product_Safety_and_Integrity/hCaptcha
+    HOW_TO_FIX = "Make one edit through the Wikidata website with this account: inactive accounts, " \
+                 "and those with fewer than 10 Wikidata edits, lose skipcaptcha until they edit there. " \
+                 "For lasting automation, use an account with the bot right."
   end
 
   ACCEPTED_DIR         = "_data/accepted_changes"
