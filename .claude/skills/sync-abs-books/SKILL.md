@@ -103,6 +103,12 @@ styles than the generator). If you find a silent no-op like this, treat it as
 a script bug: fix the regex/matching logic in `sync_abs_books.rb`, re-run,
 and re-verify, rather than manually hand-patching the frontmatter.
 
+Book files are named by their finish date, or their start date while in
+progress. A patch therefore also renames the file to its finish date, and
+`git status` shows the old path deleted and the new one untracked. Stage both
+paths by name. If a multi-book review in `_reviews/` lists the book in
+`books_reviewed`, update that URL to the new date too.
+
 For every **new** stub, open it and re-check title, authors, dates, and the
 `format` block look complete and plausible.
 
