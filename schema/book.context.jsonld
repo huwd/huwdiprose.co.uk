@@ -13,7 +13,6 @@
     "series": "hd:series",
     "series_entry": "hd:seriesEntry",
     "work_iri": { "@id": "hd:work", "@type": "@id" },
-    "edition_iri": { "@id": "hd:edition", "@type": "@id" },
 
     "date_started": { "@id": "schema:startTime", "@type": "xsd:dateTime" },
     "date_finished": { "@id": "schema:endTime", "@type": "xsd:dateTime" },
@@ -28,10 +27,11 @@
     "review_url": "hd:reviewUrl",
     "filename_date": { "@id": "hd:filenameDate", "@type": "xsd:date" },
 
-    "format": {
+    "formats": {
       "@id": "hd:format",
       "@context": {
         "type": "hd:formatType",
+        "edition_iri": { "@id": "hd:edition", "@type": "@id" },
         "asin": "hd:asin",
         "isbn13": "schema:isbn",
         "narrators": "schema:readBy",
@@ -71,6 +71,8 @@
       }
     },
 
+    "format": "old:format_block",
+    "edition_iri": "old:edition_iri",
     "full_title": "old:full_title",
     "genre": "old:genre",
     "metadata": "old:metadata",
