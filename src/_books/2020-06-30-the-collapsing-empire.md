@@ -9,7 +9,7 @@ work_iri: https://www.wikidata.org/wiki/Q29344605
 edition_iri: https://www.wikidata.org/wiki/Q140236373
 series: The Interdependency
 format:
-  aisn: B01L2PHDVA
+  asin: B01L2PHDVA
   narrators:
     - Wil Wheaton
   date_released: "2017-03-21T00:00:00Z"

@@ -9,7 +9,7 @@ work_iri: https://www.wikidata.org/wiki/Q2032398
 edition_iri: https://www.wikidata.org/wiki/Q140236361
 series: MaddAddam Trilogy
 format:
-  aisn: B004FTGCK4
+  asin: B004FTGCK4
   narrators:
     - John Chancer
   date_released: "2005-01-21T00:00:00Z"

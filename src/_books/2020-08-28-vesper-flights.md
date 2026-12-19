@@ -8,7 +8,7 @@ date_started: "2020-08-28T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q117479865
 edition_iri: https://www.wikidata.org/wiki/Q140236412
 format:
-  aisn: B083QKYKGF
+  asin: B083QKYKGF
   narrators:
     - Helen Macdonald
   date_released: "2020-08-27T00:00:00Z"

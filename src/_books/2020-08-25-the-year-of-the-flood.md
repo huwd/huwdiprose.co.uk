@@ -9,7 +9,7 @@ work_iri: https://www.wikidata.org/wiki/Q4352956
 edition_iri: https://www.wikidata.org/wiki/Q140236411
 series: MaddAddam Trilogy
 format:
-  aisn: B004FTII2O
+  asin: B004FTII2O
   narrators:
     - Lorelei King
   date_released: "2019-02-07T00:00:00Z"

@@ -9,7 +9,7 @@ work_iri: https://www.wikidata.org/wiki/Q17989172
 edition_iri: https://www.wikidata.org/wiki/Q140236369
 series: The Imperial Radch series
 format:
-  aisn: B00MH4EBC0
+  asin: B00MH4EBC0
   narrators:
     - Adjoa Andoh
   date_released: "2014-10-07T00:00:00Z"

@@ -8,7 +8,7 @@ year_published: 2020
 date_started: "2020-08-20T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q91452788
 format:
-  aisn: B087RQ8LYP
+  asin: B087RQ8LYP
   narrators:
     - Emily Woo Zeller
   date_released: "2020-05-26T00:00:00Z"

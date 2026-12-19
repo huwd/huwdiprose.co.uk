@@ -7,7 +7,7 @@ year_published: 2019
 date_started: "2020-02-11T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q85802021
 format:
-  aisn: B07QTBYGBQ
+  asin: B07QTBYGBQ
   narrators:
     - Sean Carroll
   date_released: "2019-09-10T00:00:00Z"

@@ -7,7 +7,7 @@ date_started: "2020-12-20T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q98178602
 edition_iri: https://www.wikidata.org/wiki/Q140236451
 format:
-  aisn: B07J1XQSNK
+  asin: B07J1XQSNK
   narrators:
     - James Clear
   date_released: "2018-10-18T00:00:00Z"

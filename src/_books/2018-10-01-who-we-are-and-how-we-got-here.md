@@ -7,7 +7,7 @@ date_started: "2018-10-01T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q54489223
 edition_iri: https://www.wikidata.org/wiki/Q140236257
 format:
-  aisn: B07DNH1BKS
+  asin: B07DNH1BKS
   narrators:
     - John Lescault
   date_released: "2018-06-18T00:00:00Z"

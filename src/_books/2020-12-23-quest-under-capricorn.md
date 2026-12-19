@@ -8,7 +8,7 @@ date_started: "2020-12-23T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q114051049
 edition_iri: https://www.wikidata.org/wiki/Q140236453
 format:
-  aisn: B004F406HE
+  asin: B004F406HE
   narrators:
     - David Attenborough
   date_released: "2008-04-15"
