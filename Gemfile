@@ -29,3 +29,5 @@ gem "rdf-turtle", "~> 3.3"
 gem "rdf-isomorphic", "~> 3.3"
 gem "json-ld", "~> 3.3"
 gem "ostruct" # rdf requires it; leaves the default gems in Ruby 3.5
+
+gem "shacl", "~> 0.4"
