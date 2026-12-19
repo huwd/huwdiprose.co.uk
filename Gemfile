@@ -18,7 +18,7 @@ gem "base64"
 # `require "bundler/setup"` would try to verify these against the full
 # Gemfile.lock and fail with Bundler::GemNotFound, since they were
 # never actually installed - confirmed by an actual failed Pages build.
-gem "wikidata_adaptor"
+gem "wikidata_adaptor", "~> 2.0"
 gem "dotenv"
 
 # Used by scripts/check_webid.rb to parse the WebID profile (Turtle and
