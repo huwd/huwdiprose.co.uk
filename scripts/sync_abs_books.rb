@@ -189,7 +189,6 @@ class AbsBookSync
     fm.merge!(
       "authors"     => record.authors,
       "work_iri"    => "https://www.wikidata.org/wiki/Q",
-      "edition_iri" => "https://www.wikidata.org/wiki/Q",
       "categories"  => "book",
       "version"     => "1.0.0",
     )
@@ -199,13 +198,12 @@ class AbsBookSync
     fm["date_finished"] = finished_iso         if finished_iso
 
     unless record.narrators.empty? && record.asin.nil? && duration.nil?
-      format_block = {}
+      format_block = { "type" => "Audiobook" }
       format_block["asin"]      = record.asin        if record.asin
       format_block["narrators"] = record.narrators    unless record.narrators.empty?
       format_block["runtime"]   = duration            if duration
       format_block["publisher"] = { "name" => record.publisher } if record.publisher
-      format_block["type"]      = "Audiobook"
-      fm["format"] = format_block
+      fm["formats"] = [format_block]
     end
 
     "---\n#{YAML.dump(fm).sub(/\A---\n/, '')}---\n\n"

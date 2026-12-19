@@ -15,6 +15,7 @@ class EditionDiffGenerator
 
   AUDIOBOOK_QID = "Q122731938"
   PRINT_QID     = "Q3331189"
+  EBOOK_QID     = "Q128093"
   ENGLISH_QID   = "Q1860"
 
   # Work P31 values we defer to manual handling (no conventional edition concept).
@@ -33,7 +34,7 @@ class EditionDiffGenerator
 
     targets = books.select { |file, fm|
       complete_wikidata_iri?(fm['work_iri']) &&
-        !complete_wikidata_iri?(fm['edition_iri']) &&
+        formats_needing_edition(fm).any? &&
         (title_filter.nil? || fm['title'].to_s.downcase.include?(title_filter.downcase))
     }
 
@@ -95,48 +96,57 @@ class EditionDiffGenerator
         save_hardcover_ids({ slug => hardcover_ids[slug] })
       end
 
-      # Determine edition type
-      date_finished = fm['date_finished']
-      is_audiobook  = (abs_record && date_finished) ||
-                      hc_record&.edition&.reading_format == "Listened"
+      # One proposal per format still without an edition.
+      formats_needing_edition(fm).each do |index, entry|
+        diff_slug = index.zero? ? slug : "#{slug}-#{index + 1}"
+        print "    format #{index + 1}#{entry['type'] ? " (#{entry['type']})" : ''}: " if formats_of(fm).size > 1
+        # The format's own type and identifiers come first; the title
+        # lookups fill the gaps.
+        date_finished = fm['date_finished']
+        is_audiobook  = if entry['type']
+                          entry['type'] == 'Audiobook'
+                        else
+                          (abs_record && date_finished) || hc_record&.edition&.reading_format == "Listened"
+                        end
 
-      asin   = abs_record&.asin   || hc_record&.edition&.asin
-      isbn13 = hc_record&.edition&.isbn_13
+        asin   = entry['asin']   || abs_record&.asin || hc_record&.edition&.asin
+        isbn13 = entry['isbn13'] || hc_record&.edition&.isbn_13
 
-      # Search Wikidata for an existing edition
-      edition_match = matcher.find(asin: asin, isbn13: isbn13, work_qid: work_qid)
+        # Search Wikidata for an existing edition
+        edition_match = matcher.find(asin: asin, isbn13: isbn13, work_qid: work_qid)
 
-      # Only link an existing edition if the format matches what was consumed.
-      # A p629_link print edition must not override confirmed audiobook detection —
-      # it would write the wrong edition_iri. The print P747 link is handled separately.
-      right_type_match = edition_match &&
-        (!is_audiobook || edition_match.p31 == AUDIOBOOK_QID)
+        # Only link an existing edition if the format matches what was consumed.
+        # A p629_link print edition must not override confirmed audiobook detection —
+        # it would write the wrong edition_iri. The print P747 link is handled separately.
+        right_type_match = edition_match &&
+          (!is_audiobook || edition_match.p31 == AUDIOBOOK_QID)
 
-      if right_type_match
-        p747_exists = sparql.query("SELECT * WHERE { wd:#{work_qid} wdt:P747 wd:#{edition_match.qid} }").any?
-        sleep(0.3)
+        if right_type_match
+          p747_exists = sparql.query("SELECT * WHERE { wd:#{work_qid} wdt:P747 wd:#{edition_match.qid} }").any?
+          sleep(0.3)
 
-        if p747_exists
-          puts "frontmatter_only (#{edition_match.match_method})"
-          write_diff(slug, frontmatter_only_diff(file, fm, work_qid, edition_match))
-          results[:frontmatter_only] << title
+          if p747_exists
+            puts "frontmatter_only (#{edition_match.match_method})"
+            write_diff(diff_slug, with_entry(frontmatter_only_diff(file, fm, work_qid, edition_match), index, entry))
+            results[:frontmatter_only] << title
+          else
+            puts "link (#{edition_match.match_method})"
+            write_diff(diff_slug, with_entry(link_diff(file, fm, work_qid, edition_match), index, entry))
+            results[:link] << title
+          end
+        elsif is_audiobook
+          puts "create_edition [audiobook]"
+          write_diff(diff_slug, with_entry(create_audiobook_diff(file, fm, work_qid, abs_record, hc_record, narrator_cache), index, entry))
+          results[:create] << title
+        elsif isbn13
+          puts "create_edition [print]"
+          write_diff(diff_slug, with_entry(create_print_diff(file, fm, work_qid, hc_record), index, entry))
+          results[:create] << title
         else
-          puts "link (#{edition_match.match_method})"
-          write_diff(slug, link_diff(file, fm, work_qid, edition_match))
-          results[:link] << title
+          puts "review (insufficient data)"
+          write_diff(diff_slug, with_entry(review_diff(file, fm, work_qid, "insufficient_data: no ASIN or ISBN-13 found"), index, entry))
+          results[:review] << title
         end
-      elsif is_audiobook
-        puts "create_edition [audiobook]"
-        write_diff(slug, create_audiobook_diff(file, fm, work_qid, abs_record, hc_record, narrator_cache))
-        results[:create] << title
-      elsif isbn13
-        puts "create_edition [print]"
-        write_diff(slug, create_print_diff(file, fm, work_qid, hc_record))
-        results[:create] << title
-      else
-        puts "review (insufficient data)"
-        write_diff(slug, review_diff(file, fm, work_qid, "insufficient_data: no ASIN or ISBN-13 found"))
-        results[:review] << title
       end
     end
 
@@ -332,6 +342,33 @@ class EditionDiffGenerator
       'review_flags'        => [reason],
       'sources_used'        => [],
     }
+  end
+
+  # Mark which formats entry a proposal is for, and keep the identifiers
+  # recorded on it. A created edition gets the recorded ASIN (audiobook) or
+  # ISBN-13 (print) even when the lookup found none, and where the lookup
+  # found a different one the recorded value wins and the difference is
+  # flagged for review.
+  def with_entry(diff, index, entry)
+    diff['format_index'] = index
+    return diff unless diff['action'] == 'create_edition'
+
+    if entry['type'] == 'Digital Book' && diff['proposed_statements'].none? { |st| st['property'] == 'P437' }
+      diff['proposed_statements'] << stmt('P437', 'qid', EBOOK_QID, note: 'ebook')
+    end
+
+    prop, recorded = diff['edition_type'] == 'audiobook' ? ['P5749', entry['asin']] : ['P212', entry['isbn13']]
+    return diff unless recorded
+
+    found = diff['proposed_statements'].find { |st| st['property'] == prop }
+    if found.nil?
+      diff['proposed_statements'] << stmt(prop, 'string', recorded.to_s)
+    elsif found['value'].to_s.delete('-') != recorded.to_s
+      diff['review_flags'] = Array(diff['review_flags']) + ["#{prop}: lookup found #{found['value']}, using the recorded #{recorded}"]
+      diff['confidence']   = 'low'
+      found['value'] = recorded.to_s
+    end
+    diff
   end
 
   def write_diff(slug, diff)

@@ -70,7 +70,6 @@ class DraftBookCreator
       "title"       => record.title,
       "authors"     => record.authors,
       "work_iri"    => "https://www.wikidata.org/wiki/Q",
-      "edition_iri" => "https://www.wikidata.org/wiki/Q",
       "date_started"=> started_iso,
       "categories"  => "book",
       "published"   => false,
@@ -80,13 +79,12 @@ class DraftBookCreator
     fm["series"] = record.series.first if record.series.any?
 
     unless record.narrators.empty? && record.asin.nil? && duration.nil?
-      format_block = {}
+      format_block = { "type" => "Audiobook" }
       format_block["asin"]      = record.asin        if record.asin
       format_block["narrators"] = record.narrators    unless record.narrators.empty?
       format_block["runtime"]   = duration            if duration
       format_block["publisher"] = { "name" => record.publisher } if record.publisher
-      format_block["type"]      = "Audiobook"
-      fm["format"] = format_block
+      fm["formats"] = [format_block]
     end
 
     "---\n#{YAML.dump(fm).sub(/\A---\n/, '')}---\n\n"
