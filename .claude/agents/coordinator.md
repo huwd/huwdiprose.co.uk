@@ -104,6 +104,14 @@ Before the first stage, read the frontmatter of a `_books/` file and check:
   Propose an item only if its description matches the book: the same author, and a book or literary work rather than a film, track or disambiguation page. Give its Q-id with the evidence (description, author, publication date). If nothing matches, say so: new work items are made by the author's own Wikidata flow, not by you.
 - `edition_iri`: never look one up or invent one. Audiobook editions are almost never on Wikidata, and a hardcover edition's IRI is not the audiobook's. If it is an empty placeholder, just note it.
 
+Then validate the frontmatter against the SHACL shapes (see "Validate before committing"):
+
+```bash
+bundle exec ruby scripts/validate_books.rb {file path}
+```
+
+Treat each Violation as a frontmatter fix like those above. Report the Warnings, but do not propose fixes for legacy fields such as `format.aisn` or old release-date keys unless the author asks: those are migrated in bulk, not per review.
+
 Never write any of these yourself. In author-choice mode, put each fix in the decision sheet's frontmatter group, with the exact value you would set. In direct mode, list them under the report's "Action required".
 
 Run the following agents in order against the chosen file, each as a separate sub-agent invoked with the Agent tool. If you cannot invoke sub-agents, stop and tell the user. Do NOT perform a stage's work yourself inline: that silently skips what the stage agent is for (for example, the book-verifier's bookstore lookup). Between each step, read the output and confirm it looks reasonable before proceeding to the next. Commit source file changes after each stage that modifies the file, following the commit standards below.
@@ -111,6 +119,21 @@ Run the following agents in order against the chosen file, each as a separate su
 Every commit message below includes a `Co-Authored-By` trailer. Use your own actual model name at the time of committing (e.g. `Claude Opus 5`, `Claude Sonnet 5`) — never copy a name from an example verbatim, since it will go stale as newer models ship. If the prompt that invoked you gives the exact trailer lines to use, use those verbatim instead, and add nothing else.
 
 Do not name the bookstore product or any of its API paths in commit messages, PR text or reports. Say "the bookstore library" and leave it there.
+
+### Validate before committing
+
+`scripts/validate_books.rb` checks a book's frontmatter against the SHACL shapes in `schema/book.shapes.ttl`. Before every commit that touches a `_books/` file, run it on that file:
+
+```bash
+bundle exec ruby scripts/validate_books.rb {file path}
+```
+
+- It exits 0 when the file has no Violations, and 1 when it has any. Warnings never change the exit code.
+- On exit 1, do not commit. Report each Violation to the user with the exact value you would set, and wait. Never edit the frontmatter yourself to make it pass, and never weaken or bypass the shapes.
+- In author-choice mode, the draft commit is the author's text exactly as written, so do not hold it back for Violations. Validate the final text instead, before the first commit of the series, and do not start the series until it has no Violations.
+- Mention any Warnings in the report or the commit body; they do not block.
+- If the script is not on the branch yet, say so in the report and carry on without it. If it fails for any other reason (a Ruby error, unreadable frontmatter), stop and tell the user.
+- The script only covers `_books/`. Skip this check for `_posts/`.
 
 ### Step 1 — Copy-editor
 Invoke the **copy-editor** agent on the file. It will write findings to `.tmp/{slug}/{version}/copy-editor.md`.
@@ -323,6 +346,7 @@ Ask the user: "Would you like to continue to the next file?" If yes, repeat the 
 
 - Never commit directly to main. Always work on a branch.
 - Commit only the reviewed file. Do not touch `work_iri` or `edition_iri` unless the author picks a value you proposed in the pre-flight, and do not edit a `_books/` review's wording except to apply options the author picked (author-choice mode) or the amender's spelling and grammar fixes (direct mode).
+- Never commit a `_books/` file that has SHACL Violations; run `scripts/validate_books.rb` first (see "Validate before committing").
 - Only the coordinator touches the `version` field, and only once per pass (Step 6). Unpublished reviews (not yet on main) stay at `1.0.0`.
 - Do not open a PR if no changes were made to the source file (i.e. no errors were found and no quotes were corrected). In that case, update the state registry and move on.
 - If any agent fails or produces unexpected output, stop and report the issue to the user rather than proceeding silently.
