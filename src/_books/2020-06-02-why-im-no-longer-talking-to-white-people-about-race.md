@@ -7,7 +7,7 @@ date_started: "2020-06-02T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q39050412
 edition_iri: https://www.wikidata.org/wiki/Q140236355
 format:
-  aisn: B06XGLP7NP
+  asin: B06XGLP7NP
   narrators:
     - Reni Eddo-Lodge
   date_released: "2017-06-01T00:00:00Z"

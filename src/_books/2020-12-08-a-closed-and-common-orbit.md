@@ -9,7 +9,7 @@ work_iri: https://www.wikidata.org/wiki/Q43625060
 edition_iri: https://www.wikidata.org/wiki/Q140236446
 series: Wayfarers
 format:
-  aisn: B01HIXNAOY
+  asin: B01HIXNAOY
   narrators:
     - Patricia Rodriguez
   date_released: "2016-10-20T00:00:00Z"

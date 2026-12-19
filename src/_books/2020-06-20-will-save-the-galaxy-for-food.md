@@ -9,7 +9,7 @@ work_iri: https://www.wikidata.org/wiki/Q29832540
 edition_iri: https://www.wikidata.org/wiki/Q140236364
 series: Jacques McKeown
 format:
-  aisn: B06WLGX93W
+  asin: B06WLGX93W
   narrators:
     - Yahtzee Croshaw
   date_released: "2017-02-14T00:00:00Z"

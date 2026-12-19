@@ -7,7 +7,7 @@ year_published: 2011
 date_started: "2020-11-28T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q7733522
 format:
-  aisn: B005H0KP1M
+  asin: B005H0KP1M
   narrators:
     - David Tse
   date_released: "2011-08-16T00:00:00Z"

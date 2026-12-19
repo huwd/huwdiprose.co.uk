@@ -9,7 +9,7 @@ work_iri: https://www.wikidata.org/wiki/Q16204596
 edition_iri: https://www.wikidata.org/wiki/Q140236413
 series: MaddAddam Trilogy
 format:
-  aisn: B00JV4CBY4
+  asin: B00JV4CBY4
   narrators:
     - Bernadette Dunne
     - Bob Walter

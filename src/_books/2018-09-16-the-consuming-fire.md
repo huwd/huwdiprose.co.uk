@@ -9,7 +9,7 @@ work_iri: https://www.wikidata.org/wiki/Q60749168
 edition_iri: https://www.wikidata.org/wiki/Q140236230
 series: The Interdependency
 format:
-  aisn: B07HNM8X4Y
+  asin: B07HNM8X4Y
   narrators:
     - Wil Wheaton
   date_released: "2018-10-16T00:00:00Z"

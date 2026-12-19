@@ -8,7 +8,7 @@ date_started: "2020-08-11T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q117479841
 edition_iri: https://www.wikidata.org/wiki/Q140236376
 format:
-  aisn: B07TS4ZDLL
+  asin: B07TS4ZDLL
   narrators:
     - Sarfraz Manzoor
   date_released: "2019-07-04T00:00:00Z"

@@ -16,7 +16,7 @@ date_started: "2020-06-14T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q96075523
 edition_iri: https://www.wikidata.org/wiki/Q140236363
 format:
-  aisn: B071CQ77S3
+  asin: B071CQ77S3
   narrators:
     - Nikesh Shukla
     - Varaidzo

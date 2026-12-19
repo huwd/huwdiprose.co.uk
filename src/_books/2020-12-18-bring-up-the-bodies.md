@@ -10,7 +10,7 @@ work_iri: https://www.wikidata.org/wiki/Q3644822
 edition_iri: https://www.wikidata.org/wiki/Q140236449
 series: The Wolf Hall Trilogy
 format:
-  aisn: B0080E6RPU
+  asin: B0080E6RPU
   narrators:
     - Simon Vance
   date_released: "2012-05-12T00:00:00Z"
