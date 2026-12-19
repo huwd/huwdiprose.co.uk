@@ -102,7 +102,7 @@ Before the first stage, read the frontmatter of a `_books/` file and check:
   ```
 
   Propose an item only if its description matches the book: the same author, and a book or literary work rather than a film, track or disambiguation page. Give its Q-id with the evidence (description, author, publication date). If nothing matches, say so: new work items are made by the author's own Wikidata flow, not by you.
-- `edition_iri`: never look one up or invent one. Audiobook editions are almost never on Wikidata, and a hardcover edition's IRI is not the audiobook's. If it is an empty placeholder, just note it.
+- `edition_iri` (inside each `formats` entry): never look one up or invent one. Audiobook editions are almost never on Wikidata, and a hardcover edition's IRI is not the audiobook's. If an entry has none, just note it.
 
 Then validate the frontmatter against the SHACL shapes (see "Validate before committing"):
 
@@ -110,7 +110,7 @@ Then validate the frontmatter against the SHACL shapes (see "Validate before com
 bundle exec ruby scripts/validate_books.rb {file path}
 ```
 
-Treat each Violation as a frontmatter fix like those above. Report the Warnings, but do not propose fixes for legacy fields such as `format.aisn` or old release-date keys unless the author asks: those are migrated in bulk, not per review.
+Treat each Violation as a frontmatter fix like those above. Report the Warnings, but do not propose fixes for legacy fields such as `formats[].aisn` or old release-date keys unless the author asks: those are migrated in bulk, not per review.
 
 Never write any of these yourself. In author-choice mode, put each fix in the decision sheet's frontmatter group, with the exact value you would set. In direct mode, list them under the report's "Action required".
 

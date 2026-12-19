@@ -110,7 +110,7 @@ paths by name. If a multi-book review in `_reviews/` lists the book in
 `books_reviewed`, update that URL to the new date too.
 
 For every **new** stub, open it and re-check title, authors, dates, and the
-`format` block look complete and plausible.
+`formats` entry look complete and plausible.
 
 ## Step 5 — Rate newly finished books
 
@@ -177,8 +177,10 @@ Return the PR URL. Do not push or open a PR without explicit confirmation.
 
 - Requires `AUDIOBOOKSTORE_HOST_LAN`, `AUDIOBOOKSTORE_JWT_TOKEN`, `AUDIOBOOKSTORE_LIBRARY_ID`, and optionally `AUDIOBOOKSTORE_HOST`, available only through `with-secrets`
   (`scripts/support/helpers.rb` loads dotenv automatically).
-- `work_iri`/`edition_iri` are written as placeholder `https://www.wikidata.org/wiki/Q`
-  — backfilling those is a separate step, covered by the `wikidata-books` skill.
+- `work_iri` is written as the placeholder `https://www.wikidata.org/wiki/Q`, and
+  the audiobook goes in `formats` with no `edition_iri`. Backfilling both is a
+  separate step: `scripts/generate_edition_diffs.rb` proposes an edition for each
+  `formats` entry without one.
 - Never edit `IGNORE_IDS`/`IGNORE_FINISH_DATES` to hide a real bug — they exist
   for genuine one-off exclusions (e.g. bulk import artifacts), not as a patch
   for broken matching logic.
