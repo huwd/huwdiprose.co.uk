@@ -164,6 +164,16 @@ hd:RatedWhenFinishedShape
   ) ;
   sh:message "rating and date_finished must appear together" .
 
+# A review's URL is keyed on its review date, so a review must have one.
+hd:ReviewDatedShape
+  a sh:NodeShape ;
+  sh:targetClass hd:BookRecord ;
+  sh:or (
+    [ sh:not [ sh:property [ sh:path hd:categories ; sh:hasValue "review book" ] ] ]
+    [ sh:property [ sh:path hd:publishDate ; sh:minCount 1 ] ]
+  ) ;
+  sh:message "a 'review book' needs a date: (the review date sets its URL)" .
+
 # Targeted directly, not through sh:node, so each problem gets its own result.
 hd:FormatShape
   a sh:NodeShape ;
