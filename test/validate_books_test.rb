@@ -37,7 +37,7 @@ class ValidateBooksTest < Minitest::Test
   }.freeze
 
   # Validate one book and return [[severity, message], ...].
-  def results(frontmatter, filename: "2023-11-28-invisible-women.md")
+  def results(frontmatter, filename: "2023-12-02-invisible-women.md")
     Dir.mktmpdir do |dir|
       path = File.join(dir, filename)
       File.write(path, "#{YAML.dump(frontmatter)}---\n")
@@ -78,7 +78,7 @@ class ValidateBooksTest < Minitest::Test
   end
 
   def test_in_progress_book_without_rating_or_finish_conforms
-    assert_empty results(without("rating", "date_finished"))
+    assert_empty results(without("rating", "date_finished"), filename: "2023-11-28-invisible-women.md")
   end
 
   def test_unquoted_yaml_timestamps_are_accepted
@@ -174,8 +174,15 @@ class ValidateBooksTest < Minitest::Test
     assert_warning(/format.runtime should read/, results(with("format" => { "runtime" => "9 hrs and 59 mins" })))
   end
 
-  def test_filename_date_mismatch_only_warns
-    assert_warning(/filename date does not match/, results(VALID, filename: "2023-12-02-invisible-women.md"))
+  def test_filename_uses_the_finish_date
+    assert_empty results(VALID, filename: "2023-12-02-invisible-women.md")
+    assert_warning(/filename date should be date_finished/, results(VALID, filename: "2023-11-28-invisible-women.md"))
+  end
+
+  def test_in_progress_filename_uses_the_start_date
+    in_progress = without("rating", "date_finished")
+    assert_empty results(in_progress, filename: "2023-11-28-invisible-women.md")
+    assert_warning(/filename date should be date_finished/, results(in_progress, filename: "2023-12-02-invisible-women.md"))
   end
 
   # --- The collection -------------------------------------------------------
