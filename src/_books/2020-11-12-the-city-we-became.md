@@ -8,8 +8,6 @@ edition_iri: https://www.wikidata.org/wiki/Q140236417
 format:
   narrators:
     - Robin Miles
-  date_purchased: "2020-10-25T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 16 hours and 11 minutes
   type: Audiobook

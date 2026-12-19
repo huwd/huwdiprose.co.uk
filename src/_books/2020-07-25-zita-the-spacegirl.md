@@ -14,7 +14,6 @@ format:
     name: First Second
   language: English
   pages: 192
-  date_purchased: "2020-06-16T00:00:00Z"
 title: Zita the Spacegirl
 rating: 5
 date: 2020-09-29

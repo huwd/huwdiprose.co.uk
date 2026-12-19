@@ -11,8 +11,6 @@ format:
   asin: B06WLGX93W
   narrators:
     - Yahtzee Croshaw
-  date_purchased: "2020-06-20T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 10 hours and 20 minutes
   type: Audiobook

@@ -9,8 +9,6 @@ format:
     membership: B07BVZK3XQ
   narrators:
     - Zainab Jah
-  date_purchased: "2020-12-21T00:00:00Z"
-  version: Unabridged
   runtime: 18 hours and 9 minutes
   type: Audiobook
   publisher:

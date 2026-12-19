@@ -27,8 +27,6 @@ format:
     - Reni Eddo-Lodge
     - Wei Ming Kam
     - Darren Chetty
-  date_purchased: "2020-06-14T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 7 hours and 1 minute
   type: Audiobook

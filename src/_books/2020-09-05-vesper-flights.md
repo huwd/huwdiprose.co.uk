@@ -9,8 +9,6 @@ format:
   asin: B083QKYKGF
   narrators:
     - Helen Macdonald
-  date_purchased: "2020-08-26T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 10 hours and 23 minutes
   type: Audiobook

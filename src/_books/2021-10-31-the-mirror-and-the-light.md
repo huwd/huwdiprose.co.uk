@@ -1,6 +1,5 @@
 ---
 date_finished: "2021-10-31T00:00:00Z"
-genre: Literature & Fiction > Genre Fiction
 authors:
   - Hilary Mantel
 series_entry: 3
@@ -13,8 +12,6 @@ format:
     membership: "1528880005"
   narrators:
     - Ben Miles
-  date_purchased: "2021-09-13T00:00:00Z"
-  version: Unabridged
   runtime: 38 hours and 11 minutes
   type: Audiobook
   publisher:

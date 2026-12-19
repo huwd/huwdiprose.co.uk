@@ -11,8 +11,6 @@ format:
   asin: B014TE8M3E
   narrators:
     - Adjoa Andoh
-  date_purchased: "2020-06-30T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 10 hours and 53 minutes
   type: Audiobook

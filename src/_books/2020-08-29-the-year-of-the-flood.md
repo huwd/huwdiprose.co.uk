@@ -11,8 +11,6 @@ format:
   asin: B004FTII2O
   narrators:
     - Lorelei King
-  date_purchased: "2020-08-19T00:00:00Z"
-  version: Unabridged Audiobook
   language: English
   runtime: 12 hours and 46 minutes
   type: Audiobook

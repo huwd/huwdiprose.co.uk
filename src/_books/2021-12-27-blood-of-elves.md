@@ -1,6 +1,5 @@
 ---
 date_finished: "2021-12-27T00:00:00Z"
-genre: Science Fiction & Fantasy > Fantasy
 authors:
   - Andrzej Sapkowski
 series_entry: 1
@@ -12,14 +11,11 @@ format:
     membership: B00IDO9FRE
   narrators:
     - Peter Kenny
-  image_url: https://m.media-amazon.com/images/I/41xrEwH-KgL._SL500_.jpg
-  url: https://www.audible.co.uk/pd/Blood-of-Elves-Audiobook/B00IDO9FRE
   language: English
   runtime: 11 hours and 11 minutes
   type: Audiobook
   publisher:
     name: Orion Publishing Group
-    publisher_link: https://www.audible.co.uk/search?searchProvider=Orion+Publishing+Group
 title: Blood of Elves
 rating: 3
 ---

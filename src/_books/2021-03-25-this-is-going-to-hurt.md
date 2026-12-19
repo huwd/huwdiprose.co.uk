@@ -10,8 +10,6 @@ format:
     membership: B07BVZK3XQ
   narrators:
     - Adam Kay
-  date_purchased: "2021-03-21T00:00:00Z"
-  version: Unabridged
   runtime: 5 hours and 47 minutes
   type: Audiobook
   publisher:

@@ -1,6 +1,5 @@
 ---
 date_finished: "2021-12-28T00:00:00Z"
-genre: Science Fiction & Fantasy > Fantasy
 authors:
   - Andrzej Sapkowski
 series_entry: 2
@@ -12,14 +11,11 @@ format:
     membership: B00IT5XSM0
   narrators:
     - Peter Kenny
-  image_url: https://m.media-amazon.com/images/I/51aIkHxVftL._SL500_.jpg
-  url: https://www.audible.co.uk/pd/Time-of-Contempt-Audiobook/B00IT5XSM0
   language: English
   runtime: 12 hours and 13 minutes
   type: Audiobook
   publisher:
     name: Orion Publishing Group
-    publisher_link: https://www.audible.co.uk/search?searchProvider=Orion+Publishing+Group
 title: Time of Contempt
 rating: 3
 ---

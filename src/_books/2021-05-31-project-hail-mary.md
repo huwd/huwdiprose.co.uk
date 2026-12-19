@@ -9,8 +9,6 @@ format:
     membership: B07BVZK3XQ
   narrators:
     - Ray Porter
-  date_purchased: "2021-05-29T00:00:00Z"
-  version: Unabridged
   runtime: 16 hours and 10 minutes
   type: Audiobook
   publisher:

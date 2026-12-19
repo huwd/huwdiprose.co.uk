@@ -9,8 +9,6 @@ format:
   asin: B005H0KP1M
   narrators:
     - David Tse
-  date_purchased: "2020-08-18T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 9 hours and 59 minutes
   type: Audiobook

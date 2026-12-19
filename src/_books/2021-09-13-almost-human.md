@@ -12,8 +12,6 @@ format:
     membership: B07L9F4CFG
   narrators:
     - Donald Corren
-  date_purchased: "2021-08-19T00:00:00Z"
-  version: Unabridged
   runtime: 6 hours and 34 minutes
   type: Audiobook
   publisher:

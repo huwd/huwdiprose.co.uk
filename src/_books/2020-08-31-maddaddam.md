@@ -13,8 +13,6 @@ format:
     - Bernadette Dunne
     - Bob Walter
     - Robbie Daymond
-  date_purchased: "2020-08-19T00:00:00Z"
-  version: Unabridged Audiobook
   language: English
   runtime: 13 hours and 21 minutes
   type: Audiobook

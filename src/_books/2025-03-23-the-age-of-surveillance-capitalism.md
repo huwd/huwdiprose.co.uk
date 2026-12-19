@@ -10,8 +10,6 @@ format:
     membership: B07BVZK3XQ
   narrators:
     - Nicol Zanzarella
-  date_purchased: "2019-10-29T00:00:00Z"
-  version: Unabridged
   runtime: 24 hours and 16 minutes
   type: Audiobook
   publisher:

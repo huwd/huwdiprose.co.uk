@@ -10,8 +10,6 @@ format:
     membership: B07BVZK3XQ
   narrators:
     - Sean Runnette
-  date_purchased: "2021-01-20T00:00:00Z"
-  version: Unabridged
   runtime: 13 hours and 13 minutes
   type: Audiobook
   publisher:

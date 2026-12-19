@@ -3,8 +3,6 @@ title: Land of Big Numbers
 authors:
   - Te-Ping Chen
 format:
-  dimensions: 13.5 x 2.2 x 21.6 cm
-  date_purchased: "2021-05-18T00:00:00Z"
   pages: 256
   language: English
   isbn13: '9781471190599'

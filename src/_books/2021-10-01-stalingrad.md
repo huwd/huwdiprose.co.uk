@@ -1,6 +1,5 @@
 ---
 date_finished: "2021-10-01T00:00:00Z"
-genre: Literature & Fiction > Genre Fiction
 authors:
   - Vasily Grossman
   - Robert Chandler
@@ -13,14 +12,11 @@ format:
   narrators:
     - Elliot Levey
     - Leighton Pugh
-  date_purchased: "2021-08-20T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 37 hours and 13 minutes
   type: Audiobook
   publisher:
     name: Penguin Audio
 title: Stalingrad
-publisher_link: https://www.audible.co.uk/search?searchProvider=Penguin+Audio+
 rating: 4
 ---

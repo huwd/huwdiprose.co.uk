@@ -9,8 +9,6 @@ format:
   asin: B07GNNDGPM
   narrators:
     - Kevin Kenerly
-  date_purchased: "2020-08-17T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 12 hours and 13 minutes
   type: Audiobook

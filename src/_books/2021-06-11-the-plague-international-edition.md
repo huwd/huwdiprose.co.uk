@@ -9,8 +9,6 @@ format:
     membership: B07BVZK3XQ
   narrators:
     - James Jenner
-  date_purchased: "2021-04-22T00:00:00Z"
-  version: Unabridged
   runtime: 10 hours and 52 minutes
   type: Audiobook
   publisher:

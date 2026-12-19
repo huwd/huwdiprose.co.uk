@@ -9,8 +9,6 @@ format:
   asin: B008PTT3N8
   narrators:
     - Dominic West
-  date_purchased: "2020-06-30T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 7 hours and 5 minutes
   type: Audiobook

@@ -11,8 +11,6 @@ format:
   asin: B00W8DPMZU
   narrators:
     - Patricia Rodriguez
-  date_purchased: "2020-06-02T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 15 hours and 41 minutes
   type: Audiobook

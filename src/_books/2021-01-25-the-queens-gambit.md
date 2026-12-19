@@ -9,8 +9,6 @@ format:
     membership: B07BVZK3XQ
   narrators:
     - Amy Landon
-  date_purchased: "2021-01-10T00:00:00Z"
-  version: Unabridged
   runtime: 11 hours and 50 minutes
   type: Audiobook
   publisher:

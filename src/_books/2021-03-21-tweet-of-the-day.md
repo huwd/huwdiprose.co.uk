@@ -17,8 +17,6 @@ format:
     - Kate Humble
     - Liz Bonnin
     - Martin Hughes-Games
-  date_purchased: "2021-03-10T00:00:00Z"
-  version: Original recording
   runtime: 6 hours and 50 minutes
   type: Audiobook
   publisher:

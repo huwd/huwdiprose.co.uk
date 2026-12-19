@@ -11,8 +11,6 @@ format:
   asin: B004FTGCK4
   narrators:
     - John Chancer
-  date_purchased: "2020-06-14T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 12 hours and 22 minutes
   type: Audiobook
