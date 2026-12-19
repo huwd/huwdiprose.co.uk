@@ -16,7 +16,7 @@ format:
   url: https://www.audible.co.uk/pd/Sword-of-Destiny-Audiobook/B016VA8JNC
   language: English
   runtime: 12 hours and 57 minutes
-  type: Unabridged Audiobook
+  type: Audiobook
   publisher:
     name: Orion Publishing Group
     publisher_link: https://www.audible.co.uk/search?searchProvider=Orion+Publishing+Group

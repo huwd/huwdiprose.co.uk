@@ -19,7 +19,7 @@ format:
   url: https://www.audible.co.uk/pd/Lady-of-the-Lake-Audiobook/B01N3NNVAN
   language: English
   runtime: 20 hours and 16 minutes
-  type: Unabridged Audiobook
+  type: Audiobook
   publisher:
     name: Orion
 subtitle: The Witcher, Book 5

@@ -7,9 +7,9 @@ year_published: "2008"
 date_started: "2020-11-24T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q756604
 format:
-  type: paperback
+  type: Paperback
   isbn: "009952399X"
-  isbn13: 978-0099523994
+  isbn13: '9780099523994'
   publisher:
     name: Vintage
   language: English

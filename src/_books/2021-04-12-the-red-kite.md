@@ -12,7 +12,7 @@ format:
     name: Subbuteo Natural History Books, a division of C J WildBird Foods Ltd
   publication_date: "2007-12-11T00:00:00Z"
   isbn10: 1905268033
-  isbn13: 978-1905268030
+  isbn13: '9781905268030'
   date_purchased: "2021-10-11T00:00:00Z"
 date_started: "2021-04-12T00:00:00Z"
 rating: 5

@@ -17,7 +17,7 @@ format:
   url: https://www.audible.co.uk/pd/Blood-of-Elves-Audiobook/B00IDO9FRE
   language: English
   runtime: 11 hours and 11 minutes
-  type: Unabridged Audiobook
+  type: Audiobook
   publisher:
     name: Orion Publishing Group
     publisher_link: https://www.audible.co.uk/search?searchProvider=Orion+Publishing+Group

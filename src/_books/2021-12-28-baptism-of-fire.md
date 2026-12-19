@@ -17,7 +17,7 @@ format:
   url: https://www.audible.co.uk/pd/Baptism-of-Fire-Audiobook/B00JF6BFBS
   language: English
   runtime: 12 hours and 15 minutes
-  type: Unabridged Audiobook
+  type: Audiobook
   publisher:
     name: Orion Publishing Group
     publisher_link: https://www.audible.co.uk/search?searchProvider=Orion+Publishing+Group

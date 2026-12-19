@@ -8,7 +8,7 @@ date_started: "2022-06-02T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q114397287
 edition_iri: https://www.wikidata.org/wiki/Q140237141
 format:
-  bookFormat: Unabridged Audiobook
+  type: Audiobook
   identifier:
     membership: B09TMB36H6
   readBy:

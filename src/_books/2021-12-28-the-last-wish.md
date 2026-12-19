@@ -17,7 +17,7 @@ format:
   url: https://www.audible.co.uk/pd/The-Last-Wish-Audiobook/B00HWCA2VG
   language: English
   runtime: 10 hours and 27 minutes
-  type: Unabridged Audiobook
+  type: Audiobook
   publisher:
     name: Orion Publishing Group
     publisher_link: https://www.audible.co.uk/search?searchProvider=Orion+Publishing+Group

@@ -9,7 +9,7 @@ format:
   isbn10: 1471190595
   print_length: 256 pages
   language: English
-  isbn13: 978-1471190599
+  isbn13: '9781471190599'
   type: Hardcover
   publisher:
     name: Scribner UK
