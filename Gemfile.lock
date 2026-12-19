@@ -4,8 +4,7 @@ GEM
     addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     amazing_print (1.8.1)
-    api_adaptor (1.0.3)
-      addressable (~> 2.8)
+    api_adaptor (2.1.1)
       base64 (~> 0.3)
       bigdecimal (>= 3.3, < 5.0)
       link_header (~> 0.0.8)
@@ -278,8 +277,8 @@ GEM
     tsort (0.2.0)
     unicode-types (1.12.0)
     uri (1.1.1)
-    wikidata_adaptor (1.0.1)
-      api_adaptor (>= 1.0.0)
+    wikidata_adaptor (2.0.1)
+      api_adaptor (~> 2.1)
     zeitwerk (2.8.3)
 
 PLATFORMS
@@ -307,12 +306,12 @@ DEPENDENCIES
   rdf (~> 3.3)
   rdf-isomorphic (~> 3.3)
   rdf-turtle (~> 3.3)
-  wikidata_adaptor
+  wikidata_adaptor (~> 2.0)
 
 CHECKSUMS
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
   amazing_print (1.8.1) sha256=f53b4e1881f53f9663cb222840c7a027d0e61d46cc908366965739559c0d6d68
-  api_adaptor (1.0.3) sha256=2cec8c5bff9e0f94221e7851f498c4be4b2893803e919c2f83cf8ec8f5ab5340
+  api_adaptor (2.1.1) sha256=5b4ea7ca7bfc30a8aaf3bc418660cb79d558a46fdd2fb72930a947e68cf82eb0
   async (2.44.1) sha256=079bce0d019fb27cc58ec110fd9b9af4991d97b801d1c6cc6def1d1954dcf9b2
   async-container (0.38.0) sha256=71479d8551870d684e602f463d7b8368909c835a64e38b555e1821512ffffc88
   async-http (0.99.0) sha256=665eba5e530b05a9682c78b3aa5a51e97dd67b8b25b71ba76530b60cf6c26a11
@@ -427,7 +426,7 @@ CHECKSUMS
   tsort (0.2.0) sha256=9650a793f6859a43b6641671278f79cfead60ac714148aabe4e3f0060480089f
   unicode-types (1.12.0) sha256=7e26a4352cecc2a50325a3793df834b732581ca9f25c5e29f46f3378934363f6
   uri (1.1.1) sha256=379fa58d27ffb1387eaada68c749d1426738bd0f654d812fcc07e7568f5c57c6
-  wikidata_adaptor (1.0.1) sha256=10a7b873020b4d58350da9cf388ecda11fcba94bfe80613f4e5c2cb5489d3693
+  wikidata_adaptor (2.0.1) sha256=adeb7078c85e06a5af25c49022011cb121540f9e0782fc6867b91917ed424c2a
   zeitwerk (2.8.3) sha256=2c85125a8467ce069e20123d1e709a08955c9d29c118c25b46b7b7fafdbb92e5
 
 RUBY VERSION
