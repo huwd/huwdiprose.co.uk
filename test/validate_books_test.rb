@@ -22,6 +22,7 @@ class ValidateBooksTest < Minitest::Test
     "work_iri" => "https://www.wikidata.org/wiki/Q106771034",
     "edition_iri" => "https://www.wikidata.org/wiki/Q123916557",
     "categories" => "review book",
+    "date" => "2023-12-05",
     "version" => "1.0.0",
     "date_started" => "2023-11-28T00:00:00Z",
     "rating" => 4,
@@ -150,6 +151,11 @@ class ValidateBooksTest < Minitest::Test
 
   def test_misspelt_aisn_warns
     assert_warning(/format.aisn is a misspelling/, results(with("format" => { "aisn" => "B07N4NW2XH" })))
+  end
+
+  def test_review_without_date_is_rejected
+    assert_violation(/needs a date/, results(without("date")))
+    assert_empty results(without("date").merge("categories" => "book"))
   end
 
   def test_numeric_series_entry_conforms
