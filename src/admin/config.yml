@@ -48,7 +48,7 @@ collections:
       - { label: "Layout", name: "layout", widget: "hidden", default: "book" }
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Series", name: "series", widget: "string", required: false }
-      - { label: "Series Entry", name: "series_entry", widget: "string", required: false }
+      - { label: "Series Entry", name: "series_entry", widget: "number", value_type: "float", required: false, hint: "Position in the series, e.g. 2 or 0.5" }
       - { label: "Authors", name: "authors", widget: "list", summary: "{{fields.item}}" }
       - { label: "Work IRI", name: "work_iri", widget: "string", default: "https://www.wikidata.org/wiki/Q" }
       - { label: "Edition IRI", name: "edition_iri", widget: "string", default: "https://www.wikidata.org/wiki/Q" }

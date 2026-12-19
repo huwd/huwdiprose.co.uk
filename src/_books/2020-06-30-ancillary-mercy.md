@@ -2,7 +2,7 @@
 layout: book
 authors:
   - Ann Leckie
-series_entry: Book 3
+series_entry: 3
 year_published: 2015
 date_started: "2020-06-30T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q18003141

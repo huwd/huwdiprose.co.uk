@@ -2,7 +2,7 @@
 layout: book
 authors:
   - Margaret Atwood
-series_entry: Book 1
+series_entry: 1
 year_published: 2003
 date_started: "2020-06-14T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q2032398

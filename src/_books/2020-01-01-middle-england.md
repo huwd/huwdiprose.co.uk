@@ -2,7 +2,7 @@
 layout: book
 authors:
   - Jonathan Coe
-series_entry: Book 3
+series_entry: 3
 year_published: 2019
 date_started: "2020-01-01T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q62992042

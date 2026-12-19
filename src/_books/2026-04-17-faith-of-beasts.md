@@ -1,7 +1,7 @@
 ---
 layout: book
 title: The Faith of Beasts
-series_entry: Book 2
+series_entry: 2
 series: Captive's War
 authors:
   - James S. A. Corey

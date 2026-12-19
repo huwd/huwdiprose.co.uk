@@ -2,7 +2,7 @@
 layout: book
 authors:
   - Ann Leckie
-series_entry: Book 1
+series_entry: 1
 year_published: "2020-06-14T00:00:00Z"
 date_started: "2020-06-14T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q17001721

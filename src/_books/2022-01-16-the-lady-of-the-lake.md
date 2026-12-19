@@ -3,7 +3,7 @@ date_finished: "2022-01-25T00:00:00Z"
 authors:
   - Andrzej Sapkowski
   - David French - translator
-series_entry: Book 5
+series_entry: 5
 metadata:
   date_scraped: "2022-01-27T00:00:00Z"
 date_started: "2022-01-16T00:00:00Z"

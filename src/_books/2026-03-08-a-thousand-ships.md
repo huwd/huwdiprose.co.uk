@@ -1,7 +1,6 @@
 ---
 layout: book
 title: A Thousand Ships
-series_entry: ""
 authors:
   - Natalie Haynes
 work_iri: https://www.wikidata.org/wiki/Q107174399

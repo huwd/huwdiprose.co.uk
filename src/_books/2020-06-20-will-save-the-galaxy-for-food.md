@@ -2,7 +2,7 @@
 layout: book
 authors:
   - Yahtzee Croshaw
-series_entry: Book 1
+series_entry: 1
 year_published: 2017
 date_started: "2020-06-20T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q29832540

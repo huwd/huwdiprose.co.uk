@@ -3,7 +3,7 @@ date_finished: "2021-10-31T00:00:00Z"
 genre: Literature & Fiction > Genre Fiction
 authors:
   - Hilary Mantel
-series_entry: Book 3
+series_entry: 3
 date_started: "2021-10-11T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q7751674
 edition_iri: https://www.wikidata.org/wiki/Q140237118

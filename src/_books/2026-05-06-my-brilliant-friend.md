@@ -2,7 +2,7 @@
 layout: book
 title: My Brilliant Friend
 series: Neapolitan Novels
-series_entry: "1"
+series_entry: 1
 authors:
   - Elena Ferrante
 work_iri: https://www.wikidata.org/wiki/Q22263533

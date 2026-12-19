@@ -2,7 +2,7 @@
 date_finished: "2021-03-23T00:00:00Z"
 authors:
   - Iain M. Banks
-series_entry: Book 1
+series_entry: 1
 date_started: "2021-03-21T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q261728
 edition_iri: https://www.wikidata.org/wiki/Q140237099

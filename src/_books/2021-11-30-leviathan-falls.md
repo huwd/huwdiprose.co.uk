@@ -2,7 +2,7 @@
 date_finished: "2021-12-04T00:00:00Z"
 authors:
   - James S.A. Corey
-series_entry: Book 9
+series_entry: 9
 date_started: "2021-11-30T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q107316509
 edition_iri: https://www.wikidata.org/wiki/Q140237132

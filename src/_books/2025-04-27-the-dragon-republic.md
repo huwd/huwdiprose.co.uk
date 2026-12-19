@@ -2,7 +2,7 @@
 date_finished: 2025-05-04T01:44:00.000Z
 title: The Dragon Republic
 series: The Poppy War Trilogy
-series_entry: "2"
+series_entry: 2
 authors:
   - R. F. Kuang
 work_iri: https://www.wikidata.org/wiki/Q109349567
