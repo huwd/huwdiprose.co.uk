@@ -3,7 +3,7 @@ layout: book
 title: Against Interpretation and Other Essays
 authors:
 - Susan Sontag
-work_iri: https://www.wikidata.org/wiki/Q
+work_iri: https://www.wikidata.org/wiki/Q4691035
 edition_iri: https://www.wikidata.org/wiki/Q
 categories: book
 version: 1.0.0
