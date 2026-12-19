@@ -1,6 +1,7 @@
 require 'net/http'
 require 'json'
 require 'uri'
+require 'socket'
 require 'date'
 
 ABSRecord = Struct.new(
@@ -34,12 +35,37 @@ ABSFinishedItem = Struct.new(
 )
 
 class ABSClient
+  LAN_CONNECT_TIMEOUT = 3 # seconds
+
   def initialize
     # AUDIOBOOKSTORE_JWT_TOKEN env var contains the Audiobookshelf API JWT
     @token   = ENV.fetch("AUDIOBOOKSTORE_JWT_TOKEN")
-    @base    = ENV.fetch("AUDIOBOOKSTORE_HOST_LAN")
+    @base    = choose_base
     @lib_id  = ENV.fetch("AUDIOBOOKSTORE_LIBRARY_ID")
   end
+
+  private
+
+  # Prefer the LAN address. Away from home it times out, so fall back to
+  # AUDIOBOOKSTORE_HOST_PUBLIC when that is set. Names the variable used,
+  # never its value.
+  def choose_base
+    lan    = ENV.fetch("AUDIOBOOKSTORE_HOST_LAN")
+    public = ENV["AUDIOBOOKSTORE_HOST_PUBLIC"].to_s.strip
+    return lan if public.empty? || reachable?(lan)
+
+    warn "LAN host unreachable; using AUDIOBOOKSTORE_HOST_PUBLIC"
+    public
+  end
+
+  def reachable?(url)
+    uri = URI(url)
+    Socket.tcp(uri.host, uri.port, connect_timeout: LAN_CONNECT_TIMEOUT) { true }
+  rescue SystemCallError, SocketError, IOError
+    false
+  end
+
+  public
 
   # Returns all library items with progress > 0 and isFinished = false.
   def in_progress
