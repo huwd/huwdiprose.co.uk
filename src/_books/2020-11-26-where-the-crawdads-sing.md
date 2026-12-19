@@ -7,8 +7,6 @@ work_iri: https://www.wikidata.org/wiki/Q65063529
 format:
   narrators:
     - Cassandra Campbell
-  date_purchased: "2020-08-20T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 12 hours and 12 minutes
   type: Audiobook

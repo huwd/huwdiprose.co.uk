@@ -13,8 +13,6 @@ format:
     membership: B00CZGG08I
   narrators:
     - Peter Kenny
-  date_purchased: "2021-03-21T00:00:00Z"
-  version: Unabridged
   runtime: 11 hours and 26 minutes
   type: Audiobook
   publisher:

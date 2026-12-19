@@ -11,8 +11,6 @@ format:
   asin: B07HNM8X4Y
   narrators:
     - Wil Wheaton
-  date_purchased: "2020-06-30T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 8 hours and 19 minutes
   type: Audiobook

@@ -8,7 +8,6 @@ format:
     membership: B08BPJHNCG
   narrators:
     - Sura Siu
-  date_purchased: "2021-12-19T00:00:00Z"
   language: English
   runtime: 10 hours and 16 minutes
   type: Audiobook

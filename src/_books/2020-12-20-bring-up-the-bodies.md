@@ -12,8 +12,6 @@ format:
   asin: B0080E6RPU
   narrators:
     - Simon Vance
-  date_purchased: "2012-11-19T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 14 hours and 33 minutes
   type: Audiobook

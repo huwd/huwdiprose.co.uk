@@ -9,8 +9,6 @@ format:
     membership: B07BVZK3XQ
   narrators:
     - David Attenborough
-  date_purchased: "2020-12-23T00:00:00Z"
-  version: Unabridged
   runtime: 8 hours and 56 minutes
   type: Audiobook
   publisher:

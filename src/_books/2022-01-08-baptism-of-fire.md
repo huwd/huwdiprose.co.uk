@@ -1,6 +1,5 @@
 ---
 date_finished: "2022-01-08T00:00:00Z"
-genre: Science Fiction & Fantasy > Fantasy
 authors:
   - Andrzej Sapkowski
 series_entry: 3
@@ -12,14 +11,11 @@ format:
     membership: B00JF6BFBS
   narrators:
     - Peter Kenny
-  image_url: https://m.media-amazon.com/images/I/51lpJJaSA2L._SL500_.jpg
-  url: https://www.audible.co.uk/pd/Baptism-of-Fire-Audiobook/B00JF6BFBS
   language: English
   runtime: 12 hours and 15 minutes
   type: Audiobook
   publisher:
     name: Orion Publishing Group
-    publisher_link: https://www.audible.co.uk/search?searchProvider=Orion+Publishing+Group
 subtitle: The Witcher, Book 3
 title: Baptism of Fire
 rating: 2

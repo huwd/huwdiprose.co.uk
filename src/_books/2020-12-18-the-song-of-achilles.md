@@ -9,8 +9,6 @@ format:
   asin: B008EKTQEO
   narrators:
     - David Thorpe
-  date_purchased: "2020-11-20T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 11 hours and 31 minutes
   type: Audiobook

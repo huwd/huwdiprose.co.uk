@@ -11,8 +11,6 @@ format:
     membership: B07BVZK3XQ
   narrators:
     - Nick Hayes
-  date_purchased: "2020-12-21T00:00:00Z"
-  version: Unabridged
   runtime: 12 hours and 19 minutes
   type: Audiobook
   publisher:

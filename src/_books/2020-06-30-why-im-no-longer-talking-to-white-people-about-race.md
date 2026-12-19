@@ -9,8 +9,6 @@ format:
   asin: B06XGLP7NP
   narrators:
     - Reni Eddo-Lodge
-  date_purchased: "2020-06-02T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 5 hours and 53 minutes
   type: Audiobook

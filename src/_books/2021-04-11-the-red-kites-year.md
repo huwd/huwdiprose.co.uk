@@ -9,7 +9,6 @@ series: Pelagic Monographs
 format:
   type: Paperback
   isbn13: '9781784272005'
-  dimensions: 15.72 x 1.4 x 23.55 cm
   publisher:
     name: Pelagic Publishing
   language: English

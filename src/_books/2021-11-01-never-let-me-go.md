@@ -8,7 +8,6 @@ format:
     membership: B00LCHY9AM
   narrators:
     - Kerry Fox
-  date_purchased: "2021-10-10T00:00:00Z"
   language: English
   runtime: 9 hours and 26 minutes
   type: Audiobook

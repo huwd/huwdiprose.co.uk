@@ -9,8 +9,6 @@ format:
     membership: B004F2XCHW
   narrators:
     - Cameron Stewart
-  date_purchased: "2021-08-19T00:00:00Z"
-  version: Unabridged
   runtime: 8 hours and 20 minutes
   type: Audiobook
   publisher:

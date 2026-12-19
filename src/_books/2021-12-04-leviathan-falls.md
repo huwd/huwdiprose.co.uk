@@ -10,18 +10,13 @@ series: The Expanse
 format:
   aisn:
     membership: "1980035962"
-  genre: Science Fiction & Fantasy > Science Fiction
   narrators:
     - Jefferson Mays
-  image_url: https://m.media-amazon.com/images/I/51uLOQqYu3L._SL500_.jpg
-  url: https://www.audible.co.uk/pd/Leviathan-Falls-Audiobook/1980035962
-  version: Unabridged
   language: English
   runtime: 19 hours and 40 minutes
   type: Audiobook
   publisher:
     name: Recorded Books, Inc.
-  publisher_link: https://www.audible.co.uk/search?searchProvider=Recorded+Books%2C+Inc.
 title: Leviathan Falls
 rating: 4
 ---

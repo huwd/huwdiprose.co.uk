@@ -8,8 +8,6 @@ format:
   asin: B07QTBYGBQ
   narrators:
     - Sean Carroll
-  date_purchased: "2020-02-11T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 10 hours and 9 minutes
   type: Audiobook

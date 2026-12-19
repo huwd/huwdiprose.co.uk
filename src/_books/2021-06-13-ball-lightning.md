@@ -10,8 +10,6 @@ format:
   date_finished: "2021-04-26T00:00:00Z"
   narrators:
     - Bruno Roubicek
-  date_purchased: "2021-03-21T00:00:00Z"
-  version: Unabridged
   runtime: 12 hours and 51 minutes
   type: Audiobook
   publisher:

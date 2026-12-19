@@ -9,8 +9,6 @@ format:
   asin: B07J1XQSNK
   narrators:
     - James Clear
-  date_purchased: "2020-12-20T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 5 hours and 35 minutes
   type: Audiobook

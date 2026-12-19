@@ -9,8 +9,6 @@ format:
   asin: B087RQ8LYP
   narrators:
     - Emily Woo Zeller
-  date_purchased: "2020-08-18T00:00:00Z"
-  version: Unabridged
   language: English
   runtime: 14 hours and 7 minutes
   type: Audiobook

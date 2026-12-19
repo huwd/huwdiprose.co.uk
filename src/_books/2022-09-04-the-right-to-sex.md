@@ -9,7 +9,6 @@ format:
   language: English
   publisher:
     name: Bloomsbury Publishing
-  dimensions: 19.8 x 2.1 x 12.8 cm
   isbn13: '9781526612540'
 date_started: "2022-08-17T00:00:00Z"
 rating: 5

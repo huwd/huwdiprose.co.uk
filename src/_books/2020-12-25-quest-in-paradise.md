@@ -10,8 +10,6 @@ format:
   asin: B004F406HE
   narrators:
     - David Attenborough
-  date_purchased: "2020-12-23T00:00:00Z"
-  version: Unabridged
   runtime: 2 hours and 44 minutes
   type: Audiobook
   publisher:
