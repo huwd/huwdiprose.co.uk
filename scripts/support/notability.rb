@@ -147,9 +147,29 @@ class Notability
     Array(data.dig("query", "backlinks")).map { |b| b["title"] }
   end
 
+  # Network blips (DNS, timeouts, resets) are retried with backoff, so a
+  # long audit does not die part-way through.
+  NETWORK_ERRORS = [SocketError, Socket::ResolutionError, Timeout::Error, Errno::ECONNRESET,
+                    Errno::ECONNREFUSED, Errno::EHOSTUNREACH, Net::OpenTimeout, Net::ReadTimeout,
+                    OpenSSL::SSL::SSLError, JSON::ParserError].freeze
+
+  ATTEMPTS = 5
+
+  # Takes the request parameters as one positional hash: callers pass
+  # them as keywords, and a keyword parameter here would swallow them.
   def get_json(params)
     uri = URI(API)
     uri.query = URI.encode_www_form(params.merge(format: "json"))
-    JSON.parse(Net::HTTP.get(uri, { "User-Agent" => UserAgent.header }))
+    tries = 0
+    begin
+      JSON.parse(Net::HTTP.get(uri, { "User-Agent" => UserAgent.header }))
+    rescue *NETWORK_ERRORS => e
+      tries += 1
+      raise if tries >= ATTEMPTS
+
+      warn "\n  #{e.class}: retrying in #{2**tries}s"
+      sleep 2**tries
+      retry
+    end
   end
 end
