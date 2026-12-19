@@ -152,6 +152,22 @@ class ValidateBooksTest < Minitest::Test
     assert_warning(/format.aisn is a misspelling/, results(with("format" => { "aisn" => "B07N4NW2XH" })))
   end
 
+  def test_numeric_series_entry_conforms
+    assert_empty results(with("series" => "Karla Trilogy", "series_entry" => 2))
+    assert_empty results(with("series" => "Captive's War", "series_entry" => 0.5))
+  end
+
+  def test_book_n_series_entry_warns
+    assert_warning(/series_entry should be a bare number/, results(with("series" => "Karla Trilogy", "series_entry" => "Book 2")))
+    assert_warning(/series_entry should be a bare number/, results(with("series" => "Karla Trilogy", "series_entry" => "2")))
+  end
+
+  def test_runtime_needs_both_hours_and_minutes
+    assert_empty results(with("format" => { "runtime" => "1 hour and 1 minute" }))
+    assert_warning(/format.runtime should read/, results(with("format" => { "runtime" => "7 hours" })))
+    assert_warning(/format.runtime should read/, results(with("format" => { "runtime" => "9 hrs and 59 mins" })))
+  end
+
   def test_filename_date_mismatch_only_warns
     assert_warning(/filename date does not match/, results(VALID, filename: "2023-12-02-invisible-women.md"))
   end
