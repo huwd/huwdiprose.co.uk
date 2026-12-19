@@ -10,7 +10,6 @@ series: The Witcher Saga
 format:
   aisn:
     membership: B00HWCA2VG
-  release_date: "2014-02-27T00:00:00Z"
   narrators:
     - Peter Kenny
   image_url: https://m.media-amazon.com/images/I/61M1PUyk+ML._SL500_.jpg

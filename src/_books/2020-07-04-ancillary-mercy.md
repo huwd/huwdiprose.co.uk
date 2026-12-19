@@ -3,7 +3,6 @@ layout: book
 authors:
   - Ann Leckie
 series_entry: 3
-year_published: 2015
 date_started: "2020-06-30T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q18003141
 edition_iri: https://www.wikidata.org/wiki/Q140236372
@@ -12,7 +11,6 @@ format:
   asin: B014TE8M3E
   narrators:
     - Adjoa Andoh
-  date_released: "2015-10-08T00:00:00Z"
   date_purchased: "2020-06-30T00:00:00Z"
   version: Unabridged
   language: English
@@ -20,10 +18,8 @@ format:
   type: Audiobook
   publisher:
     name: Hachette Audio UK
-  year_released: 2015
 title: Ancillary Mercy
 rating: 3
-date_published: "2015-10-08T00:00:00Z"
 date: 2020-11-07 00:15:00 +0100
 date_finished: 2020-07-04T00:00:00Z
 categories: review book

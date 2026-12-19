@@ -18,7 +18,6 @@ format:
   image: https://m.media-amazon.com/images/I/51yZ3Z78fzL._SL500_.jpg
   publisher:
     name: Audible Studios
-  releasedEvent: "2010-03-23"
   language: English
 subtitle: A Journey Through Time in China
 title: Oracle Bones

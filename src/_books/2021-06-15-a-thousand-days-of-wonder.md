@@ -4,7 +4,6 @@ subtitle: A Scientist's Chronicle of His Daughter's Developing Mind
 authors:
   - Charles Fernyhough
 format:
-  publication_date: "2010-05-04T00:00:00Z"
   dimensions: 14.17 x 1.8 x 20.93 cm
   date_purchased: "2021-05-11T00:00:00Z"
   pages: 272

@@ -3,7 +3,6 @@ layout: book
 authors:
   - Ben Hatke
 series_entry: 1
-year_published: 2011
 date_started: "2020-07-25T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q117479850
 series: Zita the Spacegirl
@@ -18,7 +17,6 @@ format:
   date_purchased: "2020-06-16T00:00:00Z"
 title: Zita the Spacegirl
 rating: 5
-date_published: "2011-02-04T00:00:00Z"
 date: 2020-09-29
 date_finished: 2020-07-25T00:00:00Z
 categories: review book

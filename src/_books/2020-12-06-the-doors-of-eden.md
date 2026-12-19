@@ -2,7 +2,6 @@
 layout: book
 authors:
   - Adrian Tchaikovsky
-year_published: 2020
 date_started: "2020-12-02T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q117479942
 edition_iri: https://www.wikidata.org/wiki/Q140236419
@@ -10,7 +9,6 @@ format:
   asin: B084VTZZTB
   narrators:
     - Sophie Aldred
-  date_released: "2020-08-20T00:00:00Z"
   date_purchased: "2020-11-19T00:00:00Z"
   version: Unabridged
   language: English
@@ -18,10 +16,8 @@ format:
   type: Audiobook
   publisher:
     name: Macmillan
-  year_released: 2020
 title: The Doors of Eden
 rating: 5
-date_published: "2020-08-20T00:00:00Z"
 date: 2021-04-28
 date_finished: 2020-12-06T00:00:00Z
 categories: review book

@@ -10,7 +10,6 @@ edition_iri: https://www.wikidata.org/wiki/Q140237135
 format:
   aisn:
     membership: B004FT977E
-  release_date: "2010-05-04"
   narrators:
     - Peter Berkrot
   image_url: https://m.media-amazon.com/images/I/51af4h2mfoL._SL500_.jpg

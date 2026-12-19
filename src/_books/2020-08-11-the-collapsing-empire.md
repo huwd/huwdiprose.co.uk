@@ -3,7 +3,6 @@ layout: book
 authors:
   - John Scalzi
 series_entry: 1
-year_published: 2017
 date_started: "2020-06-30T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q29344605
 edition_iri: https://www.wikidata.org/wiki/Q140236373
@@ -12,7 +11,6 @@ format:
   asin: B01L2PHDVA
   narrators:
     - Wil Wheaton
-  date_released: "2017-03-21T00:00:00Z"
   date_purchased: "2020-06-30T00:00:00Z"
   version: Unabridged
   language: English
@@ -20,10 +18,8 @@ format:
   type: Audiobook
   publisher:
     name: Audible Studios
-  year_released: 2017
 title: The Collapsing Empire
 rating: 1
-date_published: "2017-03-21T00:00:00Z"
 date: 2020-11-06
 date_finished: 2020-08-11T00:00:00Z
 categories: review book

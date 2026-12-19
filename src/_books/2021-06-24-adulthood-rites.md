@@ -13,14 +13,12 @@ format:
     membership: B07BVZK3XQ
   narrators:
     - Aldrich Barrett
-  date_released: "2014-01-30T00:00:00Z"
   date_purchased: "2021-03-21T00:00:00Z"
   version: Unabridged
   runtime: 10 hours and 12 minutes
   type: Audiobook
   publisher:
     name: Audible Studios
-  year_released: 2014
 title: Adulthood Rites
 rating: 4
 ---

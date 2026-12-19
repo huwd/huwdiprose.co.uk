@@ -11,7 +11,6 @@ format:
   aisn:
     membership: "1980035962"
   genre: Science Fiction & Fantasy > Science Fiction
-  release_date: "2021-11-30T00:00:00Z"
   narrators:
     - Jefferson Mays
   image_url: https://m.media-amazon.com/images/I/51uLOQqYu3L._SL500_.jpg

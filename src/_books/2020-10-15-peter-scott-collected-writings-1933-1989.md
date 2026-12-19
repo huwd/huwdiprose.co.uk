@@ -2,8 +2,6 @@
 title: "Peter Scott: Collected Writings, 1933-1989"
 authors:
   - Peter Scott
-year_published: 2016
-date_published: "2016-06-28T00:00:00Z"
 format:
   type: Digital Book
   asin: B01HQN7XHG

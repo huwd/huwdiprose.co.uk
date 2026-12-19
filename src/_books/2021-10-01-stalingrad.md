@@ -10,7 +10,6 @@ work_iri: https://www.wikidata.org/wiki/Q85803121
 format:
   aisn:
     membership: 147358275X
-  release_date: "2020-05-07T00:00:00Z"
   narrators:
     - Elliot Levey
     - Leighton Pugh
@@ -21,7 +20,6 @@ format:
   type: Audiobook
   publisher:
     name: Penguin Audio
-  year_released: 2020
 title: Stalingrad
 publisher_link: https://www.audible.co.uk/search?searchProvider=Penguin+Audio+
 rating: 4

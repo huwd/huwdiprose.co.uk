@@ -3,7 +3,6 @@ layout: book
 authors:
   - Jonathan Coe
 series_entry: 3
-year_published: 2019
 date_started: "2020-01-01T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q62992042
 series: Rotters' Club
@@ -17,7 +16,6 @@ format:
   pages: 432
 title: Middle England
 rating: 3
-date_published: "2019-06-04T00:00:00Z"
 date: 2020-12-07
 date_finished: 2020-01-16T00:00:00Z
 categories: review book

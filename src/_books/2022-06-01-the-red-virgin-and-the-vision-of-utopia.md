@@ -10,7 +10,6 @@ format:
   language: English
   publisher:
     name: Jonathan Cape
-  publication_date: "2016-05-05T00:00:00Z"
   dimensions: 16 x 2 x 22.3 cm
   isbn13: '9780224102346'
 date_started: "2022-05-10T00:00:00Z"

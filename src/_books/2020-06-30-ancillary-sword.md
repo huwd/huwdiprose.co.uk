@@ -3,7 +3,6 @@ layout: book
 authors:
   - Ann Leckie
 series_entry: 2
-year_published: 2014
 date_started: "2020-06-29T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q17989172
 edition_iri: https://www.wikidata.org/wiki/Q140236369
@@ -12,7 +11,6 @@ format:
   asin: B00MH4EBC0
   narrators:
     - Adjoa Andoh
-  date_released: "2014-10-07T00:00:00Z"
   date_purchased: "2020-06-20T00:00:00Z"
   version: Unabridged
   language: English
@@ -20,10 +18,8 @@ format:
   type: Audiobook
   publisher:
     name: Hachette Audio UK
-  year_released: 2014
 title: Ancillary Sword
 rating: 3
-date_published: "2014-09-07T00:00:00Z"
 date: 2020-11-07 00:17:00 +0100
 date_finished: 2020-06-30T00:00:00Z
 categories: review book

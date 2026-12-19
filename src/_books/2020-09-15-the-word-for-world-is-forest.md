@@ -3,8 +3,6 @@ layout: book
 authors:
   - Ursula K. Le Guin
 series_entry: 3
-year_published: 2015
-year_originally_published: 1972
 date_started: "2020-09-12T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q2447776
 edition_iri: https://www.wikidata.org/wiki/Q140236416
@@ -17,7 +15,6 @@ format:
     - Kevin Pariseau
   publisher:
     name: Audible Studios
-  date_released: "2009-12-07T00:00:00Z"
   language: English
 title: The Word for World is Forest
 rating: 4

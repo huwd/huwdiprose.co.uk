@@ -3,7 +3,6 @@ layout: book
 authors:
   - Becky Chambers
 series_entry: 2
-year_published: 2016
 date_started: "2020-12-08T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q43625060
 edition_iri: https://www.wikidata.org/wiki/Q140236446
@@ -12,7 +11,6 @@ format:
   asin: B01HIXNAOY
   narrators:
     - Patricia Rodriguez
-  date_released: "2016-10-20T00:00:00Z"
   date_purchased: "2020-11-19T00:00:00Z"
   version: Unabridged
   language: English
@@ -20,10 +18,8 @@ format:
   type: Audiobook
   publisher:
     name: Hodder & Stoughton
-  year_released: 2016
 title: A Closed and Common Orbit
 rating: 3
-date_published: "2016-10-20"
 date: 2021-07-01
 date_finished: 2020-12-15T00:00:00Z
 categories: review book

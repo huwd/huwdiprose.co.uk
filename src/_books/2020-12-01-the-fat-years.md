@@ -3,14 +3,12 @@ layout: book
 authors:
   - Chan Koonchung
   - Michael S. Duke
-year_published: 2011
 date_started: "2020-11-28T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q7733522
 format:
   asin: B005H0KP1M
   narrators:
     - David Tse
-  date_released: "2011-08-16T00:00:00Z"
   date_purchased: "2020-08-18T00:00:00Z"
   version: Unabridged
   language: English
@@ -18,10 +16,8 @@ format:
   type: Audiobook
   publisher:
     name: Random House AudioBooks
-  year_released: 2011
 title: The Fat Years
 rating: 3
-date_published: "2012-08-02T00:00:00Z"
 date: 2021-04-28
 date_finished: 2020-12-01T00:00:00Z
 categories: review book
