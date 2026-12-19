@@ -1,5 +1,5 @@
 ---
-date_finished: "2021-06-13T00:00:00Z"
+date_finished: "2021-04-26T00:00:00Z"
 title: Ball Lightning
 authors:
   - Cixin Liu
@@ -7,7 +7,6 @@ format:
   aisn:
     product: B07BWNZ2CJ
     membership: B07BVZK3XQ
-  date_finished: "2021-04-26T00:00:00Z"
   narrators:
     - Bruno Roubicek
   runtime: 12 hours and 51 minutes
