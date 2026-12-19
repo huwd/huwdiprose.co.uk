@@ -2,7 +2,7 @@
 date_finished: 2025-05-11T17:38:00.000Z
 title: "Demography: A Very Short Introduction"
 series: A Very Short Introduction
-series_entry: Book 565
+series_entry: 565
 authors:
   - Sarah Harper
 work_iri: https://www.wikidata.org/wiki/Q136799642

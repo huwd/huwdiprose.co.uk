@@ -3,7 +3,7 @@ date_finished: "2022-01-08T00:00:00Z"
 genre: Science Fiction & Fantasy > Fantasy
 authors:
   - Andrzej Sapkowski
-series_entry: Book 3
+series_entry: 3
 date_started: "2021-12-28T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q4240572
 series: The Witcher Saga

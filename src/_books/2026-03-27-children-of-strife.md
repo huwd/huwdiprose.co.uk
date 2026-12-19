@@ -2,7 +2,7 @@
 layout: book
 title: Children of Strife
 series: Children of Time Series
-series_entry: "4"
+series_entry: 4
 authors:
   - Adrian Tchaikovsky
 work_iri: https://www.wikidata.org/wiki/Q138581105

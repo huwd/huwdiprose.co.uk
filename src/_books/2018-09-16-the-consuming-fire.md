@@ -2,7 +2,7 @@
 layout: book
 authors:
   - John Scalzi
-series_entry: Book 2
+series_entry: 2
 year_published: 2018
 date_started: "2018-09-16T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q60749168

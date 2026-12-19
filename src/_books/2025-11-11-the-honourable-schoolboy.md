@@ -1,7 +1,7 @@
 ---
 title: The Honourable Schoolboy
 series: George Smiley series
-series_entry: Book 6
+series_entry: 6
 authors:
   - John le Carré
 work_iri: https://www.wikidata.org/wiki/Q1239133

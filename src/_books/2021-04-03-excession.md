@@ -2,7 +2,7 @@
 date_finished: "2021-04-08T00:00:00Z"
 authors:
   - Iain M. Banks
-series_entry: Book 5
+series_entry: 5
 date_started: "2021-04-03T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q74362
 edition_iri: https://www.wikidata.org/wiki/Q140237106

@@ -1,7 +1,7 @@
 ---
 title: Smiley's People
 series: Karla Trilogy
-series_entry: "3"
+series_entry: 3
 authors:
   - John le Carré
 work_iri: https://www.wikidata.org/wiki/Q1231505

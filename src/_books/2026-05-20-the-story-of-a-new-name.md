@@ -2,7 +2,7 @@
 layout: book
 title: The Story of a New Name
 series: Neapolitan Novels
-series_entry: "2"
+series_entry: 2
 authors:
   - Elena Ferrante
 work_iri: https://www.wikidata.org/wiki/Q24938321
