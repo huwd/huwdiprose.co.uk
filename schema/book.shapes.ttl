@@ -61,16 +61,6 @@ hd:BookRecordShape
     sh:pattern "^https://www\\.wikidata\\.org/wiki/Q[0-9]+$" ; sh:severity sh:Warning ;
     sh:message "work_iri is still a placeholder: needs a Wikidata QID" ;
   ] ;
-  sh:property [
-    sh:path hd:edition ; sh:name "edition_iri" ;
-    sh:maxCount 1 ; sh:nodeKind sh:IRI ;
-  ] ;
-  sh:property [
-    sh:path hd:edition ; sh:name "edition_iri" ;
-    sh:minCount 1 ;
-    sh:pattern "^https://www\\.wikidata\\.org/wiki/Q[0-9]+$" ; sh:severity sh:Warning ;
-    sh:message "edition_iri is missing or still a placeholder: needs a Wikidata QID" ;
-  ] ;
 
   # --- The reading ---------------------------------------------------------
 
@@ -111,7 +101,14 @@ hd:BookRecordShape
   sh:property [ sh:path hd:redirectFrom ; sh:name "redirect_from" ; sh:pattern "^/" ] ;
   sh:property [ sh:path hd:reviewUrl ; sh:name "review_url" ; sh:pattern "^/" ] ;
 
-  sh:property [ sh:path hd:format ; sh:name "format" ; sh:maxCount 1 ; sh:nodeKind sh:BlankNodeOrIRI ] ;
+  # One entry per copy read: a book read as ebook and hardback has two.
+  sh:property [ sh:path hd:format ; sh:name "formats" ; sh:nodeKind sh:BlankNodeOrIRI ] ;
+  sh:property [ sh:path hd:format ; sh:name "formats" ; sh:minCount 1 ; sh:severity sh:Warning ;
+    sh:message "formats is missing: record at least the type of each copy read" ] ;
+  sh:property [ sh:path old:format_block ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format is replaced by formats: a list with one entry per copy read" ] ;
+  sh:property [ sh:path old:edition_iri ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "edition_iri now goes inside each formats entry" ] ;
 
   # --- Deprecated top-level keys -------------------------------------------
 
@@ -185,89 +182,108 @@ hd:FormatShape
   sh:targetObjectsOf hd:format ;
   sh:closed true ;
 
+  # An entry needs a type or an edition: a linked edition carries its own
+  # details on Wikidata, and an unlinked copy still records what was read.
+  sh:or (
+    [ sh:path hd:formatType ; sh:minCount 1 ]
+    [ sh:path hd:edition ; sh:minCount 1 ]
+  ) ;
+  sh:message "each formats entry needs a type or an edition_iri" ;
+
   sh:property [
-    sh:path hd:formatType ; sh:name "format.type" ;
-    sh:minCount 1 ; sh:maxCount 1 ;
+    sh:path hd:edition ; sh:name "formats[].edition_iri" ;
+    sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+  ] ;
+  sh:property [
+    sh:path hd:edition ; sh:name "formats[].edition_iri" ;
+    sh:minCount 1 ;
+    sh:pattern "^https://www\\.wikidata\\.org/wiki/Q[0-9]+$" ; sh:severity sh:Warning ;
+    sh:message "edition_iri is missing or still a placeholder: needs a Wikidata QID" ;
+  ] ;
+
+  sh:property [
+    sh:path hd:formatType ; sh:name "formats[].type" ;
+    sh:maxCount 1 ;
     sh:in ( "Audiobook" "Digital Book" "Paperback" "Hardcover" ) ;
-    sh:message "format.type must be Audiobook, Digital Book, Paperback or Hardcover" ;
+    sh:message "formats[].type must be Audiobook, Digital Book, Paperback or Hardcover" ;
   ] ;
   sh:property [
-    sh:path hd:asin ; sh:name "format.asin" ;
+    sh:path hd:asin ; sh:name "formats[].asin" ;
     sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "^[A-Z0-9]{10}$" ;
-    sh:message "format.asin must be a quoted 10-character ASIN" ;
+    sh:message "formats[].asin must be a quoted 10-character ASIN" ;
   ] ;
   sh:property [
-    sh:path schema:isbn ; sh:name "format.isbn13" ;
+    sh:path schema:isbn ; sh:name "formats[].isbn13" ;
     sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "^97[89][0-9]{10}$" ;
-    sh:message "format.isbn13 must be a quoted 13-digit ISBN without hyphens" ;
+    sh:message "formats[].isbn13 must be a quoted 13-digit ISBN without hyphens" ;
   ] ;
-  sh:property [ sh:path schema:readBy ; sh:name "format.narrators" ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path schema:readBy ; sh:name "formats[].narrators" ; sh:datatype xsd:string ] ;
   sh:property [
-    sh:path hd:runtime ; sh:name "format.runtime" ;
+    sh:path hd:runtime ; sh:name "formats[].runtime" ;
     sh:maxCount 1 ; sh:pattern "^[0-9]+ hours? and [0-9]+ minutes?$" ; sh:severity sh:Warning ;
-    sh:message "format.runtime should read 'N hours and N minutes'" ;
+    sh:message "formats[].runtime should read 'N hours and N minutes'" ;
   ] ;
-  sh:property [ sh:path schema:numberOfPages ; sh:name "format.pages" ; sh:maxCount 1 ; sh:datatype xsd:integer ] ;
-  sh:property [ sh:path schema:inLanguage ; sh:name "format.language" ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
-  sh:property [ sh:path schema:publisher ; sh:name "format.publisher" ; sh:maxCount 1 ; sh:nodeKind sh:BlankNodeOrIRI ] ;
+  sh:property [ sh:path schema:numberOfPages ; sh:name "formats[].pages" ; sh:maxCount 1 ; sh:datatype xsd:integer ] ;
+  sh:property [ sh:path schema:inLanguage ; sh:name "formats[].language" ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path schema:publisher ; sh:name "formats[].publisher" ; sh:maxCount 1 ; sh:nodeKind sh:BlankNodeOrIRI ] ;
 
   # --- Deprecated format keys ----------------------------------------------
 
   sh:property [ sh:path old:aisn ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.aisn is a misspelling: use format.asin" ] ;
+    sh:message "formats[].aisn is a misspelling: use formats[].asin" ] ;
   sh:property [ sh:path old:identifier ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.identifier is deprecated: use format.asin" ] ;
+    sh:message "formats[].identifier is deprecated: use formats[].asin" ] ;
   sh:property [ sh:path old:isbn ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.isbn is ambiguous: use format.isbn13" ] ;
+    sh:message "formats[].isbn is ambiguous: use formats[].isbn13" ] ;
   sh:property [ sh:path old:isbn10 ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.isbn10 is deprecated: use format.isbn13" ] ;
+    sh:message "formats[].isbn10 is deprecated: use formats[].isbn13" ] ;
   sh:property [ sh:path old:version ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.version is deprecated: abridgement is not recorded" ] ;
+    sh:message "formats[].version is deprecated: abridgement is not recorded" ] ;
   sh:property [ sh:path old:format ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.format is deprecated: use format.type" ] ;
+    sh:message "formats[].format is deprecated: use formats[].type" ] ;
   sh:property [ sh:path old:bookFormat ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.bookFormat is deprecated: use format.type" ] ;
+    sh:message "formats[].bookFormat is deprecated: use formats[].type" ] ;
   sh:property [ sh:path old:readBy ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.readBy is deprecated: use format.narrators" ] ;
+    sh:message "formats[].readBy is deprecated: use formats[].narrators" ] ;
   sh:property [ sh:path old:duration ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.duration is deprecated: use format.runtime" ] ;
+    sh:message "formats[].duration is deprecated: use formats[].runtime" ] ;
   sh:property [ sh:path old:inLanguage ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.inLanguage is deprecated: use format.language" ] ;
+    sh:message "formats[].inLanguage is deprecated: use formats[].language" ] ;
   sh:property [ sh:path old:date_released ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.date_released is deprecated: release date belongs to the Wikidata edition" ] ;
+    sh:message "formats[].date_released is deprecated: release date belongs to the Wikidata edition" ] ;
   sh:property [ sh:path old:date_release ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.date_release is deprecated: release date belongs to the Wikidata edition" ] ;
+    sh:message "formats[].date_release is deprecated: release date belongs to the Wikidata edition" ] ;
   sh:property [ sh:path old:release_date ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.release_date is deprecated: release date belongs to the Wikidata edition" ] ;
+    sh:message "formats[].release_date is deprecated: release date belongs to the Wikidata edition" ] ;
   sh:property [ sh:path old:releasedEvent ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.releasedEvent is deprecated: release date belongs to the Wikidata edition" ] ;
+    sh:message "formats[].releasedEvent is deprecated: release date belongs to the Wikidata edition" ] ;
   sh:property [ sh:path old:year_released ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.year_released is deprecated: release date belongs to the Wikidata edition" ] ;
+    sh:message "formats[].year_released is deprecated: release date belongs to the Wikidata edition" ] ;
   sh:property [ sh:path old:publication_date ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.publication_date is deprecated: release date belongs to the Wikidata edition" ] ;
+    sh:message "formats[].publication_date is deprecated: release date belongs to the Wikidata edition" ] ;
   sh:property [ sh:path old:date_purchased ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.date_purchased is deprecated: not used" ] ;
+    sh:message "formats[].date_purchased is deprecated: not used" ] ;
   sh:property [ sh:path old:format_date_finished ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.date_finished is misplaced: use the top-level date_finished" ] ;
+    sh:message "formats[].date_finished is misplaced: use the top-level date_finished" ] ;
   sh:property [ sh:path old:print_length ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.print_length is deprecated: use format.pages" ] ;
+    sh:message "formats[].print_length is deprecated: use formats[].pages" ] ;
   sh:property [ sh:path old:dimensions ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.dimensions is deprecated: not used" ] ;
+    sh:message "formats[].dimensions is deprecated: not used" ] ;
   sh:property [ sh:path old:image ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.image is deprecated: store image URL" ] ;
+    sh:message "formats[].image is deprecated: store image URL" ] ;
   sh:property [ sh:path old:image_url ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.image_url is deprecated: store image URL" ] ;
+    sh:message "formats[].image_url is deprecated: store image URL" ] ;
   sh:property [ sh:path old:url ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.url is deprecated: store page URL" ] ;
+    sh:message "formats[].url is deprecated: store page URL" ] ;
   sh:property [ sh:path old:genre ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.genre is deprecated: a store category, not ours" ] ;
+    sh:message "formats[].genre is deprecated: a store category, not ours" ] ;
   sh:property [ sh:path old:publisher_link ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.publisher_link is deprecated: a store search URL" ] .
+    sh:message "formats[].publisher_link is deprecated: a store search URL" ] .
 
 hd:PublisherShape
   a sh:NodeShape ;
   sh:targetObjectsOf schema:publisher ;
   sh:closed true ;
-  sh:property [ sh:path schema:name ; sh:name "format.publisher.name" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path schema:name ; sh:name "formats[].publisher.name" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
   sh:property [ sh:path old:publisher_link ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "format.publisher.publisher_link is deprecated: a store search URL" ] .
+    sh:message "formats[].publisher.publisher_link is deprecated: a store search URL" ] .

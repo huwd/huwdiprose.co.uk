@@ -20,21 +20,23 @@ class ValidateBooksTest < Minitest::Test
     "subtitle" => "Exposing data bias in a world designed for men",
     "authors" => ["Caroline Criado Perez"],
     "work_iri" => "https://www.wikidata.org/wiki/Q106771034",
-    "edition_iri" => "https://www.wikidata.org/wiki/Q123916557",
     "categories" => "review book",
     "date" => "2023-12-05",
     "version" => "1.0.0",
     "date_started" => "2023-11-28T00:00:00Z",
     "rating" => 4,
     "date_finished" => "2023-12-02T00:00:00Z",
-    "format" => {
+    "formats" => [{
+      "type" => "Audiobook",
       "asin" => "B07N4NW2XH",
       "narrators" => ["Caroline Criado Perez"],
       "runtime" => "11 hours and 52 minutes",
       "publisher" => { "name" => "Vintage Digital" },
-      "type" => "Audiobook",
-    },
+      "edition_iri" => "https://www.wikidata.org/wiki/Q123916557",
+    }],
   }.freeze
+
+  FORMAT = VALID["formats"].first
 
   # Validate one book and return [[severity, message], ...].
   def results(frontmatter, filename: "2023-12-02-invisible-women.md")
@@ -49,6 +51,11 @@ class ValidateBooksTest < Minitest::Test
 
   def with(changes)
     deep_merge(VALID, changes)
+  end
+
+  # VALID with its one format changed.
+  def with_format(changes)
+    VALID.merge("formats" => [deep_merge(FORMAT, changes)])
   end
 
   def without(*keys)
@@ -92,7 +99,7 @@ class ValidateBooksTest < Minitest::Test
   end
 
   def test_unknown_format_key_is_reported_by_name
-    assert_violation(/unknown key 'colour'/, results(with("format" => { "colour" => "blue" })))
+    assert_violation(/unknown key 'colour'/, results(with_format({ "colour" => "blue" })))
   end
 
   def test_title_is_required
@@ -124,15 +131,15 @@ class ValidateBooksTest < Minitest::Test
   end
 
   def test_non_canonical_format_type_is_rejected
-    assert_violation(/format.type must be/, results(with("format" => { "type" => "Unabridged Audiobook" })))
+    assert_violation(/formats\[\]\.type must be/, results(with_format({ "type" => "Unabridged Audiobook" })))
   end
 
   def test_hyphenated_isbn13_is_rejected
-    assert_violation(/isbn13/, results(with("format" => { "isbn13" => "978-0241983683" })))
+    assert_violation(/isbn13/, results(with_format({ "isbn13" => "978-0241983683" })))
   end
 
   def test_malformed_asin_is_rejected
-    assert_violation(/asin/, results(with("format" => { "asin" => "B0XYZ" })))
+    assert_violation(/asin/, results(with_format({ "asin" => "B0XYZ" })))
   end
 
   # --- Warnings only --------------------------------------------------------
@@ -142,7 +149,7 @@ class ValidateBooksTest < Minitest::Test
   end
 
   def test_missing_edition_iri_only_warns
-    assert_warning(/edition_iri is missing/, results(without("edition_iri")))
+    assert_warning(/edition_iri is missing/, results(VALID.merge("formats" => [FORMAT.reject { |k, _| k == "edition_iri" }])))
   end
 
   def test_deprecated_key_warns_with_its_replacement
@@ -150,7 +157,7 @@ class ValidateBooksTest < Minitest::Test
   end
 
   def test_misspelt_aisn_warns
-    assert_warning(/format.aisn is a misspelling/, results(with("format" => { "aisn" => "B07N4NW2XH" })))
+    assert_warning(/formats\[\]\.aisn is a misspelling/, results(with_format({ "aisn" => "B07N4NW2XH" })))
   end
 
   def test_review_without_date_is_rejected
@@ -169,9 +176,9 @@ class ValidateBooksTest < Minitest::Test
   end
 
   def test_runtime_needs_both_hours_and_minutes
-    assert_empty results(with("format" => { "runtime" => "1 hour and 1 minute" }))
-    assert_warning(/format.runtime should read/, results(with("format" => { "runtime" => "7 hours" })))
-    assert_warning(/format.runtime should read/, results(with("format" => { "runtime" => "9 hrs and 59 mins" })))
+    assert_empty results(with_format({ "runtime" => "1 hour and 1 minute" }))
+    assert_warning(/formats\[\]\.runtime should read/, results(with_format({ "runtime" => "7 hours" })))
+    assert_warning(/formats\[\]\.runtime should read/, results(with_format({ "runtime" => "9 hrs and 59 mins" })))
   end
 
   def test_filename_uses_the_finish_date
@@ -203,5 +210,38 @@ class ValidateBooksTest < Minitest::Test
       File.write(path, "no frontmatter here\n")
       refute_nil BookValidation.record_for(path).error
     end
+  end
+
+  def test_two_formats_are_valid
+    hardback = { "type" => "Hardcover", "isbn13" => "9781784706289",
+                 "edition_iri" => "https://www.wikidata.org/wiki/Q123916558" }
+    assert_empty results(VALID.merge("formats" => [FORMAT, hardback]))
+  end
+
+  def test_format_with_only_an_edition_is_valid
+    assert_empty results(VALID.merge("formats" => [{ "edition_iri" => FORMAT["edition_iri"] }]))
+  end
+
+  def test_format_with_only_a_type_just_warns_about_the_edition
+    found = results(VALID.merge("formats" => [{ "type" => "Audiobook" }]))
+    assert_warning(/edition_iri is missing/, found)
+    assert_equal ["Warning"], found.map(&:first).uniq
+  end
+
+  def test_format_needs_a_type_or_an_edition
+    assert_violation(/needs a type or an edition_iri/, results(VALID.merge("formats" => [{ "asin" => "B07N4NW2XH" }])))
+  end
+
+  def test_missing_formats_only_warns
+    found = results(without("formats"))
+    assert_warning(/formats is missing/, found)
+    assert_equal ["Warning"], found.map(&:first).uniq
+  end
+
+  def test_old_format_block_is_deprecated
+    old = without("formats").merge("format" => { "type" => "Audiobook" }, "edition_iri" => FORMAT["edition_iri"])
+    found = results(old)
+    assert_warning(/format is replaced by formats/, found)
+    assert_warning(/edition_iri now goes inside/, found)
   end
 end
