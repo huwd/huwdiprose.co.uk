@@ -5,7 +5,9 @@
 # schema/book.shapes.ttl.
 #
 # Usage:
-#   bundle exec ruby scripts/validate_books.rb                 # summary for every book
+#   bundle exec ruby scripts/validate_books.rb                 # summary, with up to 3 files per problem
+#   bundle exec ruby scripts/validate_books.rb --full          # summary listing every file
+#   bundle exec ruby scripts/validate_books.rb --match aisn    # only problems whose message matches
 #   bundle exec ruby scripts/validate_books.rb FILE...         # full results for these books
 #   bundle exec ruby scripts/validate_books.rb --turtle FILE   # print the book's graph as Turtle
 #   bundle exec ruby scripts/validate_books.rb --jsonld FILE   # print it as JSON-LD
@@ -29,6 +31,7 @@ module BookValidation
   SITE     = "https://www.huwdiprose.co.uk"
   UNMAPPED = "https://www.huwdiprose.co.uk/ns/unmapped#"
   FILENAME = /\A(\d{4})-(\d{2})-(\d{2})-(.+)\.md\z/
+  SAMPLE   = 3 # files listed under each summary line without --full
 
   Record = Struct.new(:path, :document, :graph, :error)
 
@@ -125,14 +128,24 @@ module BookValidation
     [key, component].compact.join(": ")
   end
 
+  # The offending value, unless it is just the book itself.
+  def shown_value(result)
+    result.value.to_s[0, 60] if result.value && result.value != result.focus
+  end
+
   def describe(result)
-    shown = result.value && result.value != result.focus
-    detail = shown ? " (#{result.value.to_s[0, 60]})" : ""
-    "#{severity(result).ljust(9)} #{message(result)}#{detail}"
+    value = shown_value(result)
+    "#{severity(result).ljust(9)} #{message(result)}#{value ? " (#{value})" : ""}"
+  end
+
+  def relative(path)
+    path.delete_prefix("#{ROOT}/")
   end
 
   def run(argv)
     mode = %w[--turtle --jsonld].include?(argv.first) ? argv.shift : nil
+    full  = !argv.delete("--full").nil?
+    match = (i = argv.index("--match")) ? Regexp.new(argv.slice!(i, 2).last, Regexp::IGNORECASE) : nil
     paths = argv.empty? ? Dir[File.join(BOOKS, "*.md")].sort : argv.map { |p| File.expand_path(p) }
     records = paths.map { |p| record_for(p) }
 
@@ -153,29 +166,35 @@ module BookValidation
     end
 
     detailed = !argv.empty?
-    tally = Hash.new(0)
+    hits = Hash.new { |h, k| h[k] = [] } # [severity, message] => [[path, value], ...]
     failing = 0
 
     records.each do |record|
       name = File.basename(record.path)
       if record.error
         failing += 1
-        tally[["Violation", "could not read: #{record.error.message}"]] += 1
-        puts "#{name}\n  Violation could not read: #{record.error.message}" if detailed
+        hits[["Violation", "could not read: #{record.error.message}"]] << [relative(record.path), nil]
+        puts "#{relative(record.path)}\n  Violation could not read: #{record.error.message}" if detailed
         next
       end
       results = results_for(record)
       failing += 1 if results.any? { |r| severity(r) == "Violation" }
-      results.each { |r| tally[[severity(r), message(r)]] += 1 }
+      results.each { |r| hits[[severity(r), message(r)]] << [relative(record.path), shown_value(r)] }
       next unless detailed
-      puts name
+
+      puts relative(record.path)
       puts(results.empty? ? "  conforms" : results.map { |r| "  #{describe(r)}" })
     end
 
     unless detailed
       puts "#{records.size} books, #{failing} with violations\n\n"
-      tally.sort_by { |(sev, msg), n| [sev == "Violation" ? 0 : 1, -n, msg] }.each do |(sev, msg), n|
-        puts format("%4d  %-9s %s", n, sev, msg)
+      hits.select { |(_, msg), _| match.nil? || msg.match?(match) }
+          .sort_by { |(sev, msg), where| [sev == "Violation" ? 0 : 1, -where.size, msg] }
+          .each do |(sev, msg), where|
+        puts format("%4d  %-9s %s", where.size, sev, msg)
+        shown = full ? where : where.first(SAMPLE)
+        shown.each { |path, value| puts "        #{path}#{value ? "  (#{value})" : ""}" }
+        puts "        ... and #{where.size - shown.size} more (--full to list all)" if where.size > shown.size
       end
     end
 
