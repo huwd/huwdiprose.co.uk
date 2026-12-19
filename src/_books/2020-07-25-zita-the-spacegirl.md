@@ -10,7 +10,6 @@ series: Zita the Spacegirl
 format:
   type: Paperback
   aisn: 1596434465
-  isbn: 9781596434462
   isbn13: '9781596434462'
   publisher:
     name: First Second
