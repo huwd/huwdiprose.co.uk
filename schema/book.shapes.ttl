@@ -1,0 +1,254 @@
+# SHACL shapes for book frontmatter (src/_books/*.md).
+#
+# Spike. The frontmatter is mapped to RDF by schema/book.context.jsonld and
+# each book becomes one hd:BookRecord node. These shapes validate that graph.
+#
+# Severity:
+#   sh:Violation  the record is wrong or incomplete
+#   sh:Warning    the record works but uses a deprecated or non-canonical form
+#
+# Keys the context does not know land in the ns/unmapped# namespace. The
+# closed shapes report them, so a misspelt key cannot pass unnoticed.
+
+@prefix sh:     <http://www.w3.org/ns/shacl#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+@prefix hd:     <https://www.huwdiprose.co.uk/ns/book#> .
+@prefix old:    <https://www.huwdiprose.co.uk/ns/deprecated#> .
+
+hd:BookRecordShape
+  a sh:NodeShape ;
+  sh:targetClass hd:BookRecord ;
+  sh:closed true ;
+  sh:ignoredProperties ( rdf:type ) ;
+
+  # --- The work ----------------------------------------------------------
+
+  sh:property [
+    sh:path schema:name ; sh:name "title" ;
+    sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+    sh:message "title is required and must be a single string (quote numeric titles)" ;
+  ] ;
+  sh:property [
+    sh:path hd:subtitle ; sh:name "subtitle" ;
+    sh:maxCount 1 ; sh:datatype xsd:string ;
+  ] ;
+  sh:property [
+    sh:path schema:author ; sh:name "authors" ;
+    sh:minCount 1 ; sh:datatype xsd:string ;
+    sh:message "authors must list at least one name" ;
+  ] ;
+  sh:property [ sh:path hd:series ; sh:name "series" ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [
+    sh:path hd:seriesEntry ; sh:name "series_entry" ;
+    sh:maxCount 1 ; sh:datatype xsd:string ;
+    sh:pattern "^Book [0-9]+(\\.[0-9]+)?$" ; sh:severity sh:Warning ;
+    sh:message "series_entry should read 'Book N'" ;
+  ] ;
+
+  # --- Wikidata links ------------------------------------------------------
+
+  sh:property [
+    sh:path hd:work ; sh:name "work_iri" ;
+    sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+  ] ;
+  sh:property [
+    sh:path hd:work ; sh:name "work_iri" ;
+    sh:pattern "^https://www\\.wikidata\\.org/wiki/Q[0-9]+$" ; sh:severity sh:Warning ;
+    sh:message "work_iri is still a placeholder: needs a Wikidata QID" ;
+  ] ;
+  sh:property [
+    sh:path hd:edition ; sh:name "edition_iri" ;
+    sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+  ] ;
+  sh:property [
+    sh:path hd:edition ; sh:name "edition_iri" ;
+    sh:minCount 1 ;
+    sh:pattern "^https://www\\.wikidata\\.org/wiki/Q[0-9]+$" ; sh:severity sh:Warning ;
+    sh:message "edition_iri is missing or still a placeholder: needs a Wikidata QID" ;
+  ] ;
+
+  # --- The reading ---------------------------------------------------------
+
+  sh:property [
+    sh:path schema:startTime ; sh:name "date_started" ;
+    sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:dateTime ;
+  ] ;
+  sh:property [
+    sh:path schema:startTime ; sh:name "date_started" ;
+    sh:lessThanOrEquals schema:endTime ;
+    sh:message "date_finished is earlier than date_started" ;
+  ] ;
+  sh:property [
+    sh:path schema:endTime ; sh:name "date_finished" ;
+    sh:maxCount 1 ; sh:datatype xsd:dateTime ;
+  ] ;
+
+  # --- The review ----------------------------------------------------------
+
+  sh:property [
+    sh:path schema:ratingValue ; sh:name "rating" ;
+    sh:maxCount 1 ; sh:datatype xsd:integer ;
+    sh:minInclusive 1 ; sh:maxInclusive 5 ;
+    sh:message "rating must be a whole number from 1 to 5" ;
+  ] ;
+
+  # --- Site plumbing -------------------------------------------------------
+
+  sh:property [ sh:path hd:filenameDate ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:date ] ;
+  sh:property [ sh:path hd:layout ; sh:name "layout" ; sh:in ( "book" ) ] ;
+  sh:property [ sh:path hd:categories ; sh:name "categories" ; sh:in ( "review book" "book" ) ] ;
+  sh:property [
+    sh:path hd:version ; sh:name "version" ;
+    sh:maxCount 1 ; sh:pattern "^[0-9]+\\.[0-9]+\\.[0-9]+$" ;
+  ] ;
+  sh:property [ sh:path hd:publishDate ; sh:name "date" ; sh:maxCount 1 ; sh:pattern "^[0-9]{4}-[0-9]{2}-[0-9]{2}" ] ;
+  sh:property [ sh:path hd:published ; sh:name "published" ; sh:datatype xsd:boolean ] ;
+  sh:property [ sh:path hd:redirectFrom ; sh:name "redirect_from" ; sh:pattern "^/" ] ;
+  sh:property [ sh:path hd:reviewUrl ; sh:name "review_url" ; sh:pattern "^/" ] ;
+
+  sh:property [ sh:path hd:format ; sh:name "format" ; sh:maxCount 1 ; sh:nodeKind sh:BlankNodeOrIRI ] ;
+
+  # --- Deprecated top-level keys -------------------------------------------
+
+  sh:property [ sh:path old:full_title ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "full_title is deprecated: split it into title and subtitle" ] ;
+  sh:property [ sh:path old:date_published ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "date_published is deprecated: publication date belongs to the Wikidata edition" ] ;
+  sh:property [ sh:path old:year_published ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "year_published is deprecated: publication date belongs to the Wikidata edition" ] ;
+  sh:property [ sh:path old:date_originally_published ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "date_originally_published is deprecated: publication date belongs to the Wikidata work" ] ;
+  sh:property [ sh:path old:year_originally_published ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "year_originally_published is deprecated: publication date belongs to the Wikidata work" ] ;
+  sh:property [ sh:path old:genre ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "genre is deprecated: a store category, not ours" ] ;
+  sh:property [ sh:path old:metadata ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "metadata is deprecated: scrape bookkeeping" ] ;
+  sh:property [ sh:path old:publisher_link ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "publisher_link is deprecated: a store search URL" ] .
+
+# Filenames carry the start date, by design (issue #83). A shape of its own,
+# because SHACL takes severity from the shape, not the SPARQL constraint.
+# The gem does not fill {?var} templates, so the message is plain text.
+hd:FilenameDateShape
+  a sh:NodeShape ;
+  sh:targetClass hd:BookRecord ;
+  sh:severity sh:Warning ;
+  sh:sparql [
+    a sh:SPARQLConstraint ;
+    sh:message "filename date does not match date_started (filenames use the start date, see #83)" ;
+    sh:select """
+      SELECT $this ?value WHERE {
+        $this <https://www.huwdiprose.co.uk/ns/book#filenameDate> ?fd ;
+              <https://schema.org/startTime> ?value .
+        FILTER (SUBSTR(STR(?value), 1, 10) != STR(?fd))
+      }
+    """ ;
+  ] .
+
+# A finished book has a rating, and only a finished book has one.
+hd:RatedWhenFinishedShape
+  a sh:NodeShape ;
+  sh:targetClass hd:BookRecord ;
+  sh:or (
+    [ sh:property [ sh:path schema:endTime ; sh:minCount 1 ] ,
+                  [ sh:path schema:ratingValue ; sh:minCount 1 ] ]
+    [ sh:property [ sh:path schema:endTime ; sh:maxCount 0 ] ,
+                  [ sh:path schema:ratingValue ; sh:maxCount 0 ] ]
+  ) ;
+  sh:message "rating and date_finished must appear together" .
+
+# Targeted directly, not through sh:node, so each problem gets its own result.
+hd:FormatShape
+  a sh:NodeShape ;
+  sh:targetObjectsOf hd:format ;
+  sh:closed true ;
+
+  sh:property [
+    sh:path hd:formatType ; sh:name "format.type" ;
+    sh:minCount 1 ; sh:maxCount 1 ;
+    sh:in ( "Audiobook" "Digital Book" "Paperback" "Hardcover" ) ;
+    sh:message "format.type must be Audiobook, Digital Book, Paperback or Hardcover" ;
+  ] ;
+  sh:property [
+    sh:path hd:asin ; sh:name "format.asin" ;
+    sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "^[A-Z0-9]{10}$" ;
+    sh:message "format.asin must be a quoted 10-character ASIN" ;
+  ] ;
+  sh:property [
+    sh:path schema:isbn ; sh:name "format.isbn13" ;
+    sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "^97[89][0-9]{10}$" ;
+    sh:message "format.isbn13 must be a quoted 13-digit ISBN without hyphens" ;
+  ] ;
+  sh:property [ sh:path schema:readBy ; sh:name "format.narrators" ; sh:datatype xsd:string ] ;
+  sh:property [
+    sh:path hd:runtime ; sh:name "format.runtime" ;
+    sh:maxCount 1 ; sh:pattern "^[0-9]+ hours? and [0-9]+ minutes?$" ; sh:severity sh:Warning ;
+    sh:message "format.runtime should read 'N hours and N minutes'" ;
+  ] ;
+  sh:property [ sh:path schema:numberOfPages ; sh:name "format.pages" ; sh:maxCount 1 ; sh:datatype xsd:integer ] ;
+  sh:property [ sh:path schema:inLanguage ; sh:name "format.language" ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path schema:publisher ; sh:name "format.publisher" ; sh:maxCount 1 ; sh:nodeKind sh:BlankNodeOrIRI ] ;
+
+  # --- Deprecated format keys ----------------------------------------------
+
+  sh:property [ sh:path old:aisn ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.aisn is a misspelling: use format.asin" ] ;
+  sh:property [ sh:path old:identifier ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.identifier is deprecated: use format.asin" ] ;
+  sh:property [ sh:path old:isbn ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.isbn is ambiguous: use format.isbn13" ] ;
+  sh:property [ sh:path old:isbn10 ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.isbn10 is deprecated: use format.isbn13" ] ;
+  sh:property [ sh:path old:version ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.version is deprecated: abridgement is not recorded" ] ;
+  sh:property [ sh:path old:format ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.format is deprecated: use format.type" ] ;
+  sh:property [ sh:path old:bookFormat ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.bookFormat is deprecated: use format.type" ] ;
+  sh:property [ sh:path old:readBy ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.readBy is deprecated: use format.narrators" ] ;
+  sh:property [ sh:path old:duration ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.duration is deprecated: use format.runtime" ] ;
+  sh:property [ sh:path old:inLanguage ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.inLanguage is deprecated: use format.language" ] ;
+  sh:property [ sh:path old:date_released ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.date_released is deprecated: release date belongs to the Wikidata edition" ] ;
+  sh:property [ sh:path old:date_release ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.date_release is deprecated: release date belongs to the Wikidata edition" ] ;
+  sh:property [ sh:path old:release_date ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.release_date is deprecated: release date belongs to the Wikidata edition" ] ;
+  sh:property [ sh:path old:releasedEvent ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.releasedEvent is deprecated: release date belongs to the Wikidata edition" ] ;
+  sh:property [ sh:path old:year_released ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.year_released is deprecated: release date belongs to the Wikidata edition" ] ;
+  sh:property [ sh:path old:publication_date ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.publication_date is deprecated: release date belongs to the Wikidata edition" ] ;
+  sh:property [ sh:path old:date_purchased ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.date_purchased is deprecated: not used" ] ;
+  sh:property [ sh:path old:format_date_finished ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.date_finished is misplaced: use the top-level date_finished" ] ;
+  sh:property [ sh:path old:print_length ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.print_length is deprecated: use format.pages" ] ;
+  sh:property [ sh:path old:dimensions ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.dimensions is deprecated: not used" ] ;
+  sh:property [ sh:path old:image ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.image is deprecated: store image URL" ] ;
+  sh:property [ sh:path old:image_url ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.image_url is deprecated: store image URL" ] ;
+  sh:property [ sh:path old:url ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.url is deprecated: store page URL" ] ;
+  sh:property [ sh:path old:genre ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.genre is deprecated: a store category, not ours" ] ;
+  sh:property [ sh:path old:publisher_link ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.publisher_link is deprecated: a store search URL" ] .
+
+hd:PublisherShape
+  a sh:NodeShape ;
+  sh:targetObjectsOf schema:publisher ;
+  sh:closed true ;
+  sh:property [ sh:path schema:name ; sh:name "format.publisher.name" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path old:publisher_link ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "format.publisher.publisher_link is deprecated: a store search URL" ] .
