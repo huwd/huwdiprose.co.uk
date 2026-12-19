@@ -16,7 +16,7 @@ format:
   date_purchased: "2020-06-20T00:00:00Z"
   version: Unabridged
   language: English
-  runtime: x hours and xx minutes
+  runtime: 11 hours and 43 minutes
   type: Audiobook
   publisher:
     name: Hachette Audio UK

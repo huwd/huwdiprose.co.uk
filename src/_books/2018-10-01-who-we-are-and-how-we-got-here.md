@@ -14,7 +14,7 @@ format:
   date_purchased: "2018-09-18T00:00:00Z"
   version: Unabridged
   language: English
-  runtime: 10 hrs and 50 mins
+  runtime: 10 hours and 50 minutes
   type: Audiobook
   publisher:
     name: Blackstone Audio, Inc.

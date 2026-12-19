@@ -14,7 +14,7 @@ format:
   date_purchased: "2020-11-20T00:00:00Z"
   version: Unabridged
   language: English
-  runtime: 11 hrs and 31 mins
+  runtime: 11 hours and 31 minutes
   type: Audiobook
   publisher:
     name: Isis Publishing Ltd

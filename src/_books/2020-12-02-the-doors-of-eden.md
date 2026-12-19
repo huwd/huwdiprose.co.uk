@@ -14,7 +14,7 @@ format:
   date_purchased: "2020-11-19T00:00:00Z"
   version: Unabridged
   language: English
-  runtime: 18 hrs and 2 mins
+  runtime: 18 hours and 2 minutes
   type: Audiobook
   publisher:
     name: Macmillan

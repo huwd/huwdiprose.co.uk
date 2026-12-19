@@ -14,7 +14,7 @@ format:
   date_purchased: "2020-12-20T00:00:00Z"
   version: Unabridged
   language: English
-  runtime: 5 hrs and 35 mins
+  runtime: 5 hours and 35 minutes
   type: Audiobook
   publisher:
     name: Penguin Audio

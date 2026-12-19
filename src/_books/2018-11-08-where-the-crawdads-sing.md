@@ -12,7 +12,7 @@ format:
   date_purchased: "2020-08-20T00:00:00Z"
   version: Unabridged
   language: English
-  runtime: 12 hrs and 12 mins
+  runtime: 12 hours and 12 minutes
   type: Audiobook
   publisher:
     name: Hachette Audio UK
