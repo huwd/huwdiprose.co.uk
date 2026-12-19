@@ -5,7 +5,7 @@ authors:
   - Oliver Bullough
 work_iri: https://www.wikidata.org/wiki/Q140600865
 edition_iri: https://www.wikidata.org/wiki/Q
-categories: book
+categories: review book
 version: 1.0.1
 date_started: "2026-06-20T19:55:38Z"
 date: 2026-07-19

@@ -5,7 +5,7 @@ authors:
   - Emily St. John Mandel
 work_iri: https://www.wikidata.org/wiki/Q20645702
 edition_iri: https://www.wikidata.org/wiki/Q
-categories: book
+categories: review book
 version: 1.0.1
 date_started: "2026-07-02T22:04:44Z"
 rating: 5

@@ -5,7 +5,7 @@ authors:
   - Adrian Tchaikovsky
 work_iri: https://www.wikidata.org/wiki/Q130553422
 edition_iri: https://www.wikidata.org/wiki/Q
-categories: book
+categories: review book
 version: 1.0.1
 date_started: "2026-07-23T22:49:30Z"
 rating: 3

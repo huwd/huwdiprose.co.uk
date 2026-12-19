@@ -5,7 +5,7 @@ authors:
   - Shirley Jackson
 work_iri: https://www.wikidata.org/wiki/Q3819311
 edition_iri: https://www.wikidata.org/wiki/Q
-categories: book
+categories: review book
 version: 1.0.1
 date_started: "2026-08-16T13:14:06Z"
 rating: 4
