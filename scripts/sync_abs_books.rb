@@ -155,11 +155,13 @@ class AbsBookSync
       label    = "finished #{item.finished_at.strftime('%Y-%m-%d')}"
     end
 
-    slug     = slugify(clean_title(r.title))
+    title, subtitle = title_parts(r)
+    slug     = slugify(title)
     filename = "#{date_str}-#{slug}.md"
     path     = File.join(BOOKS_DIR, filename)
 
-    puts "  [#{label}] #{r.title}"
+    puts "  [#{label}] #{title}"
+    puts "      subtitle: #{subtitle}" if subtitle
     puts "      #{r.authors.join(', ')}"
     puts "      → #{path}"
 
@@ -178,15 +180,19 @@ class AbsBookSync
     finished_iso = item.respond_to?(:finished_at) ? item.finished_at&.utc&.strftime("%Y-%m-%dT%H:%M:%SZ") : nil
     duration     = format_duration(record.duration_seconds)
 
+    title, subtitle = title_parts(record)
     fm = {
       "layout"      => "book",
-      "title"       => clean_title(record.title),
+      "title"       => title,
+    }
+    fm["subtitle"] = subtitle if subtitle
+    fm.merge!(
       "authors"     => record.authors,
       "work_iri"    => "https://www.wikidata.org/wiki/Q",
       "edition_iri" => "https://www.wikidata.org/wiki/Q",
       "categories"  => "book",
       "version"     => "1.0.0",
-    }
+    )
 
     fm["series"]        = record.series.first if record.series.any?
     fm["date_started"]  = started_iso          if started_iso
@@ -251,6 +257,38 @@ class AbsBookSync
   # so it doesn't leak into the displayed title or the filename slug.
   def clean_title(t)
     normalize_apostrophes(t).sub(/\s*\((?:Unabridged|Abridged)\)\s*\z/i, "").strip
+  end
+
+  # Subtitles that are really series labels ("Discworld, Book 6"), edition
+  # notes ("International Edition") or marketing copy, not part of the title.
+  NOT_A_SUBTITLE = /
+    \b(?:Book|Volume|Vol\.|Part)\s+\d+\b |
+    \b(?:edition|unabridged|abridged|bestsell\w*|shortlisted|longlisted|winner|award|
+       revised\ and\ updated|sunday\ times|new\ york\ times|a\ novel)\b |
+    \b(?:performance|narrated|read|collection|stories|novel)\s+by\b
+  /ix
+
+  # Split a book into title and subtitle, as stored in front matter.
+  # ABS titles sometimes carry the subtitle after a colon, and its subtitle
+  # field is sometimes a series label, so the colon part wins when there is
+  # one, and either is dropped when it is not really a subtitle.
+  def title_parts(record)
+    title = clean_title(record.title)
+    main, after_colon = title.split(/:\s+/, 2)
+    candidates = [after_colon, clean_title(record.subtitle)].map { |c| c.to_s.sub(/\s*\([^)]*\)\s*\z/, "").strip }
+    subtitle = candidates.find do |candidate|
+      !candidate.empty? && !candidate.match?(NOT_A_SUBTITLE) && !shouting?(candidate) && !series_label?(candidate, record)
+    end
+    [main.strip, subtitle&.strip]
+  end
+
+  # All-capitals text is a series banner, not a subtitle.
+  def shouting?(text)
+    text.match?(/[A-Z]{3}/) && text == text.upcase
+  end
+
+  def series_label?(text, record)
+    record.series.any? { |s| text.downcase.include?(s.sub(/\s*#.*\z/, "").downcase) }
   end
 
   def format_duration(seconds)
