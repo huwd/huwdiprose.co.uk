@@ -7,6 +7,11 @@ require_relative 'wikidata_sparql'
 class WikidataWriter
   include Helpers
 
+  class CaptchaRequired < StandardError
+    HOW_TO_FIX = "Use a token for an account with skipcaptcha, such as an approved bot account " \
+                 "(Wikidata:Requests for permissions/Bot)."
+  end
+
   ACCEPTED_DIR         = "_data/accepted_changes"
   ACCEPTED_EDITION_DIR = "_data/accepted_edition_changes"
   CALENDAR_MODEL       = "http://www.wikidata.org/entity/Q1985727"
@@ -27,7 +32,7 @@ class WikidataWriter
       comment: data.fetch('edit_summary')
     }
 
-    r = api.post_item(payload)
+    r = write { api.post_item(payload) }
     raise "Wikidata API error #{r.code}: #{r.body}" unless r.code.to_i == 201
 
     qid = r.parsed_content['id']
@@ -53,7 +58,7 @@ class WikidataWriter
         },
         comment: summary
       }
-      r = api.post_item_statement(item_id, payload)
+      r = write { api.post_item_statement(item_id, payload) }
       raise "Wikidata API error #{r.code}: #{r.body}" unless r.code.to_i == 201
       puts "  + #{stmt['property']} added to #{item_id}"
     end
@@ -124,7 +129,7 @@ class WikidataWriter
         },
         comment: summary
       }
-      r = with_exponential_backoff(max_retries: 5, base_delay: 2.0) { api.post_item(payload) }
+      r = with_exponential_backoff(max_retries: 5, base_delay: 2.0) { write { api.post_item(payload) } }
       raise "Wikidata API error #{r.code}: #{r.body}" unless r.code.to_i == 201
       r.parsed_content['id']
     end
@@ -170,7 +175,7 @@ class WikidataWriter
       },
       comment: summary
     }
-    r = api.post_item_statement(work_qid, payload)
+    r = write { api.post_item_statement(work_qid, payload) }
     raise "Failed to add P747 to #{work_qid}: #{r.code} #{r.body}" unless r.code.to_i == 201
     puts "  + P747 → #{edition_qid} added to #{work_qid}"
   end
@@ -217,6 +222,45 @@ class WikidataWriter
 
   def api
     @api ||= wikidata_rest_client
+  end
+
+  # Since 2026-12-01 Wikidata requires an hCaptcha on API edits by accounts
+  # without the skipcaptcha right, and a script cannot solve one. Check the
+  # account once, before the first write, and stop with an explanation
+  # rather than failing part-way through. Reads are unaffected.
+  # https://www.wikidata.org/wiki/Wikidata:REST_API
+  def write
+    ensure_can_edit_without_captcha!
+    yield
+  rescue ApiAdaptor::HTTPForbidden => e
+    raise unless captcha_required?(e)
+
+    raise CaptchaRequired, "Wikidata refused the edit with captcha-required " \
+                           "(#{captcha_error(e) || 'no detail'}). This edit was not written; earlier edits " \
+                           "in this run may have been. #{CaptchaRequired::HOW_TO_FIX}"
+  end
+
+  def ensure_can_edit_without_captcha!
+    return if @can_edit_without_captcha
+
+    info = api.get_json("https://www.wikidata.org/w/api.php?action=query&meta=userinfo&uiprop=rights&format=json")
+    info = info.to_hash if info.respond_to?(:to_hash)
+    user = info.dig("query", "userinfo") || {}
+    raise CaptchaRequired, "The Wikidata token is not authenticating (requests run as an anonymous user)." if user.key?("anon")
+    unless Array(user["rights"]).include?("skipcaptcha")
+      raise CaptchaRequired, "This Wikidata account lacks the skipcaptcha right, so API edits will be " \
+                             "refused with captcha-required. Nothing was written. #{CaptchaRequired::HOW_TO_FIX}"
+    end
+
+    @can_edit_without_captcha = true
+  end
+
+  def captcha_required?(error)
+    error.error_details.to_h["code"] == "captcha-required" || error.http_body.to_s.include?('"captcha-required"')
+  end
+
+  def captcha_error(error)
+    error.error_details.to_h.dig("context", "captcha", "error")
   end
 
   def sparql
