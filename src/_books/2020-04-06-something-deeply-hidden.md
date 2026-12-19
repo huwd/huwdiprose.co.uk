@@ -2,7 +2,6 @@
 layout: book
 authors:
   - Sean Carroll
-full_title: "Something Deeply Hidden: Quantum Worlds and the Emergence of Spacetime"
 year_published: 2019
 date_started: "2020-02-11T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q85802021
@@ -20,6 +19,7 @@ format:
     name: Penguin Audio
   year_released: 2019
 title: Something Deeply Hidden
+subtitle: Quantum Worlds and the Emergence of Spacetime
 rating: 4
 date_published: "2019-09-10T00:00:00Z"
 date: 2020-12-03

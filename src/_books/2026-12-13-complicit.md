@@ -1,7 +1,7 @@
 ---
 layout: book
 title: Complicit
-full_title: "Complicit: Britain's Role in the Destruction of Gaza"
+subtitle: "Britain's Role in the Destruction of Gaza"
 authors:
 - Peter Oborne
 work_iri: https://www.wikidata.org/wiki/Q
