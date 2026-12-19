@@ -51,7 +51,27 @@ collections:
       - { label: "Series Entry", name: "series_entry", widget: "number", value_type: "float", required: false, hint: "Position in the series, e.g. 2 or 0.5" }
       - { label: "Authors", name: "authors", widget: "list", summary: "{{fields.item}}" }
       - { label: "Work IRI", name: "work_iri", widget: "string", default: "https://www.wikidata.org/wiki/Q" }
-      - { label: "Edition IRI", name: "edition_iri", widget: "string", default: "https://www.wikidata.org/wiki/Q" }
+      - label: "Formats"
+        name: "formats"
+        widget: "list"
+        required: false
+        hint: "One entry per copy read, e.g. the ebook and the hardback. Each needs a type or an edition IRI."
+        summary: "{{fields.type}} {{fields.edition_iri}}"
+        fields:
+          - { label: "Type", name: "type", widget: "select", options: ["Audiobook", "Digital Book", "Paperback", "Hardcover"], required: false }
+          - { label: "Edition IRI", name: "edition_iri", widget: "string", required: false, hint: "The Wikidata edition, e.g. https://www.wikidata.org/wiki/Q123" }
+          - { label: "ASIN", name: "asin", widget: "string", required: false }
+          - { label: "ISBN-13", name: "isbn13", widget: "string", required: false, hint: "13 digits, no hyphens" }
+          - { label: "Narrators", name: "narrators", widget: "list", required: false }
+          - { label: "Runtime", name: "runtime", widget: "string", required: false, hint: "N hours and N minutes" }
+          - { label: "Pages", name: "pages", widget: "number", value_type: "int", required: false }
+          - { label: "Language", name: "language", widget: "string", required: false }
+          - label: "Publisher"
+            name: "publisher"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Name", name: "name", widget: "string", required: false }
       - { label: "Date Started", name: "date_started", widget: "datetime" }
       - { label: "Date Finished", name: "date_finished", widget: "datetime", required: false }
       - { label: "Rating", name: "rating", widget: "number", required: false }
