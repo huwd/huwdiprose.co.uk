@@ -14,7 +14,7 @@ format:
   date_purchased: "2020-08-18T00:00:00Z"
   version: Unabridged
   language: English
-  runtime: 9 hrs and 59 mins
+  runtime: 9 hours and 59 minutes
   type: Audiobook
   publisher:
     name: Random House AudioBooks

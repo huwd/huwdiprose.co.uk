@@ -32,7 +32,7 @@ format:
   date_purchased: "2020-06-14T00:00:00Z"
   version: Unabridged
   language: English
-  runtime: 7 hours
+  runtime: 7 hours and 1 minute
   type: Audiobook
   publisher:
     name: Random House Audiobooks

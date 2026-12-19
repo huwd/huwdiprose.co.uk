@@ -14,7 +14,7 @@ format:
   date_released: "2008-04-08T00:00:00Z"
   date_purchased: "2020-12-23T00:00:00Z"
   version: Unabridged
-  runtime: 2 hrs and 44 mins
+  runtime: 2 hours and 44 minutes
   type: Audiobook
   publisher:
     name: BBC Worldwide Ltd

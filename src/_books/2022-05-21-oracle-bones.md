@@ -14,7 +14,7 @@ format:
   readBy:
     - Peter Berkrot
   url: https://www.audible.co.uk/pd/Oracle-Bones-Audiobook/B004FTAUE8
-  duration: PTH18M32
+  runtime: 18 hours and 32 minutes
   image: https://m.media-amazon.com/images/I/51yZ3Z78fzL._SL500_.jpg
   publisher:
     name: Audible Studios

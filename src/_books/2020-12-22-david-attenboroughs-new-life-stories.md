@@ -15,7 +15,7 @@ format:
   date_purchased: "2020-12-21T00:00:00Z"
   version: Unabridged
   language: English
-  runtime: 3 hrs and 14 mins
+  runtime: 3 hours and 14 minutes
   type: Audiobook
   publisher:
     name: BBC Worldwide Ltd
