@@ -5,9 +5,7 @@ authors:
 date_started: "2025-03-16T00:00:00.000Z"
 work_iri: https://www.wikidata.org/wiki/Q75804726
 format:
-  aisn:
-    product: "1478947276"
-    membership: B07BVZK3XQ
+  asin: '1478947276'
   narrators:
     - Nicol Zanzarella
   runtime: 24 hours and 16 minutes

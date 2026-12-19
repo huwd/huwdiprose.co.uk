@@ -4,9 +4,7 @@ title: Ball Lightning
 authors:
   - Cixin Liu
 format:
-  aisn:
-    product: B07BWNZ2CJ
-    membership: B07BVZK3XQ
+  asin: B07BWNZ2CJ
   narrators:
     - Bruno Roubicek
   runtime: 12 hours and 51 minutes

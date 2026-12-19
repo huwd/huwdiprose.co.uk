@@ -4,9 +4,7 @@ title: "The Plague: International Edition"
 authors:
   - Albert Camus
 format:
-  aisn:
-    product: 1705014453
-    membership: B07BVZK3XQ
+  asin: '1705014453'
   narrators:
     - James Jenner
   runtime: 10 hours and 52 minutes

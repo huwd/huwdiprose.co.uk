@@ -9,8 +9,7 @@ work_iri: https://www.wikidata.org/wiki/Q133888769
 edition_iri: https://www.wikidata.org/wiki/Q140237469
 format:
   type: Audiobook
-  aisn:
-    product: B0FBCFCBG1
+  asin: B0FBCK4XLW
   narrators:
     - Jefferson Mays
   publisher:

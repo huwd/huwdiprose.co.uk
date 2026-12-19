@@ -8,8 +8,7 @@ work_iri: https://www.wikidata.org/wiki/Q136800737
 edition_iri: https://www.wikidata.org/wiki/Q140237653
 format:
   type: Audiobook
-  aisn:
-    product: B0CWJ61BWX
+  asin: B0CWJ61BWX
   narrators:
     - Emily Pennant-Rea
 date_started: "2024-08-28T00:00:00Z"

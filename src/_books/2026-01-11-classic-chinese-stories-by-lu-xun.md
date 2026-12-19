@@ -7,8 +7,7 @@ work_iri: https://www.wikidata.org/wiki/Q137870216
 edition_iri: https://www.wikidata.org/wiki/Q140237658
 format:
   type: Audiobook
-  aisn:
-    product: B00CBXCLRE
+  asin: B00CBXCLRE
   narrators:
     - Martin Jarvis
   publisher:

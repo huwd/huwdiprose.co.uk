@@ -6,9 +6,7 @@ date_started: "2020-12-25T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q117479981
 edition_iri: https://www.wikidata.org/wiki/Q140236457
 format:
-  aisn:
-    product: 1526621479
-    membership: B07BVZK3XQ
+  asin: '1526621479'
   narrators:
     - Nick Hayes
   runtime: 12 hours and 19 minutes

@@ -6,9 +6,7 @@ categories: review book
 authors:
   - J. A. Baker
 format:
-  aisn:
-    product: "0008388245"
-    membership: B07BVZK3XQ
+  asin: '0008388245'
   narrators:
     - David Attenborough
   runtime: 8 hours and 56 minutes

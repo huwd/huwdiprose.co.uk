@@ -4,9 +4,7 @@ title: Half of a Yellow Sun
 authors:
   - Chimamanda Ngozi Adichie
 format:
-  aisn:
-    product: B01MSPM1QV
-    membership: B07BVZK3XQ
+  asin: B01MSPM1QV
   narrators:
     - Zainab Jah
   runtime: 18 hours and 9 minutes

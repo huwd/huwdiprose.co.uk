@@ -4,9 +4,7 @@ title: The Queen's Gambit
 authors:
   - Walter Tevis
 format:
-  aisn:
-    product: B07KX4TTTP
-    membership: B07BVZK3XQ
+  asin: B07KX4TTTP
   narrators:
     - Amy Landon
   runtime: 11 hours and 50 minutes

@@ -5,9 +5,7 @@ subtitle: Secret Diaries of a Junior Doctor
 authors:
   - Adam Kay
 format:
-  aisn:
-    product: B071K6YYDN
-    membership: B07BVZK3XQ
+  asin: B071K6YYDN
   narrators:
     - Adam Kay
   runtime: 5 hours and 47 minutes

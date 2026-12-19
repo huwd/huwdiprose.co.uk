@@ -4,9 +4,7 @@ title: The Undercover Economist
 authors:
   - Tim Harford
 format:
-  aisn:
-    product: B002SQ5D4M
-    membership: B004F2XCHW
+  asin: B004F2XCHW
   narrators:
     - Cameron Stewart
   runtime: 8 hours and 20 minutes
