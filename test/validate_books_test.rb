@@ -158,6 +158,16 @@ class ValidateBooksTest < Minitest::Test
 
   # --- The collection -------------------------------------------------------
 
+  def test_every_book_in_the_collection_has_no_violations
+    failing = Dir[File.join(BookValidation::BOOKS, "*.md")].sort.filter_map do |path|
+      record = BookValidation.record_for(path)
+      next "#{File.basename(path)}: #{record.error.message}" if record.error
+      found = BookValidation.results_for(record).select { |r| BookValidation.severity(r) == "Violation" }
+      "#{File.basename(path)}: #{found.map { |r| BookValidation.message(r) }.join('; ')}" if found.any?
+    end
+    assert_empty failing, "books with violations:\n#{failing.join("\n")}"
+  end
+
   def test_unreadable_frontmatter_is_an_error_not_a_crash
     Dir.mktmpdir do |dir|
       path = File.join(dir, "2023-11-28-broken.md")
