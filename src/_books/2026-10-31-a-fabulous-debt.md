@@ -4,7 +4,7 @@ title: A Fabulous Debt
 subtitle: The Epic Story of How Bonds Built the Modern World
 authors:
 - Robin Wigglesworth
-work_iri: https://www.wikidata.org/wiki/Q
+work_iri: https://www.wikidata.org/wiki/Q142837997
 edition_iri: https://www.wikidata.org/wiki/Q
 categories: review book
 date: 2026-11-08

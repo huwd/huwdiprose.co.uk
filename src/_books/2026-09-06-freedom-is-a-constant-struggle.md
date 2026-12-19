@@ -3,7 +3,7 @@ layout: book
 title: Freedom Is a Constant Struggle
 authors:
 - Angela Y. Davis
-work_iri: https://www.wikidata.org/wiki/Q
+work_iri: https://www.wikidata.org/wiki/Q142837994
 edition_iri: https://www.wikidata.org/wiki/Q
 categories: review book
 date: 2026-11-08

@@ -5,7 +5,7 @@ subtitle: A Worker Inquiry Amid China’s Youth Unemployment Wave
 authors:
 - Gonglao Collective
 - Eli Friedman (translator)
-work_iri: https://www.wikidata.org/wiki/Q
+work_iri: https://www.wikidata.org/wiki/Q142838004
 edition_iri: https://www.wikidata.org/wiki/Q
 categories: book
 version: 1.0.0
