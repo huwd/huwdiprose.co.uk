@@ -10,7 +10,7 @@ format:
   isbn10: 9781583333976
   print_length: 272 pages
   language: English
-  isbn13: 978-1583333976
+  isbn13: '9781583333976'
   type: Paperback
   publisher:
     name: Avery Publishing Group

@@ -17,7 +17,7 @@ format:
   url: https://www.audible.co.uk/pd/River-Town-Audiobook/B004FT977E
   language: English
   runtime: 14 hours and 36 minutes
-  type: Unabridged Audiobook
+  type: Audiobook
   publisher:
     name: Audible Studios
 subtitle: Two Years on the Yangtze

@@ -17,7 +17,7 @@ format:
   url: https://www.audible.co.uk/pd/The-Tower-of-the-Swallow-Audiobook/B01B2325EC
   language: English
   runtime: 16 hours and 46 minutes
-  type: Unabridged Audiobook
+  type: Audiobook
   publisher:
     name: Orion Publishing Group
     publisher_link: https://www.audible.co.uk/search?searchProvider=Orion+Publishing+Group

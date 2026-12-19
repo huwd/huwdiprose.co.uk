@@ -8,7 +8,7 @@ date_started: "2022-04-19T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q15260619
 series: The Witcher Saga
 format:
-  type: Unabridged Audiobook
+  type: Audiobook
   narrators:
     - Peter Kenny
 subtitle: The Witcher, Book 6

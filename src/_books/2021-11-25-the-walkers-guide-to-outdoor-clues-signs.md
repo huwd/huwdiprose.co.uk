@@ -9,7 +9,7 @@ format:
   isbn10: 1473621992
   print_length: 448 pages
   language: English
-  isbn13: 978-1473621992
+  isbn13: '9781473621992'
   type: Paperback
   publisher:
     name: Sceptre

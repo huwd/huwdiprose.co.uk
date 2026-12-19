@@ -11,7 +11,7 @@ format:
   type: Paperback
   aisn: 1596434465
   isbn: "0241983681"
-  isbn13: 978-0241983683
+  isbn13: '9780241983683'
   publisher:
     name: Penguin
   language: English
