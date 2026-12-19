@@ -7,16 +7,16 @@ subtitle:
 authors:
   - Lee Berger
   - John Hawks
-format:
-  asin: B07L9F4CFG
-  narrators:
-    - Donald Corren
-  runtime: 6 hours and 34 minutes
-  type: Audiobook
-  publisher:
-    name: Blackstone Publishing
+formats:
+  - asin: B07L9F4CFG
+    narrators:
+      - Donald Corren
+    runtime: 6 hours and 34 minutes
+    type: Audiobook
+    publisher:
+      name: Blackstone Publishing
+    edition_iri: https://www.wikidata.org/wiki/Q140237116
 date_started: "2021-09-06T00:00:00Z"
 rating: 4
 work_iri: https://www.wikidata.org/wiki/Q117480269
-edition_iri: https://www.wikidata.org/wiki/Q140237116
 ---

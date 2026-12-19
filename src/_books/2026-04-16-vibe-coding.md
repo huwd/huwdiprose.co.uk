@@ -5,13 +5,14 @@ authors:
   - Steve Yegge
   - Gene Kim
 work_iri: https://www.wikidata.org/wiki/Q140205870
-edition_iri: https://www.wikidata.org/wiki/Q140237271
 date_started: 2026-02-27T13:11:00.000+00:00
 rating: 2
 date: 2026-05-01
 date_finished: 2026-04-17T00:26:00.000+01:00
 categories: review book
 version: 1.0.1
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237271
 ---
 
 I desperately wanted something from this book it failed to provide.

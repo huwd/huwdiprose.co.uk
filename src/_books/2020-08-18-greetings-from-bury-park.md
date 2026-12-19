@@ -4,16 +4,16 @@ authors:
   - Sarfraz Manzoor
 date_started: "2020-08-11T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q117479841
-edition_iri: https://www.wikidata.org/wiki/Q140236376
-format:
-  asin: B07TS4ZDLL
-  narrators:
-    - Sarfraz Manzoor
-  language: English
-  runtime: 7 hours and 22 minutes
-  type: Audiobook
-  publisher:
-    name: Whole Story Audio
+formats:
+  - asin: B07TS4ZDLL
+    narrators:
+      - Sarfraz Manzoor
+    language: English
+    runtime: 7 hours and 22 minutes
+    type: Audiobook
+    publisher:
+      name: Whole Story Audio
+    edition_iri: https://www.wikidata.org/wiki/Q140236376
 title: Greetings from Bury Park
 rating: 4
 date: 2021-01-31

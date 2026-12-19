@@ -4,13 +4,14 @@ title: The Penelopiad
 authors:
   - Margaret Atwood
 work_iri: https://www.wikidata.org/wiki/Q4356519
-edition_iri: https://www.wikidata.org/wiki/Q140237270
 date_started: 2026-02-22T23:34:00.000+00:00
 rating: 3
 date: 2026-02-26
 date_finished: 2026-02-24T10:40:00.000+00:00
 categories: review book
 version: 1.0.0
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237270
 ---
 
 Reading around Greek myth as an adult feels like going back to somewhere I spent a youthful summer. Not that I ever really did read much of it when I was younger, but the stories have always been around. There's a familiarity and nostalgia to them.

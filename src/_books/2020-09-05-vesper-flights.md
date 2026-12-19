@@ -4,16 +4,16 @@ authors:
   - Helen Macdonald
 date_started: "2020-08-28T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q117479865
-edition_iri: https://www.wikidata.org/wiki/Q140236412
-format:
-  asin: B083QKYKGF
-  narrators:
-    - Helen Macdonald
-  language: English
-  runtime: 10 hours and 23 minutes
-  type: Audiobook
-  publisher:
-    name: Penguin Audio
+formats:
+  - asin: B083QKYKGF
+    narrators:
+      - Helen Macdonald
+    language: English
+    runtime: 10 hours and 23 minutes
+    type: Audiobook
+    publisher:
+      name: Penguin Audio
+    edition_iri: https://www.wikidata.org/wiki/Q140236412
 title: Vesper Flights
 rating: 5
 date: 2020-09-15

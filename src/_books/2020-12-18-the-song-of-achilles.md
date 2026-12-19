@@ -4,16 +4,16 @@ authors:
   - Madeline Miller
 date_started: "2020-12-16T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q21189971
-edition_iri: https://www.wikidata.org/wiki/Q140236447
-format:
-  asin: B008EKTQEO
-  narrators:
-    - David Thorpe
-  language: English
-  runtime: 11 hours and 31 minutes
-  type: Audiobook
-  publisher:
-    name: Isis Publishing Ltd
+formats:
+  - asin: B008EKTQEO
+    narrators:
+      - David Thorpe
+    language: English
+    runtime: 11 hours and 31 minutes
+    type: Audiobook
+    publisher:
+      name: Isis Publishing Ltd
+    edition_iri: https://www.wikidata.org/wiki/Q140236447
 title: The Song of Achilles
 rating: 5
 date: 2020-12-18

@@ -4,7 +4,6 @@ title: "Disorder: Hard Times in the 21st Century"
 authors:
   - Helen Thompson
 work_iri: https://www.wikidata.org/wiki/Q140206032
-edition_iri: https://www.wikidata.org/wiki/Q140237281
 date_started: 2026-05-07T19:25:17.856+01:00
 rating: 4
 date: 2026-05-31T00:00:00.000+01:00
@@ -14,6 +13,8 @@ version: 1.0.1
 redirect_from:
   - /review/book/2026/05/30/disorder/
   - /review/book/2026/05/31/disorder/
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237281
 ---
 
 This book felt a bit like someone incredibly smart sat down next to you at a party and started talking - and after an hour you realised you weren't sure what the question was anymore.

@@ -5,17 +5,17 @@ authors:
 series_entry: 1
 date_started: "2020-06-14T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q2032398
-edition_iri: https://www.wikidata.org/wiki/Q140236361
 series: MaddAddam Trilogy
-format:
-  asin: B004FTGCK4
-  narrators:
-    - John Chancer
-  language: English
-  runtime: 12 hours and 22 minutes
-  type: Audiobook
-  publisher:
-    name: Bolinda Publishing Pty Ltd.
+formats:
+  - asin: B004FTGCK4
+    narrators:
+      - John Chancer
+    language: English
+    runtime: 12 hours and 22 minutes
+    type: Audiobook
+    publisher:
+      name: Bolinda Publishing Pty Ltd.
+    edition_iri: https://www.wikidata.org/wiki/Q140236361
 title: Oryx and Crake
 rating: 5
 date: 2020-09-20

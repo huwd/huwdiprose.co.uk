@@ -4,16 +4,16 @@ authors:
   - James Clear
 date_started: "2020-12-20T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q98178602
-edition_iri: https://www.wikidata.org/wiki/Q140236451
-format:
-  asin: B07J1XQSNK
-  narrators:
-    - James Clear
-  language: English
-  runtime: 5 hours and 35 minutes
-  type: Audiobook
-  publisher:
-    name: Penguin Audio
+formats:
+  - asin: B07J1XQSNK
+    narrators:
+      - James Clear
+    language: English
+    runtime: 5 hours and 35 minutes
+    type: Audiobook
+    publisher:
+      name: Penguin Audio
+    edition_iri: https://www.wikidata.org/wiki/Q140236451
 title: Atomic Habits
 rating: 3
 date: 2021-07-01

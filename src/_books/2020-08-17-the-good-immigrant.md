@@ -13,25 +13,25 @@ authors:
   - Darren Chetty
 date_started: "2020-06-14T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q96075523
-edition_iri: https://www.wikidata.org/wiki/Q140236363
-format:
-  asin: B071CQ77S3
-  narrators:
-    - Nikesh Shukla
-    - Varaidzo
-    - Chimene Suleyman
-    - Vera Chok
-    - Daniel York Loh
-    - Himesh Patel
-    - Nish Kumar
-    - Reni Eddo-Lodge
-    - Wei Ming Kam
-    - Darren Chetty
-  language: English
-  runtime: 7 hours and 1 minute
-  type: Audiobook
-  publisher:
-    name: Random House Audiobooks
+formats:
+  - asin: B071CQ77S3
+    narrators:
+      - Nikesh Shukla
+      - Varaidzo
+      - Chimene Suleyman
+      - Vera Chok
+      - Daniel York Loh
+      - Himesh Patel
+      - Nish Kumar
+      - Reni Eddo-Lodge
+      - Wei Ming Kam
+      - Darren Chetty
+    language: English
+    runtime: 7 hours and 1 minute
+    type: Audiobook
+    publisher:
+      name: Random House Audiobooks
+    edition_iri: https://www.wikidata.org/wiki/Q140236363
 title: The Good Immigrant
 rating: 5
 date: 2020-12-21

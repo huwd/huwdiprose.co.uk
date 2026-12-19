@@ -5,17 +5,17 @@ authors:
 series_entry: 1
 date_started: "2020-06-02T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q41663451
-edition_iri: https://www.wikidata.org/wiki/Q140236296
 series: Wayfarers
-format:
-  asin: B00W8DPMZU
-  narrators:
-    - Patricia Rodriguez
-  language: English
-  runtime: 15 hours and 41 minutes
-  type: Audiobook
-  publisher:
-    name: Hodder & Stoughton
+formats:
+  - asin: B00W8DPMZU
+    narrators:
+      - Patricia Rodriguez
+    language: English
+    runtime: 15 hours and 41 minutes
+    type: Audiobook
+    publisher:
+      name: Hodder & Stoughton
+    edition_iri: https://www.wikidata.org/wiki/Q140236296
 title: The Long Way to a Small, Angry Planet
 rating: 3
 date: 2020-11-14

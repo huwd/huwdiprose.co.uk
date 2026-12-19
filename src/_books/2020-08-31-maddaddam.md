@@ -5,19 +5,19 @@ authors:
 series_entry: 3
 date_started: "2020-08-29T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q16204596
-edition_iri: https://www.wikidata.org/wiki/Q140236413
 series: MaddAddam Trilogy
-format:
-  asin: B00JV4CBY4
-  narrators:
-    - Bernadette Dunne
-    - Bob Walter
-    - Robbie Daymond
-  language: English
-  runtime: 13 hours and 21 minutes
-  type: Audiobook
-  publisher:
-    name: Bolinda Publishing Pty Ltd
+formats:
+  - asin: B00JV4CBY4
+    narrators:
+      - Bernadette Dunne
+      - Bob Walter
+      - Robbie Daymond
+    language: English
+    runtime: 13 hours and 21 minutes
+    type: Audiobook
+    publisher:
+      name: Bolinda Publishing Pty Ltd
+    edition_iri: https://www.wikidata.org/wiki/Q140236413
 title: MaddAddam
 rating: 4
 date: 2020-09-20

@@ -9,6 +9,7 @@ authors:
   - Rosie Collington
 date_started: "2023-04-10T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q116872080
-edition_iri: https://www.wikidata.org/wiki/Q117572606
 rating: 3
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q117572606
 ---

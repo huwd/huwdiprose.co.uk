@@ -4,7 +4,6 @@ title: Invisible Cities
 authors:
 - Italo Calvino
 work_iri: https://www.wikidata.org/wiki/Q1219705
-edition_iri: https://www.wikidata.org/wiki/Q
 categories: review book
 date: 2026-11-08
 version: 1.0.0
@@ -13,11 +12,11 @@ redirect_from:
 date_started: '2026-09-09T06:15:34Z'
 rating: 3
 date_finished: '2026-09-24T23:17:35Z'
-format:
-  narrators:
-  - Richard Higgins
-  runtime: 2 hours and 53 minutes
-  type: Audiobook
+formats:
+  - narrators:
+    - Richard Higgins
+    runtime: 2 hours and 53 minutes
+    type: Audiobook
 ---
 
 A man speaks to an emperor about places that exist, or perhaps do not, or only in Kublai Khan's imagination, or only _because_ the Khan imagines them.

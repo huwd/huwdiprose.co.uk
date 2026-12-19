@@ -3,14 +3,14 @@ date_finished: "2021-06-11T00:00:00Z"
 title: "The Plague: International Edition"
 authors:
   - Albert Camus
-format:
-  asin: '1705014453'
-  narrators:
-    - James Jenner
-  runtime: 10 hours and 52 minutes
-  type: Audiobook
-  publisher:
-    name: Recorded Books, Inc.
+formats:
+  - asin: '1705014453'
+    narrators:
+      - James Jenner
+    runtime: 10 hours and 52 minutes
+    type: Audiobook
+    publisher:
+      name: Recorded Books, Inc.
 date_started: "2021-06-04T00:00:00Z"
 rating: 4
 work_iri: https://www.wikidata.org/wiki/Q320372

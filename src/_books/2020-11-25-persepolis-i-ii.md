@@ -5,13 +5,13 @@ authors:
   - Marjane Satrapi
 date_started: "2020-11-24T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q756604
-format:
-  type: Paperback
-  isbn13: '9780099523994'
-  publisher:
-    name: Vintage
-  language: English
-  pages: 352
+formats:
+  - type: Paperback
+    isbn13: '9780099523994'
+    publisher:
+      name: Vintage
+    language: English
+    pages: 352
 title: Persepolis I & II
 rating: 4
 ---

@@ -4,16 +4,16 @@ authors:
   - Matt Ruff
 date_started: "2020-09-05T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q30608520
-edition_iri: https://www.wikidata.org/wiki/Q140236415
-format:
-  asin: B07GNNDGPM
-  narrators:
-    - Kevin Kenerly
-  language: English
-  runtime: 12 hours and 13 minutes
-  type: Audiobook
-  publisher:
-    name: Macmillan Digital Audio
+formats:
+  - asin: B07GNNDGPM
+    narrators:
+      - Kevin Kenerly
+    language: English
+    runtime: 12 hours and 13 minutes
+    type: Audiobook
+    publisher:
+      name: Macmillan Digital Audio
+    edition_iri: https://www.wikidata.org/wiki/Q140236415
 title: Lovecraft Country
 rating: 4
 date: 2020-09-10

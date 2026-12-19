@@ -6,7 +6,8 @@ series_entry: 3
 authors:
   - R. F. Kuang
 work_iri: https://www.wikidata.org/wiki/Q114088979
-edition_iri: https://www.wikidata.org/wiki/Q140237226
 date_started: 2025-05-04T01:43:00.000Z
 rating: 2
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237226
 ---

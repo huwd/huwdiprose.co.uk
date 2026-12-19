@@ -4,15 +4,15 @@ authors:
   - Sean Carroll
 date_started: "2020-02-11T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q85802021
-format:
-  asin: B07QTBYGBQ
-  narrators:
-    - Sean Carroll
-  language: English
-  runtime: 10 hours and 9 minutes
-  type: Audiobook
-  publisher:
-    name: Penguin Audio
+formats:
+  - asin: B07QTBYGBQ
+    narrators:
+      - Sean Carroll
+    language: English
+    runtime: 10 hours and 9 minutes
+    type: Audiobook
+    publisher:
+      name: Penguin Audio
 title: Something Deeply Hidden
 subtitle: Quantum Worlds and the Emergence of Spacetime
 rating: 4

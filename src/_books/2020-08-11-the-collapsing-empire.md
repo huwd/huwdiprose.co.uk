@@ -5,17 +5,17 @@ authors:
 series_entry: 1
 date_started: "2020-06-30T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q29344605
-edition_iri: https://www.wikidata.org/wiki/Q140236373
 series: The Interdependency
-format:
-  asin: B01L2PHDVA
-  narrators:
-    - Wil Wheaton
-  language: English
-  runtime: 7 hours and 22 minutes
-  type: Audiobook
-  publisher:
-    name: Audible Studios
+formats:
+  - asin: B01L2PHDVA
+    narrators:
+      - Wil Wheaton
+    language: English
+    runtime: 7 hours and 22 minutes
+    type: Audiobook
+    publisher:
+      name: Audible Studios
+    edition_iri: https://www.wikidata.org/wiki/Q140236373
 title: The Collapsing Empire
 rating: 1
 date: 2020-11-06

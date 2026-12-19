@@ -4,7 +4,6 @@ title: Life and Fate
 authors:
   - Vasily Grossman
 work_iri: https://www.wikidata.org/wiki/Q979609
-edition_iri: https://www.wikidata.org/wiki/Q
 date_started: 2025-10-14T21:39:00.000Z
 rating: 3
 date: 2025-11-09

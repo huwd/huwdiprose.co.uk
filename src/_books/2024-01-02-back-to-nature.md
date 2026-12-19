@@ -6,7 +6,8 @@ authors:
   - Chris Packham
   - Megan McCubbin
 work_iri: https://www.wikidata.org/wiki/Q124273504
-edition_iri: https://www.wikidata.org/wiki/Q124273716
 date_started: "2022-12-27T00:00:00Z"
 rating: 2
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q124273716
 ---

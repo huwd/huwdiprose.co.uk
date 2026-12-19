@@ -5,17 +5,17 @@ authors:
 series_entry: 2
 date_started: "2018-09-16T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q60749168
-edition_iri: https://www.wikidata.org/wiki/Q140236230
 series: The Interdependency
-format:
-  asin: B07HNM8X4Y
-  narrators:
-    - Wil Wheaton
-  language: English
-  runtime: 8 hours and 19 minutes
-  type: Audiobook
-  publisher:
-    name: Audible Studios
+formats:
+  - asin: B07HNM8X4Y
+    narrators:
+      - Wil Wheaton
+    language: English
+    runtime: 8 hours and 19 minutes
+    type: Audiobook
+    publisher:
+      name: Audible Studios
+    edition_iri: https://www.wikidata.org/wiki/Q140236230
 title: The Consuming Fire
 rating: 2
 date: 2020-11-06

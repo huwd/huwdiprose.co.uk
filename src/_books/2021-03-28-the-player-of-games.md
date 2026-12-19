@@ -5,16 +5,16 @@ authors:
 series_entry: 2
 date_started: "2021-03-25T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q467139
-edition_iri: https://www.wikidata.org/wiki/Q140237101
 series: Culture Series
-format:
-  asin: B004EF2FXM
-  narrators:
-    - Peter Kenny
-  runtime: 11 hours and 26 minutes
-  type: Audiobook
-  publisher:
-    name: Hachette Audio UK
+formats:
+  - asin: B004EF2FXM
+    narrators:
+      - Peter Kenny
+    runtime: 11 hours and 26 minutes
+    type: Audiobook
+    publisher:
+      name: Hachette Audio UK
+    edition_iri: https://www.wikidata.org/wiki/Q140237101
 title: The Player of Games
 rating: 4
 ---

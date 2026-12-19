@@ -4,13 +4,14 @@ title: The Seven Rules of Trust
 authors:
   - Jimmy Wales
 work_iri: https://www.wikidata.org/wiki/Q133840503
-edition_iri: https://www.wikidata.org/wiki/Q140237267
 date_started: 2026-02-03T23:58:00.000+00:00
 rating: 3
 date: 2026-02-11
 date_finished: 2026-02-06T09:34:00.000+00:00
 categories: review book
 version: 1.0.1
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237267
 ---
 
 A short book, and one that felt homey.

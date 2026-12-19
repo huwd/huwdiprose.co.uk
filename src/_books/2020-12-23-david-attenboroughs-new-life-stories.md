@@ -5,16 +5,16 @@ authors:
   - David Attenborough
 date_started: "2020-12-22T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q114051028
-edition_iri: https://www.wikidata.org/wiki/Q140236452
-format:
-  asin: B005HJBHR4
-  narrators:
-    - David Attenborough
-  language: English
-  runtime: 3 hours and 14 minutes
-  type: Audiobook
-  publisher:
-    name: BBC Worldwide Ltd
+formats:
+  - asin: B005HJBHR4
+    narrators:
+      - David Attenborough
+    language: English
+    runtime: 3 hours and 14 minutes
+    type: Audiobook
+    publisher:
+      name: BBC Worldwide Ltd
+    edition_iri: https://www.wikidata.org/wiki/Q140236452
 title: David Attenborough's New Life Stories
 rating: 5
 ---

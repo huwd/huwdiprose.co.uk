@@ -5,16 +5,16 @@ authors:
 series_entry: 3
 date_started: "2020-09-12T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q2447776
-edition_iri: https://www.wikidata.org/wiki/Q140236416
 series: Hanish Cycle
-format:
-  type: Audiobook
-  asin: B00305CHQM
-  narrators:
-    - Kevin Pariseau
-  publisher:
-    name: Audible Studios
-  language: English
+formats:
+  - type: Audiobook
+    asin: B00305CHQM
+    narrators:
+      - Kevin Pariseau
+    publisher:
+      name: Audible Studios
+    language: English
+    edition_iri: https://www.wikidata.org/wiki/Q140236416
 title: The Word for World is Forest
 rating: 4
 date: 2020-09-15

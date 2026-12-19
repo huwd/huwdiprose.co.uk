@@ -6,13 +6,14 @@ series_entry: 4
 authors:
   - Adrian Tchaikovsky
 work_iri: https://www.wikidata.org/wiki/Q138581105
-edition_iri: https://www.wikidata.org/wiki/Q140237274
 date_started: 2026-03-27T14:58:00.000+00:00
 rating: 5
 date: 2026-05-01
 date_finished: 2026-03-31T22:18:00.000+01:00
 categories: review book
 version: 1.1.0
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237274
 ---
 
 Aliens can be the worst bit of Sci-fi.

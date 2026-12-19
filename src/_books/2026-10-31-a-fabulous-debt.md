@@ -5,7 +5,6 @@ subtitle: The Epic Story of How Bonds Built the Modern World
 authors:
 - Robin Wigglesworth
 work_iri: https://www.wikidata.org/wiki/Q142837997
-edition_iri: https://www.wikidata.org/wiki/Q
 categories: review book
 date: 2026-11-08
 version: 1.0.0
@@ -14,14 +13,14 @@ redirect_from:
 date_started: '2026-10-23T12:52:13Z'
 rating: 3
 date_finished: '2026-10-31T12:55:24Z'
-format:
-  asin: B0GK8P54H2
-  narrators:
-  - Frits Zernike
-  runtime: 13 hours and 43 minutes
-  publisher:
-    name: Penguin
-  type: Audiobook
+formats:
+  - asin: B0GK8P54H2
+    narrators:
+    - Frits Zernike
+    runtime: 13 hours and 43 minutes
+    publisher:
+      name: Penguin
+    type: Audiobook
 ---
 
 Starting as a history of bonds it's a good romp through what can be done with good finance.

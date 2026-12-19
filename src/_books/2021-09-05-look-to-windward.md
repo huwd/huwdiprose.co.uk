@@ -3,16 +3,16 @@ date_finished: "2021-09-05T00:00:00Z"
 title: Look to Windward
 authors:
   - Iain M. Banks
-format:
-  asin: B00HRIMRO0
-  narrators:
-    - Peter Kenny
-  runtime: 12 hours and 11 minutes
-  type: Audiobook
-  publisher:
-    name: Hachette Audio UK
+formats:
+  - asin: B00HRIMRO0
+    narrators:
+      - Peter Kenny
+    runtime: 12 hours and 11 minutes
+    type: Audiobook
+    publisher:
+      name: Hachette Audio UK
+    edition_iri: https://www.wikidata.org/wiki/Q140237115
 date_started: "2021-09-01T00:00:00Z"
 rating: 4
 work_iri: https://www.wikidata.org/wiki/Q884010
-edition_iri: https://www.wikidata.org/wiki/Q140237115
 ---

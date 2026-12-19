@@ -4,16 +4,16 @@ authors:
   - Kazuo Ishiguro
 date_started: "2020-07-04T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q829934
-edition_iri: https://www.wikidata.org/wiki/Q140236374
-format:
-  asin: B008PTT3N8
-  narrators:
-    - Dominic West
-  language: English
-  runtime: 7 hours and 5 minutes
-  type: Audiobook
-  publisher:
-    name: Faber & Faber
+formats:
+  - asin: B008PTT3N8
+    narrators:
+      - Dominic West
+    language: English
+    runtime: 7 hours and 5 minutes
+    type: Audiobook
+    publisher:
+      name: Faber & Faber
+    edition_iri: https://www.wikidata.org/wiki/Q140236374
 title: The Remains of the Day
 rating: 4
 date: 2020-11-14

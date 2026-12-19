@@ -5,16 +5,16 @@ authors:
 series_entry: 4
 date_started: "2021-03-31T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q30887961
-edition_iri: https://www.wikidata.org/wiki/Q140237104
 series: Culture Series
-format:
-  asin: B00HS4UEQQ
-  narrators:
-    - Peter Kenny
-  runtime: 6 hours and 20 minutes
-  type: Audiobook
-  publisher:
-    name: Hachette Audio UK
+formats:
+  - asin: B00HS4UEQQ
+    narrators:
+      - Peter Kenny
+    runtime: 6 hours and 20 minutes
+    type: Audiobook
+    publisher:
+      name: Hachette Audio UK
+    edition_iri: https://www.wikidata.org/wiki/Q140237104
 title: The State of the Art
 rating: 4
 ---

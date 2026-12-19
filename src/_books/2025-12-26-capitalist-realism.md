@@ -4,13 +4,14 @@ title: Capitalist Realism
 authors:
   - Mark Fisher
 work_iri: https://www.wikidata.org/wiki/Q25519071
-edition_iri: https://www.wikidata.org/wiki/Q140237265
 date_started: 2025-12-23T18:22:00.000+00:00
 rating: 4
 date: 2025-12-27
 date_finished: 2025-12-26T08:31:00.000+00:00
 categories: review book
 version: 1.0.1
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237265
 ---
 
 A few pages into this book took me back to the late 2000s.

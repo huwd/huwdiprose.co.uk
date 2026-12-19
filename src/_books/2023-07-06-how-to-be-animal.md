@@ -5,7 +5,8 @@ subtitle: A New History of What It Means to Be Human
 authors:
   - Melanie Challenger
 work_iri: https://www.wikidata.org/wiki/Q120235408
-edition_iri: https://www.wikidata.org/wiki/Q120235440
 date_started: "2023-07-03T00:00:00Z"
 rating: 3
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q120235440
 ---

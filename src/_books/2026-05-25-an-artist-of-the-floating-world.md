@@ -4,13 +4,14 @@ title: An Artist of the Floating World
 authors:
   - Kazuo Ishiguro
 work_iri: https://www.wikidata.org/wiki/Q4003685
-edition_iri: https://www.wikidata.org/wiki/Q140237280
 date_started: 2026-05-23T15:40:46.803+01:00
 rating: 3
 date: 2026-05-31T00:00:00.000+01:00
 date_finished: 2026-05-25T01:46:44.420+01:00
 categories: review book
 version: 1.0.1
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237280
 ---
 
 The pitch for Ishiguro is that he's like a genre box of chocolates, you never know what you're going to get.

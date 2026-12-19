@@ -5,15 +5,15 @@ authors:
   - Michael S. Duke
 date_started: "2020-11-28T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q7733522
-format:
-  asin: B005H0KP1M
-  narrators:
-    - David Tse
-  language: English
-  runtime: 9 hours and 59 minutes
-  type: Audiobook
-  publisher:
-    name: Random House AudioBooks
+formats:
+  - asin: B005H0KP1M
+    narrators:
+      - David Tse
+    language: English
+    runtime: 9 hours and 59 minutes
+    type: Audiobook
+    publisher:
+      name: Random House AudioBooks
 title: The Fat Years
 rating: 3
 date: 2021-04-28

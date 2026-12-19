@@ -4,7 +4,6 @@ title: The Memory Police
 authors:
 - Yoko Ogawa
 work_iri: https://www.wikidata.org/wiki/Q85721227
-edition_iri: https://www.wikidata.org/wiki/Q
 categories: review book
 date: 2026-11-08
 version: 1.0.0
@@ -13,14 +12,14 @@ redirect_from:
 date_started: '2026-08-30T17:48:04Z'
 rating: 3
 date_finished: '2026-09-23T13:08:05Z'
-format:
-  asin: B0CK4ZBQYQ
-  narrators:
-  - Traci Kato-Kiriyama
-  runtime: 9 hours and 8 minutes
-  publisher:
-    name: Penguin Audio
-  type: Audiobook
+formats:
+  - asin: B0CK4ZBQYQ
+    narrators:
+    - Traci Kato-Kiriyama
+    runtime: 9 hours and 8 minutes
+    publisher:
+      name: Penguin Audio
+    type: Audiobook
 ---
 
 The LRB recently ran Colin Burrow's review of Helen Vendler's last essays, "[Good Weird or Bad Weird](https://www.lrb.co.uk/the-paper/v48/n16/colin-burrow/good-weird-or-bad-weird)", which opens by asking what the point of literary criticism is. A line about Vendler stood out to me:

@@ -5,17 +5,17 @@ authors:
 series_entry: 2
 date_started: "2020-06-29T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q17989172
-edition_iri: https://www.wikidata.org/wiki/Q140236369
 series: The Imperial Radch series
-format:
-  asin: B00MH4EBC0
-  narrators:
-    - Adjoa Andoh
-  language: English
-  runtime: 11 hours and 43 minutes
-  type: Audiobook
-  publisher:
-    name: Hachette Audio UK
+formats:
+  - asin: B00MH4EBC0
+    narrators:
+      - Adjoa Andoh
+    language: English
+    runtime: 11 hours and 43 minutes
+    type: Audiobook
+    publisher:
+      name: Hachette Audio UK
+    edition_iri: https://www.wikidata.org/wiki/Q140236369
 title: Ancillary Sword
 rating: 3
 date: 2020-11-07 00:17:00 +0100

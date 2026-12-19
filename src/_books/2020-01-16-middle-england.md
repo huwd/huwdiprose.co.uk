@@ -6,14 +6,14 @@ series_entry: 3
 date_started: "2020-01-01T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q62992042
 series: Rotters' Club
-format:
-  type: Paperback
-  asin: '0241983681'
-  isbn13: '9780241983683'
-  publisher:
-    name: Penguin
-  language: English
-  pages: 432
+formats:
+  - type: Paperback
+    asin: '0241983681'
+    isbn13: '9780241983683'
+    publisher:
+      name: Penguin
+    language: English
+    pages: 432
 title: Middle England
 rating: 3
 date: 2020-12-07

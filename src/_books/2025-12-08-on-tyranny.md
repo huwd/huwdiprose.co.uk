@@ -4,13 +4,14 @@ title: "On Tyranny: Twenty Lessons from the Twentieth Century"
 authors:
   - Timothy Snyder
 work_iri: https://www.wikidata.org/wiki/Q96397405
-edition_iri: https://www.wikidata.org/wiki/Q140237261
 date_started: 2025-12-07T22:21:00.000+00:00
 rating: 3
 date: 2025-12-09
 date_finished: 2025-12-08T12:50:00.000+00:00
 categories: review book
 version: 1.0.1
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237261
 ---
 
 Published in the run up to Donald Trump's first term, this is a short pamphlet looking at "America's turn towards authoritarianism". It draws historical lessons from the 20th century to try and give a playbook to Americans.

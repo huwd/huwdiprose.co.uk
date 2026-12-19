@@ -4,21 +4,20 @@ title: There Is No Antimemetics Division
 authors:
   - Qntm
 work_iri: https://www.wikidata.org/wiki/Q138634286
-edition_iri: https://www.wikidata.org/wiki/Q
 categories: review book
 date: 2026-08-22
 version: 1.0.1
 date_started: "2026-08-22T13:17:46Z"
 rating: 3
 date_finished: "2026-08-24T21:08:24Z"
-format:
-  asin: B0FGQPT29W
-  narrators:
-    - Rebecca Calder
-  runtime: 8 hours and 49 minutes
-  publisher:
-    name: Penguin Audio
-  type: Audiobook
+formats:
+  - asin: B0FGQPT29W
+    narrators:
+      - Rebecca Calder
+    runtime: 8 hours and 49 minutes
+    publisher:
+      name: Penguin Audio
+    type: Audiobook
 ---
 
 What is the relationship between who we are, and what we remember?

@@ -6,15 +6,15 @@ series_entry: 4
 date_started: "2022-01-09T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q4080260
 series: The Witcher Saga
-format:
-  asin: B01B2325EC
-  narrators:
-    - Peter Kenny
-  language: English
-  runtime: 16 hours and 46 minutes
-  type: Audiobook
-  publisher:
-    name: Orion Publishing Group
+formats:
+  - asin: B01B2325EC
+    narrators:
+      - Peter Kenny
+    language: English
+    runtime: 16 hours and 46 minutes
+    type: Audiobook
+    publisher:
+      name: Orion Publishing Group
 title: The Tower of the Swallow
 rating: 3
 ---
