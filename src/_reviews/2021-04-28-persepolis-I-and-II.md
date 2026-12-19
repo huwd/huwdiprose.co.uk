@@ -4,7 +4,7 @@ title: Persepolis I & II
 date: 2021-04-28 12:55:00 +0100
 categories: review book
 books_reviewed:
-  - /review/book/2020/11/24/persepolis-i-ii/
+  - /review/book/2020/11/25/persepolis-i-ii/
 version: 1.1.0
 ---
 

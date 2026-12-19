@@ -6,7 +6,7 @@ categories: review book
 books_reviewed:
   - /review/book/2020/12/23/quest-under-capricorn/
   - /review/book/2020/12/24/zoo-quest-for-a-dragon/
-  - /review/book/2020/12/24/quest-in-paradise/
+  - /review/book/2020/12/25/quest-in-paradise/
 version: 1.0.0
 ---
 
