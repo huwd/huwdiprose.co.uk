@@ -6,7 +6,7 @@ authors:
   - Mary Talbot
 format:
   type: Hardcover
-  print_length: 144 pages
+  pages: 144
   language: English
   publisher:
     name: Jonathan Cape

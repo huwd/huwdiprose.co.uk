@@ -6,7 +6,7 @@ format:
   publication_date: "2015-05-21T00:00:00Z"
   dimensions: 15 x 2.9 x 19.8 cm
   date_purchased: "2021-08-27T00:00:00Z"
-  print_length: 448 pages
+  pages: 448
   language: English
   isbn13: '9781473621992'
   type: Paperback

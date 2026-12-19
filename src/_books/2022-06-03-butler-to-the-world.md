@@ -11,7 +11,7 @@ format:
   type: Audiobook
   identifier:
     membership: B09TMB36H6
-  readBy:
+  narrators:
     - Oliver Bullough
   url: https://www.audible.co.uk/pd/Butler-to-the-World-Audiobook/B09TMB36H6
   runtime: 8 hours and 6 minutes
@@ -19,7 +19,7 @@ format:
   publisher:
     name: Hachette Audio UK
   releasedEvent: "2022-03-10"
-  inLanguage: English
+  language: English
 subtitle:
   How Britain Became the Servant of Tycoons, Tax Dodgers, Kleptocrats and
   Criminals
