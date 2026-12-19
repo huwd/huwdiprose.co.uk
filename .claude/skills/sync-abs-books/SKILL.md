@@ -23,11 +23,11 @@ there being no project secrets file, are harmless. If the script fails with
 a `KeyError` naming an `AUDIOBOOKSTORE_*` variable, stop and tell the user
 that variable is missing from their secrets.
 
-`AUDIOBOOKSTORE_HOST_PUBLIC` is the server's public address. The script tries
+`AUDIOBOOKSTORE_HOST` is the server's public address. The script tries
 the LAN address first and falls back to the public one when the LAN does not
 answer within a few seconds, printing "LAN host unreachable; using
-AUDIOBOOKSTORE_HOST_PUBLIC". If `with-secrets` refuses to run because
-`AUDIOBOOKSTORE_HOST_PUBLIC` is not in the decrypted secrets, rerun without it
+AUDIOBOOKSTORE_HOST". If `with-secrets` refuses to run because
+`AUDIOBOOKSTORE_HOST` is not in the decrypted secrets, rerun without it
 in `--only` (LAN only) and tell the user to add it. Never put the public
 address itself in a command, file or commit.
 
@@ -36,7 +36,7 @@ address itself in a command, file or commit.
 Always preview before writing:
 
 ```bash
-with-secrets --only AUDIOBOOKSTORE_HOST_LAN,AUDIOBOOKSTORE_HOST_PUBLIC,AUDIOBOOKSTORE_JWT_TOKEN,AUDIOBOOKSTORE_LIBRARY_ID \
+with-secrets --only AUDIOBOOKSTORE_HOST_LAN,AUDIOBOOKSTORE_HOST,AUDIOBOOKSTORE_JWT_TOKEN,AUDIOBOOKSTORE_LIBRARY_ID \
   bundle exec ruby scripts/sync_abs_books.rb --finished
 ```
 
@@ -77,7 +77,7 @@ item ID to `IGNORE_IDS` in the script, or the finish date to
 ## Step 3 — Write
 
 ```bash
-with-secrets --only AUDIOBOOKSTORE_HOST_LAN,AUDIOBOOKSTORE_HOST_PUBLIC,AUDIOBOOKSTORE_JWT_TOKEN,AUDIOBOOKSTORE_LIBRARY_ID \
+with-secrets --only AUDIOBOOKSTORE_HOST_LAN,AUDIOBOOKSTORE_HOST,AUDIOBOOKSTORE_JWT_TOKEN,AUDIOBOOKSTORE_LIBRARY_ID \
   bundle exec ruby scripts/sync_abs_books.rb --finished --write
 ```
 
@@ -169,7 +169,7 @@ Return the PR URL. Do not push or open a PR without explicit confirmation.
 
 ## Notes
 
-- Requires `AUDIOBOOKSTORE_HOST_LAN`, `AUDIOBOOKSTORE_JWT_TOKEN`, `AUDIOBOOKSTORE_LIBRARY_ID`, and optionally `AUDIOBOOKSTORE_HOST_PUBLIC`, available only through `with-secrets`
+- Requires `AUDIOBOOKSTORE_HOST_LAN`, `AUDIOBOOKSTORE_JWT_TOKEN`, `AUDIOBOOKSTORE_LIBRARY_ID`, and optionally `AUDIOBOOKSTORE_HOST`, available only through `with-secrets`
   (`scripts/support/helpers.rb` loads dotenv automatically).
 - `work_iri`/`edition_iri` are written as placeholder `https://www.wikidata.org/wiki/Q`
   — backfilling those is a separate step, covered by the `wikidata-books` skill.
