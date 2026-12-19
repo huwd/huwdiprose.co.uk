@@ -293,12 +293,11 @@ class AbsBookSync
 
   def format_duration(seconds)
     return nil unless seconds && seconds > 0
+    # Always both parts, even when one is zero ("7 hours and 0 minutes"),
+    # so every runtime has the one shape the validator checks for.
     h = seconds / 3600
     m = (seconds % 3600) / 60
-    parts = []
-    parts << "#{h} hour#{"s" if h != 1}" if h > 0
-    parts << "#{m} minute#{"s" if m != 1}" if m > 0
-    parts.join(" and ")
+    "#{h} hour#{"s" if h != 1} and #{m} minute#{"s" if m != 1}"
   end
 
   def slugify(title)
