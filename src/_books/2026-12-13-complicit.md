@@ -4,7 +4,7 @@ title: Complicit
 subtitle: "Britain's Role in the Destruction of Gaza"
 authors:
 - Peter Oborne
-work_iri: https://www.wikidata.org/wiki/Q
+work_iri: https://www.wikidata.org/wiki/Q142838000
 edition_iri: https://www.wikidata.org/wiki/Q
 categories: book
 version: 1.0.0
