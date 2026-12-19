@@ -10,7 +10,6 @@ format:
     - Sura Siu
   date_purchased: "2021-12-19T00:00:00Z"
   date_release: "2021-03-02T00:00:00Z"
-  format: Unabridged Audiobook
   language: English
   runtime: 10 hours and 16 minutes
   type: Audiobook

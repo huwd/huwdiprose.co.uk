@@ -10,7 +10,6 @@ format:
   aisn:
     membership: "1980035962"
   runtime: 9 hours and 32 minutes
-  format: Unabridged
   publisher:
     name: Penguin Audio
   language: English

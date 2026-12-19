@@ -5,7 +5,7 @@ authors:
   - Amia Srinivasan
 format:
   type: Paperback
-  print_length: 304 pages
+  pages: 304
   language: English
   publisher:
     name: Bloomsbury Publishing

@@ -6,7 +6,7 @@ authors:
   - Dan Powell
 format:
   type: Hardcover
-  print_length: 245 pages
+  pages: 245
   language: English
   publisher:
     name: Subbuteo Natural History Books, a division of C J WildBird Foods Ltd

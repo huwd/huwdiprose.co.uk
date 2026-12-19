@@ -10,7 +10,6 @@ format:
     - Kerry Fox
   date_purchased: "2021-10-10T00:00:00Z"
   date_release: "2014-07-03T00:00:00Z"
-  format: Unabridged Audiobook
   language: English
   runtime: 9 hours and 26 minutes
   type: Audiobook

@@ -11,7 +11,7 @@ format:
   type: Audiobook
   identifier:
     membership: B004FTAUE8
-  readBy:
+  narrators:
     - Peter Berkrot
   url: https://www.audible.co.uk/pd/Oracle-Bones-Audiobook/B004FTAUE8
   runtime: 18 hours and 32 minutes
@@ -19,7 +19,7 @@ format:
   publisher:
     name: Audible Studios
   releasedEvent: "2010-03-23"
-  inLanguage: English
+  language: English
 subtitle: A Journey Through Time in China
 title: Oracle Bones
 rating: 3
