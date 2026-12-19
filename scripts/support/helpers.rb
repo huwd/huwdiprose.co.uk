@@ -27,6 +27,25 @@ module Helpers
   end
 
   # Treat only Q followed by digits as complete, e.g. https://www.wikidata.org/wiki/Q55360383
+  # A book's formats: one entry per copy read, each optionally linked to
+  # its Wikidata edition.
+  def formats_of(fm)
+    Array(fm["formats"]).select { |f| f.is_a?(Hash) }
+  end
+
+  def edition_iris(fm)
+    formats_of(fm).map { |f| f["edition_iri"] }.select { |iri| complete_wikidata_iri?(iri) }
+  end
+
+  # [index, entry] for each format still without an edition. A book with no
+  # formats yields one empty entry, so it can still be matched by title.
+  def formats_needing_edition(fm)
+    entries = formats_of(fm)
+    return [[0, {}]] if entries.empty?
+
+    entries.each_with_index.reject { |f, _| complete_wikidata_iri?(f["edition_iri"]) }.map { |f, i| [i, f] }
+  end
+
   def complete_wikidata_iri?(iri)
     iri.is_a?(String) && iri.strip.match?(%r{\Ahttps?://(?:www\.)?wikidata\.org/(?:wiki|entity)/Q\d+\z}i)
   end

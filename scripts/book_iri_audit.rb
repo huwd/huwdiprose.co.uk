@@ -1,6 +1,6 @@
 require_relative 'support/helpers'
 
-Book = Struct.new(:file, :title, :authors, :work_iri, :edition_iri, keyword_init: true)
+Book = Struct.new(:file, :title, :authors, :work_iri, :edition_iris, keyword_init: true)
 
 class BookIriAudit
   include Helpers
@@ -12,7 +12,7 @@ class BookIriAudit
         title: fm["title"] || File.basename(file, ".md"),
         authors: Array(fm["authors"]),
         work_iri: fm["work_iri"],
-        edition_iri: fm["edition_iri"]
+        edition_iris: edition_iris(fm)
       )
     end
   end

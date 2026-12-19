@@ -87,7 +87,7 @@ class WikidataWriter
     statements = build_statements(data.fetch(stmts_key))
     edition_qid = post_item_with_dedup(label, description, statements, summary, data)
     updater = FrontmatterUpdater.new(dry_run: false)
-    updater.update_edition_iri(data['book_file'], edition_qid)
+    updater.update_edition_iri(data['book_file'], edition_qid, format_index: data.fetch('format_index', 0))
 
     add_p747_to_work(data.fetch('work_qid'), edition_qid, summary)
 
@@ -102,7 +102,7 @@ class WikidataWriter
     raise "Expected frontmatter_only, got #{data['action']}" unless data['action'] == 'frontmatter_only'
 
     edition_qid = data['edition_qid'] || data.fetch('item_id')
-    FrontmatterUpdater.new(dry_run: false).update_edition_iri(data['book_file'], edition_qid)
+    FrontmatterUpdater.new(dry_run: false).update_edition_iri(data['book_file'], edition_qid, format_index: data.fetch('format_index', 0))
     FileUtils.rm(accepted_path(slug, ACCEPTED_EDITION_DIR))
     puts "✓ Written edition_iri #{edition_qid} → #{data['book_file']}"
     puts "  #{WIKIDATA_BASE}#{edition_qid}"
@@ -113,7 +113,7 @@ class WikidataWriter
     raise "Expected link_edition, got #{data['action']}" unless data['action'] == 'link_edition'
 
     edition_qid = data.fetch('edition_qid')
-    FrontmatterUpdater.new(dry_run: false).update_edition_iri(data['book_file'], edition_qid)
+    FrontmatterUpdater.new(dry_run: false).update_edition_iri(data['book_file'], edition_qid, format_index: data.fetch('format_index', 0))
 
     add_p747_to_work(data.fetch('work_qid'), edition_qid, data.fetch('edit_summary'))
 
