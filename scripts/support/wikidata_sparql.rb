@@ -1,6 +1,7 @@
 require 'net/http'
 require 'json'
 require 'uri'
+require_relative 'user_agent'
 
 # Handles direct HTTP queries to Wikidata outside the wikidata_adaptor gem:
 #   - SPARQL via the Query Service (read-only, no auth)
@@ -153,9 +154,6 @@ class WikidataSparql
   private
 
   def user_agent
-    name    = ENV.fetch("APP_NAME",    "book-enrichment")
-    version = ENV.fetch("APP_VERSION", "1.0")
-    contact = ENV.fetch("APP_CONTACT", "")
-    "#{name}/#{version} (#{contact})"
+    UserAgent.header
   end
 end
