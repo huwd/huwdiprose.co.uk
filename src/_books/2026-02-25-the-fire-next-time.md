@@ -4,13 +4,14 @@ title: The Fire Next Time
 authors:
   - James Baldwin
 work_iri: https://www.wikidata.org/wiki/Q16385696
-edition_iri: https://www.wikidata.org/wiki/Q140237269
 date_started: 2026-02-22T23:30:00.000+00:00
 rating: 4
 date: 2026-02-26
 date_finished: 2026-02-25T23:12:00.000+00:00
 categories: review book
 version: 1.0.1
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237269
 ---
 
 I don't know James Baldwin, other than as an eloquent voice and an American writer.

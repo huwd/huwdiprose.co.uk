@@ -5,17 +5,17 @@ authors:
 series_entry: 9
 date_started: "2021-11-30T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q107316509
-edition_iri: https://www.wikidata.org/wiki/Q140237132
 series: The Expanse
-format:
-  asin: '1980035962'
-  narrators:
-    - Jefferson Mays
-  language: English
-  runtime: 19 hours and 40 minutes
-  type: Audiobook
-  publisher:
-    name: Recorded Books, Inc.
+formats:
+  - asin: '1980035962'
+    narrators:
+      - Jefferson Mays
+    language: English
+    runtime: 19 hours and 40 minutes
+    type: Audiobook
+    publisher:
+      name: Recorded Books, Inc.
+    edition_iri: https://www.wikidata.org/wiki/Q140237132
 title: Leviathan Falls
 rating: 4
 ---

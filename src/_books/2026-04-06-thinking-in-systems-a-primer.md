@@ -5,13 +5,14 @@ authors:
   - Donella H. Meadows
   - Dana Wright
 work_iri: https://www.wikidata.org/wiki/Q111945826
-edition_iri: https://www.wikidata.org/wiki/Q140237255
 date_started: 2025-10-26T23:45:00.000Z
 rating: 3
 date: 2026-05-01
 date_finished: 2026-04-06T09:38:00.000+01:00
 categories: review book
 version: 1.0.1
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237255
 ---
 
 Will Larson referenced this book when I read "An Elegant Puzzle" about a year ago. Not long after that I picked up thinking in systems, a short book, and have spent the rest of the year reading it in short bursts.

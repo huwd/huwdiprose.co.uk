@@ -6,14 +6,14 @@ series_entry: 1
 date_started: "2020-07-25T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q117479850
 series: Zita the Spacegirl
-format:
-  type: Paperback
-  asin: '1596434465'
-  isbn13: '9781596434462'
-  publisher:
-    name: First Second
-  language: English
-  pages: 192
+formats:
+  - type: Paperback
+    asin: '1596434465'
+    isbn13: '9781596434462'
+    publisher:
+      name: First Second
+    language: English
+    pages: 192
 title: Zita the Spacegirl
 rating: 5
 date: 2020-09-29

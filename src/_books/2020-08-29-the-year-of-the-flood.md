@@ -5,17 +5,17 @@ authors:
 series_entry: 2
 date_started: "2020-08-25T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q4352956
-edition_iri: https://www.wikidata.org/wiki/Q140236411
 series: MaddAddam Trilogy
-format:
-  asin: B004FTII2O
-  narrators:
-    - Lorelei King
-  language: English
-  runtime: 12 hours and 46 minutes
-  type: Audiobook
-  publisher:
-    name: Doubleday Nan A. Talese
+formats:
+  - asin: B004FTII2O
+    narrators:
+      - Lorelei King
+    language: English
+    runtime: 12 hours and 46 minutes
+    type: Audiobook
+    publisher:
+      name: Doubleday Nan A. Talese
+    edition_iri: https://www.wikidata.org/wiki/Q140236411
 title: The Year of the Flood
 rating: 4
 date: 2020-09-20

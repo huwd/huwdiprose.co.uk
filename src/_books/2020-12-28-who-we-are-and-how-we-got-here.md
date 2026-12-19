@@ -4,16 +4,16 @@ authors:
   - David Reich
 date_started: "2018-10-01T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q54489223
-edition_iri: https://www.wikidata.org/wiki/Q140236257
-format:
-  asin: B07DNH1BKS
-  narrators:
-    - John Lescault
-  language: English
-  runtime: 10 hours and 50 minutes
-  type: Audiobook
-  publisher:
-    name: Blackstone Audio, Inc.
+formats:
+  - asin: B07DNH1BKS
+    narrators:
+      - John Lescault
+    language: English
+    runtime: 10 hours and 50 minutes
+    type: Audiobook
+    publisher:
+      name: Blackstone Audio, Inc.
+    edition_iri: https://www.wikidata.org/wiki/Q140236257
 title: Who We Are and How We Got Here
 rating: 5
 date: 2021-04-28

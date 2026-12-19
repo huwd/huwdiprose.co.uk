@@ -4,13 +4,14 @@ title: Hayek's Bastards
 authors:
   - Quinn Slobodian
 work_iri: https://www.wikidata.org/wiki/Q137870129
-edition_iri: https://www.wikidata.org/wiki/Q140237264
 date_started: 2025-12-19T11:16:00.000+00:00
 rating: 3
 date: 2025-12-23
 date_finished: 2025-12-22T22:35:00.000+00:00
 categories: review book
 version: 1.0.1
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237264
 ---
 
 I'd read Crack-Up Capitalism earlier in 2025 and felt like returning to Quinn's books.

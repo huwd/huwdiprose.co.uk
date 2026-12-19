@@ -4,16 +4,16 @@ authors:
   - Adrian Tchaikovsky
 date_started: "2020-12-02T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q117479942
-edition_iri: https://www.wikidata.org/wiki/Q140236419
-format:
-  asin: B084VTZZTB
-  narrators:
-    - Sophie Aldred
-  language: English
-  runtime: 18 hours and 2 minutes
-  type: Audiobook
-  publisher:
-    name: Macmillan
+formats:
+  - asin: B084VTZZTB
+    narrators:
+      - Sophie Aldred
+    language: English
+    runtime: 18 hours and 2 minutes
+    type: Audiobook
+    publisher:
+      name: Macmillan
+    edition_iri: https://www.wikidata.org/wiki/Q140236419
 title: The Doors of Eden
 rating: 5
 date: 2021-04-28

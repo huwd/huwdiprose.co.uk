@@ -6,17 +6,17 @@ authors:
 series_entry: 2
 date_started: "2020-12-18T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q3644822
-edition_iri: https://www.wikidata.org/wiki/Q140236449
 series: The Wolf Hall Trilogy
-format:
-  asin: B0080E6RPU
-  narrators:
-    - Simon Vance
-  language: English
-  runtime: 14 hours and 33 minutes
-  type: Audiobook
-  publisher:
-    name: Whole Story Audiobooks
+formats:
+  - asin: B0080E6RPU
+    narrators:
+      - Simon Vance
+    language: English
+    runtime: 14 hours and 33 minutes
+    type: Audiobook
+    publisher:
+      name: Whole Story Audiobooks
+    edition_iri: https://www.wikidata.org/wiki/Q140236449
 title: Bring Up the Bodies
 rating: 4
 ---

@@ -6,6 +6,7 @@ authors:
   - Ben Ansell
 date_started: "2023-05-14T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q118550925
-edition_iri: https://www.wikidata.org/wiki/Q118551199
 rating: 4
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q118551199
 ---

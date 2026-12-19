@@ -5,17 +5,17 @@ authors:
 series_entry: 2
 date_started: "2020-12-08T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q43625060
-edition_iri: https://www.wikidata.org/wiki/Q140236446
 series: Wayfarers
-format:
-  asin: B01HIXNAOY
-  narrators:
-    - Patricia Rodriguez
-  language: English
-  runtime: 13 hours and 4 minutes
-  type: Audiobook
-  publisher:
-    name: Hodder & Stoughton
+formats:
+  - asin: B01HIXNAOY
+    narrators:
+      - Patricia Rodriguez
+    language: English
+    runtime: 13 hours and 4 minutes
+    type: Audiobook
+    publisher:
+      name: Hodder & Stoughton
+    edition_iri: https://www.wikidata.org/wiki/Q140236446
 title: A Closed and Common Orbit
 rating: 3
 date: 2021-07-01

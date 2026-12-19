@@ -4,7 +4,6 @@ title: "How to Survive a Crisis: Lessons in Resilience and avoiding disaster"
 authors:
   - David Omand
 work_iri: https://www.wikidata.org/wiki/Q136765133
-edition_iri: https://www.wikidata.org/wiki/Q140237254
 date_started: 2025-10-13T21:26:00.000Z
 rating: 4
 date: 2025-11-02
@@ -13,6 +12,8 @@ categories: review book
 version: 1.0.1
 redirect_from:
   - /review/book/2025/11/02/how-to-survive-a-crisis/
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237254
 ---
 
 A manual for crisis.

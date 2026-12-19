@@ -5,17 +5,17 @@ authors:
 series_entry: 1
 date_started: "2020-06-20T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q29832540
-edition_iri: https://www.wikidata.org/wiki/Q140236364
 series: Jacques McKeown
-format:
-  asin: B06WLGX93W
-  narrators:
-    - Yahtzee Croshaw
-  language: English
-  runtime: 10 hours and 20 minutes
-  type: Audiobook
-  publisher:
-    name: Audible Studios
+formats:
+  - asin: B06WLGX93W
+    narrators:
+      - Yahtzee Croshaw
+    language: English
+    runtime: 10 hours and 20 minutes
+    type: Audiobook
+    publisher:
+      name: Audible Studios
+    edition_iri: https://www.wikidata.org/wiki/Q140236364
 title: Will Save the Galaxy for Food
 rating: 3
 date: 2020-12-08

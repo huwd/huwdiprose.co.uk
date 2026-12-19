@@ -4,16 +4,16 @@ authors:
   - Peter Hessler
 date_started: "2022-01-29T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q18217160
-edition_iri: https://www.wikidata.org/wiki/Q140237135
-format:
-  asin: B004FT977E
-  narrators:
-    - Peter Berkrot
-  language: English
-  runtime: 14 hours and 36 minutes
-  type: Audiobook
-  publisher:
-    name: Audible Studios
+formats:
+  - asin: B004FT977E
+    narrators:
+      - Peter Berkrot
+    language: English
+    runtime: 14 hours and 36 minutes
+    type: Audiobook
+    publisher:
+      name: Audible Studios
+    edition_iri: https://www.wikidata.org/wiki/Q140237135
 subtitle: Two Years on the Yangtze
 title: River Town
 rating: 3

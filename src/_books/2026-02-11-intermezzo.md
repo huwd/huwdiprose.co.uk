@@ -4,13 +4,14 @@ title: Intermezzo
 authors:
   - Sally Rooney
 work_iri: https://www.wikidata.org/wiki/Q131036665
-edition_iri: https://www.wikidata.org/wiki/Q140237268
 date_started: 2026-02-07T14:48:00.000+00:00
 rating: 5
 date: 2026-02-11
 date_finished: 2026-02-11T22:54:00.000+00:00
 categories: review book
 version: 1.0.1
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237268
 ---
 
 Damn you Rooney,

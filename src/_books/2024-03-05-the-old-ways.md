@@ -5,7 +5,8 @@ subtitle: A journey on foot
 authors:
   - Robert Macfarlane
 work_iri: https://www.wikidata.org/wiki/Q104570068
-edition_iri: https://www.wikidata.org/wiki/Q124823022
 date_started: "2024-02-25T00:00:00Z"
 rating: 5
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q124823022
 ---

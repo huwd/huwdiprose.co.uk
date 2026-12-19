@@ -4,15 +4,15 @@ authors:
   - N. K. Jemisin
 date_started: "2020-10-25T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q95075560
-edition_iri: https://www.wikidata.org/wiki/Q140236417
-format:
-  narrators:
-    - Robin Miles
-  language: English
-  runtime: 16 hours and 11 minutes
-  type: Audiobook
-  publisher:
-    name: Hachette Audio UK
+formats:
+  - narrators:
+      - Robin Miles
+    language: English
+    runtime: 16 hours and 11 minutes
+    type: Audiobook
+    publisher:
+      name: Hachette Audio UK
+    edition_iri: https://www.wikidata.org/wiki/Q140236417
 title: The City We Became
 rating: 4
 date: 2021-01-31

@@ -5,17 +5,17 @@ authors:
 series_entry: 1
 date_started: "2020-06-14T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q17001721
-edition_iri: https://www.wikidata.org/wiki/Q140236356
 series: The Imperial Radch series
-format:
-  asin: B00LPNR9QE
-  narrators:
-    - Adjoa Andoh
-  language: English
-  runtime: 12 hours and 40 minutes
-  type: Audiobook
-  publisher:
-    name: Hachette Audio UK
+formats:
+  - asin: B00LPNR9QE
+    narrators:
+      - Adjoa Andoh
+    language: English
+    runtime: 12 hours and 40 minutes
+    type: Audiobook
+    publisher:
+      name: Hachette Audio UK
+    edition_iri: https://www.wikidata.org/wiki/Q140236356
 title: Ancillary Justice
 rating: 4
 date: 2020-11-07 00:11:00 +0100

@@ -5,12 +5,12 @@ subtitle: The world we lost and how to bring it back
 authors:
   - Sophie Yeo
 work_iri: https://www.wikidata.org/wiki/Q136800737
-edition_iri: https://www.wikidata.org/wiki/Q140237653
-format:
-  type: Audiobook
-  asin: B0CWJ61BWX
-  narrators:
-    - Emily Pennant-Rea
+formats:
+  - type: Audiobook
+    asin: B0CWJ61BWX
+    narrators:
+      - Emily Pennant-Rea
+    edition_iri: https://www.wikidata.org/wiki/Q140237653
 date_started: "2024-08-28T00:00:00Z"
 rating: 5
 ---

@@ -5,13 +5,14 @@ authors:
   - J. W. Mason
   - Arjun Jayadev
 work_iri: https://www.wikidata.org/wiki/Q140196082
-edition_iri: https://www.wikidata.org/wiki/Q140237282
 date_started: 2026-05-25T14:54:57.000+01:00
 rating: 5
 date: 2026-06-13 # Date Reviewed
 date_finished: 2026-05-30T19:22:24.000+01:00
 categories: review book
 version: 1.0.0
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237282
 ---
 
 ## How do you price a Freddo?

@@ -4,17 +4,17 @@ authors:
   - David Attenborough
 date_started: "2020-12-26T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q117480025
-format:
-  asin: B07DY76BPC
-  narrators:
-    - David Attenborough
-  runtime: 12 hours and 26 minutes
-  type: Audiobook
-  publisher:
-    name: HarperCollins Publishers Limited
+formats:
+  - asin: B07DY76BPC
+    narrators:
+      - David Attenborough
+    runtime: 12 hours and 26 minutes
+    type: Audiobook
+    publisher:
+      name: HarperCollins Publishers Limited
+    edition_iri: https://www.wikidata.org/wiki/Q117480003
 title: Life on Earth
 rating: 4
-edition_iri: https://www.wikidata.org/wiki/Q117480003
 date: 2021-04-14
 date_finished: 2020-12-28T00:00:00Z
 categories: review book

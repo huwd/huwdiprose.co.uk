@@ -5,16 +5,16 @@ authors:
 series_entry: 5
 date_started: "2021-08-19T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q666405
-edition_iri: https://www.wikidata.org/wiki/Q140237113
 series: Culture Series
-format:
-  asin: B00CZGG08I
-  narrators:
-    - Peter Kenny
-  runtime: 11 hours and 26 minutes
-  type: Audiobook
-  publisher:
-    name: Hachette Audio UK
+formats:
+  - asin: B00CZGG08I
+    narrators:
+      - Peter Kenny
+    runtime: 11 hours and 26 minutes
+    type: Audiobook
+    publisher:
+      name: Hachette Audio UK
+    edition_iri: https://www.wikidata.org/wiki/Q140237113
 title: Inversions
 rating: 4
 ---

@@ -6,14 +6,14 @@ series: Captive's War
 authors:
   - James S. A. Corey
 work_iri: https://www.wikidata.org/wiki/Q133888769
-edition_iri: https://www.wikidata.org/wiki/Q140237469
-format:
-  type: Audiobook
-  asin: B0FBCK4XLW
-  narrators:
-    - Jefferson Mays
-  publisher:
-    name: Recorded Books
+formats:
+  - type: Audiobook
+    asin: B0FBCK4XLW
+    narrators:
+      - Jefferson Mays
+    publisher:
+      name: Recorded Books
+    edition_iri: https://www.wikidata.org/wiki/Q140237469
 date_started: 2026-04-17T00:37:00.000Z
 rating: 3
 date: 2026-05-01

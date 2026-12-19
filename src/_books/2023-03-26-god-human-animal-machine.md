@@ -6,5 +6,6 @@ authors:
 date_started: "2023-01-20T00:00:00Z"
 rating: 3
 work_iri: https://www.wikidata.org/wiki/Q117480535
-edition_iri: https://www.wikidata.org/wiki/Q117571340
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q117571340
 ---

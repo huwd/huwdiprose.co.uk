@@ -5,17 +5,17 @@ authors:
 series_entry: 3
 date_started: "2020-06-30T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q18003141
-edition_iri: https://www.wikidata.org/wiki/Q140236372
 series: The Imperial Radch series
-format:
-  asin: B014TE8M3E
-  narrators:
-    - Adjoa Andoh
-  language: English
-  runtime: 10 hours and 53 minutes
-  type: Audiobook
-  publisher:
-    name: Hachette Audio UK
+formats:
+  - asin: B014TE8M3E
+    narrators:
+      - Adjoa Andoh
+    language: English
+    runtime: 10 hours and 53 minutes
+    type: Audiobook
+    publisher:
+      name: Hachette Audio UK
+    edition_iri: https://www.wikidata.org/wiki/Q140236372
 title: Ancillary Mercy
 rating: 3
 date: 2020-11-07 00:15:00 +0100

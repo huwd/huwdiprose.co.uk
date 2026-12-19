@@ -5,13 +5,14 @@ series: Dreams and Nightmares in Sam Altman's OpenAI
 authors:
   - Karen Hao
 work_iri: https://www.wikidata.org/wiki/Q134722215
-edition_iri: https://www.wikidata.org/wiki/Q140237259
 date_started: 2025-11-25T22:19:00.000+00:00
 rating: 5
 date: 2025-12-05
 date_finished: 2025-12-01T21:30:00.000+00:00
 categories: review book
 version: 1.0.1
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237259
 ---
 
 I wonder what it'll be like to read this post, or Karen Hao's book, at a later time.

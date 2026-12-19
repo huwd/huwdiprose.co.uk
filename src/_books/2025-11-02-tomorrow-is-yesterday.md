@@ -5,18 +5,17 @@ authors:
 - Hussein Agha
 - Robert Malley
 work_iri: https://www.wikidata.org/wiki/Q140601327
-edition_iri: https://www.wikidata.org/wiki/Q
 date_started: '2025-11-02T12:21:10Z'
 categories: book
 published: false
 version: 1.0.0
-format:
-  asin: B0F1DPW32M
-  narrators:
-  - Imani Jade Powers
-  runtime: 10 hours and 59 minutes
-  publisher:
-    name: Macmillan Audio
-  type: Audiobook
+formats:
+  - asin: B0F1DPW32M
+    narrators:
+    - Imani Jade Powers
+    runtime: 10 hours and 59 minutes
+    publisher:
+      name: Macmillan Audio
+    type: Audiobook
 ---
 

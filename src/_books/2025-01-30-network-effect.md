@@ -8,5 +8,6 @@ work_iri: https://www.wikidata.org/wiki/Q100540380
 series: The Murderbot Diaries
 title: Network Effect
 rating: 3
-edition_iri: https://www.wikidata.org/wiki/Q140237198
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237198
 ---

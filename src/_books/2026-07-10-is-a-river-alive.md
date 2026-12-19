@@ -4,19 +4,18 @@ title: Is a River Alive?
 authors:
   - Robert Macfarlane
 work_iri: https://www.wikidata.org/wiki/Q140601077
-edition_iri: https://www.wikidata.org/wiki/Q
 date_started: "2025-12-03T18:32:01Z"
 rating: 2
 date: 2026-07-19
 date_finished: "2026-07-10T21:51:48Z"
 categories: review book
 version: 1.0.2
-format:
-  asin: B0DKY8LZT6
-  narrators:
-    - Robert Macfarlane
-  runtime: 10 hours and 41 minutes
-  type: Audiobook
+formats:
+  - asin: B0DKY8LZT6
+    narrators:
+      - Robert Macfarlane
+    runtime: 10 hours and 41 minutes
+    type: Audiobook
 ---
 
 This book didn't convince me the answer was yes - but I'm also on the fence how much it actually wanted to.

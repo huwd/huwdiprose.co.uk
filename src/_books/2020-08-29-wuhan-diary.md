@@ -5,15 +5,15 @@ authors:
   - Michael Berry (translator)
 date_started: "2020-08-20T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q91452788
-format:
-  asin: B087RQ8LYP
-  narrators:
-    - Emily Woo Zeller
-  language: English
-  runtime: 14 hours and 7 minutes
-  type: Audiobook
-  publisher:
-    name: HarperCollins
+formats:
+  - asin: B087RQ8LYP
+    narrators:
+      - Emily Woo Zeller
+    language: English
+    runtime: 14 hours and 7 minutes
+    type: Audiobook
+    publisher:
+      name: HarperCollins
 title: Wuhan Diary
 subtitle: Dispatches from the Original Epicenter
 rating: 4

@@ -6,5 +6,6 @@ authors:
 date_started: "2022-12-24T00:00:00Z"
 rating: 5
 work_iri: https://www.wikidata.org/wiki/Q105722561
-edition_iri: https://www.wikidata.org/wiki/Q117571899
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q117571899
 ---

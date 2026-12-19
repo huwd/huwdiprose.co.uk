@@ -4,14 +4,14 @@ authors:
   - Delia Owens
 date_started: "2018-11-08T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q65063529
-format:
-  narrators:
-    - Cassandra Campbell
-  language: English
-  runtime: 12 hours and 12 minutes
-  type: Audiobook
-  publisher:
-    name: Hachette Audio UK
+formats:
+  - narrators:
+      - Cassandra Campbell
+    language: English
+    runtime: 12 hours and 12 minutes
+    type: Audiobook
+    publisher:
+      name: Hachette Audio UK
 title: Where the Crawdads Sing
 rating: 3
 date: 2021-04-28

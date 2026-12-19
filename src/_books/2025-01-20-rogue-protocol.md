@@ -8,5 +8,6 @@ work_iri: https://www.wikidata.org/wiki/Q63177761
 series: The Murderbot Diaries
 title: Rogue Protocol
 rating: 4
-edition_iri: https://www.wikidata.org/wiki/Q140237196
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237196
 ---

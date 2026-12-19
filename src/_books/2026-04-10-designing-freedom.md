@@ -4,13 +4,14 @@ title: Designing Freedom
 authors:
   - Stafford Beer
 work_iri: https://www.wikidata.org/wiki/Q124832831
-edition_iri: https://www.wikidata.org/wiki/Q140237276
 date_started: 2026-04-08T22:24:00.000+01:00
 rating: 5
 date: 2026-05-01
 date_finished: 2026-04-10T15:29:00.000+01:00
 categories: review book
 version: 1.0.2
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237276
 ---
 
 Ok so not strictly a book... I listened to the Massy lectures here.

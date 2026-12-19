@@ -5,16 +5,16 @@ authors:
 series_entry: 1
 date_started: "2021-06-20T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q11889107
-edition_iri: https://www.wikidata.org/wiki/Q140237109
 series: Lilith's Brood
-format:
-  asin: B00I3K0SLU
-  narrators:
-    - Aldrich Barrett
-  runtime: 10 hours and 12 minutes
-  type: Audiobook
-  publisher:
-    name: Audible Studios
+formats:
+  - asin: B00I3K0SLU
+    narrators:
+      - Aldrich Barrett
+    runtime: 10 hours and 12 minutes
+    type: Audiobook
+    publisher:
+      name: Audible Studios
+    edition_iri: https://www.wikidata.org/wiki/Q140237109
 title: Adulthood Rites
 rating: 4
 ---

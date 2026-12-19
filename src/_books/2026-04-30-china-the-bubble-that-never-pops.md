@@ -4,13 +4,14 @@ title: China - The bubble that never pops
 authors:
   - Thomas Orlik
 work_iri: https://www.wikidata.org/wiki/Q140206017
-edition_iri: https://www.wikidata.org/wiki/Q140237279
 date_started: 2026-04-25T17:30:00.000Z
 rating: 3
 date: 2026-05-01
 date_finished: 2026-04-30T12:05:00.000Z
 categories: review book
 version: 1.0.1
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237279
 ---
 
 China looms increasingly large in European lives, its rise must have caused it to be discussed around more tables than it was in my Childhood.

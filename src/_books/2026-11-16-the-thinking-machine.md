@@ -4,19 +4,18 @@ title: The Thinking Machine
 authors:
 - Stephen Witt
 work_iri: https://www.wikidata.org/wiki/Q137557468
-edition_iri: https://www.wikidata.org/wiki/Q
 categories: review book
 date: 2026-12-08
 version: 1.0.0
 date_started: '2026-11-13T15:50:56Z'
 rating: 2
 date_finished: '2026-11-16T19:29:55Z'
-format:
-  asin: B0D9R4BQJ8
-  narrators:
-  - Stephen Witt
-  runtime: 10 hours and 17 minutes
-  type: Audiobook
+formats:
+  - asin: B0D9R4BQJ8
+    narrators:
+    - Stephen Witt
+    runtime: 10 hours and 17 minutes
+    type: Audiobook
 ---
 
 This book collects evidence for a better story than it ends up telling. I could not love it for that reason. Yet I thought about it consistently through the weeks of November and December 2026. Its sudden relevance in late 2026 drew me to it, but what it seemed to show about our tech moguls stayed on my mind for longer.

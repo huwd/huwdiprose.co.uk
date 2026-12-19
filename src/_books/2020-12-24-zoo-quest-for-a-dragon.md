@@ -5,15 +5,15 @@ authors:
   - David Attenborough
 date_started: "2020-12-24T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q114051065
-edition_iri: https://www.wikidata.org/wiki/Q140236456
-format:
-  asin: B002SQ23UY
-  narrators:
-    - David Attenborough
-  runtime: 3 hours and 13 minutes
-  type: Audiobook
-  publisher:
-    name: BBC Worldwide Ltd
+formats:
+  - asin: B002SQ23UY
+    narrators:
+      - David Attenborough
+    runtime: 3 hours and 13 minutes
+    type: Audiobook
+    publisher:
+      name: BBC Worldwide Ltd
+    edition_iri: https://www.wikidata.org/wiki/Q140236456
 title: Zoo Quest for a Dragon
 rating: 5
 ---

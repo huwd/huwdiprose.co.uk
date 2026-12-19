@@ -4,13 +4,14 @@ title: Normal People
 authors:
   - Sally Rooney
 work_iri: https://www.wikidata.org/wiki/Q55360383
-edition_iri: https://www.wikidata.org/wiki/Q140237253
 date_started: 2025-10-29T22:10:00.000Z
 rating: 5
 date: 2025-10-30
 date_finished: 2025-10-30 22:58:00 +0000
 categories: review book
 version: 1.0.1
+formats:
+  - edition_iri: https://www.wikidata.org/wiki/Q140237253
 ---
 
 I saw the TV show first, then fled to the book to hold on to a scrap of those feelings.
