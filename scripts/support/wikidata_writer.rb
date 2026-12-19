@@ -3,9 +3,14 @@ require 'fileutils'
 require_relative 'helpers'
 require_relative 'frontmatter_updater'
 require_relative 'wikidata_sparql'
+require_relative 'notability'
 
 class WikidataWriter
   include Helpers
+
+  # Raised before creating an item whose proposal would not show strong
+  # evidence of notability: a strong identifier and a strong source.
+  class NotNotable < StandardError; end
 
   class CaptchaRequired < StandardError
     # Wikidata stops honouring skipcaptcha for accounts with fewer than 10
@@ -27,6 +32,8 @@ class WikidataWriter
   def create!(slug)
     data = load_accepted(slug, ACCEPTED_DIR)
     raise "Expected create_work, got #{data['action']}" unless data['action'] == 'create_work'
+
+    ensure_notable!(data, data.fetch('statements'))
 
     payload = {
       item: {
@@ -84,6 +91,7 @@ class WikidataWriter
     stmts_key   = data.key?('statements') ? 'statements' : 'proposed_statements'
     summary     = data['edit_summary']   || edition_summary(data)
 
+    ensure_notable!(data, data.fetch(stmts_key))
     statements = build_statements(data.fetch(stmts_key))
     edition_qid = post_item_with_dedup(label, description, statements, summary, data)
     updater = FrontmatterUpdater.new(dry_run: false)
@@ -198,9 +206,45 @@ class WikidataWriter
   def build_statements(stmts)
     stmts.group_by { |s| s['property'] }.transform_values do |group|
       group.map do |s|
-        { property: { id: s['property'] }, value: { type: 'value', content: build_value_content(s) } }
+        statement = { property: { id: s['property'] }, value: { type: 'value', content: build_value_content(s) } }
+        statement[:references] = build_references(s['references']) if s['references']
+        statement
       end
     end
+  end
+
+  # References come as [{ "P854" => url, "P813" => "+2026-12-19T00:00:00Z" }, ...]:
+  # one hash per reference, one key per part. A value like a QID becomes an
+  # item, a "+YYYY-MM-DDT00:00:00Z" string a day-precision date, a hash a
+  # monolingual text, and anything else a string.
+  def build_references(refs)
+    refs.map do |ref|
+      { parts: ref.map { |prop, value| { property: { id: prop }, value: { type: 'value', content: reference_content(value) } } } }
+    end
+  end
+
+  def reference_content(value)
+    case value
+    when Hash then value
+    when /\A\+\d{4}-\d{2}-\d{2}T00:00:00Z\z/ then { time: value, precision: 11, calendarmodel: CALENDAR_MODEL }
+    else value
+    end
+  end
+
+  # Refuse to create an item that would have no strong evidence of
+  # notability (see scripts/support/notability.rb). A proposal can opt out
+  # only with a written reason in "notability_override", which is printed
+  # when the item is created.
+  def ensure_notable!(data, statements)
+    n2a, n2b, n2 = Notability.new.proposal(statements)
+    return if n2 == 'strong'
+
+    if (reason = data['notability_override'].to_s.strip).empty?
+      raise NotNotable, "#{data['slug'] || data['book_title']}: proposal is #{n2} (identifiers #{n2a}, sources #{n2b}). " \
+                        "Add a strong identifier (an ISBN, ASIN, OCLC or Open Library ID) and a reference URL " \
+                        "before creating it. Nothing was written."
+    end
+    warn "  ⚠ creating with notability #{n2}: #{reason}"
   end
 
   def build_value_content(stmt)
