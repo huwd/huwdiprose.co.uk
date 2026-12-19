@@ -16,6 +16,16 @@ task :smoke_test, [:build_dir] do |_, args|
   ruby "scripts/smoke_test.rb #{args[:build_dir]}".strip
 end
 
+desc 'Validate book frontmatter against the SHACL shapes (all books, or the given files)'
+task :validate_books, [:files] do |_, args|
+  ruby "scripts/validate_books.rb #{args[:files]}".strip
+end
+
+desc 'Run the unit tests in test/'
+task :test do
+  Dir['test/**/*_test.rb'].sort.each { |file| ruby file }
+end
+
 desc 'Check that generated redirects resolve correctly (defaults to localhost:4000)'
 task :check_redirects, [:base_url] do |_, args|
   ruby "scripts/check_redirects.rb #{args[:base_url]}".strip

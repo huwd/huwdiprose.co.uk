@@ -1,0 +1,168 @@
+# Tests for scripts/validate_books.rb and the SHACL shapes it applies.
+#
+#   bundle exec ruby test/validate_books_test.rb
+#
+# Each test writes one book to a temporary directory, starting from a
+# valid book and changing one thing, then checks what the shapes report.
+
+# Dependencies (sxp) emit frozen-string deprecation warnings under -w.
+Warning[:deprecated] = false
+
+require "minitest/autorun"
+require "tmpdir"
+require "yaml"
+require_relative "../scripts/validate_books"
+
+class ValidateBooksTest < Minitest::Test
+  VALID = {
+    "layout" => "book",
+    "title" => "Invisible Women",
+    "subtitle" => "Exposing data bias in a world designed for men",
+    "authors" => ["Caroline Criado Perez"],
+    "work_iri" => "https://www.wikidata.org/wiki/Q106771034",
+    "edition_iri" => "https://www.wikidata.org/wiki/Q123916557",
+    "categories" => "review book",
+    "version" => "1.0.0",
+    "date_started" => "2023-11-28T00:00:00Z",
+    "rating" => 4,
+    "date_finished" => "2023-12-02T00:00:00Z",
+    "format" => {
+      "asin" => "B07N4NW2XH",
+      "narrators" => ["Caroline Criado Perez"],
+      "runtime" => "11 hours and 52 minutes",
+      "publisher" => { "name" => "Vintage Digital" },
+      "type" => "Audiobook",
+    },
+  }.freeze
+
+  # Validate one book and return [[severity, message], ...].
+  def results(frontmatter, filename: "2023-11-28-invisible-women.md")
+    Dir.mktmpdir do |dir|
+      path = File.join(dir, filename)
+      File.write(path, "#{YAML.dump(frontmatter)}---\n")
+      record = BookValidation.record_for(path)
+      raise record.error if record.error
+      BookValidation.results_for(record).map { |r| [BookValidation.severity(r), BookValidation.message(r)] }
+    end
+  end
+
+  def with(changes)
+    deep_merge(VALID, changes)
+  end
+
+  def without(*keys)
+    VALID.reject { |k, _| keys.include?(k) }
+  end
+
+  def deep_merge(a, b)
+    a.merge(b) { |_, x, y| x.is_a?(Hash) && y.is_a?(Hash) ? deep_merge(x, y) : y }
+  end
+
+  def violations(found) = found.select { |sev, _| sev == "Violation" }.map(&:last)
+  def warnings(found) = found.select { |sev, _| sev == "Warning" }.map(&:last)
+
+  def assert_violation(pattern, found)
+    assert violations(found).any? { _1.match?(pattern) }, "expected a Violation matching #{pattern.inspect}, got #{found.inspect}"
+  end
+
+  def assert_warning(pattern, found)
+    assert warnings(found).any? { _1.match?(pattern) }, "expected a Warning matching #{pattern.inspect}, got #{found.inspect}"
+    assert_empty violations(found), "expected only Warnings, got #{found.inspect}"
+  end
+
+  # --- A valid book ---------------------------------------------------------
+
+  def test_valid_book_conforms
+    assert_empty results(VALID)
+  end
+
+  def test_in_progress_book_without_rating_or_finish_conforms
+    assert_empty results(without("rating", "date_finished"))
+  end
+
+  def test_unquoted_yaml_timestamps_are_accepted
+    assert_empty results(with("date_started" => Time.utc(2023, 11, 28), "date_finished" => Time.utc(2023, 12, 2)))
+  end
+
+  # --- Violations -----------------------------------------------------------
+
+  def test_unknown_key_is_reported_by_name
+    assert_violation(/unknown key 'authours'/, results(VALID.merge("authours" => ["Typo"])))
+  end
+
+  def test_unknown_format_key_is_reported_by_name
+    assert_violation(/unknown key 'colour'/, results(with("format" => { "colour" => "blue" })))
+  end
+
+  def test_title_is_required
+    assert_violation(/title is required/, results(without("title")))
+  end
+
+  def test_numeric_title_is_rejected
+    assert_violation(/title .* single string/, results(with("title" => 2001)))
+  end
+
+  def test_authors_are_required
+    assert_violation(/authors must list/, results(without("authors")))
+  end
+
+  def test_finish_before_start_is_rejected
+    assert_violation(/earlier than date_started/, results(with("date_finished" => "2023-11-01T00:00:00Z")))
+  end
+
+  def test_rating_without_finish_is_rejected
+    assert_violation(/rating and date_finished/, results(without("date_finished")))
+  end
+
+  def test_finish_without_rating_is_rejected
+    assert_violation(/rating and date_finished/, results(without("rating")))
+  end
+
+  def test_rating_out_of_range_is_rejected
+    assert_violation(/whole number from 1 to 5/, results(with("rating" => 7)))
+  end
+
+  def test_non_canonical_format_type_is_rejected
+    assert_violation(/format.type must be/, results(with("format" => { "type" => "Unabridged Audiobook" })))
+  end
+
+  def test_hyphenated_isbn13_is_rejected
+    assert_violation(/isbn13/, results(with("format" => { "isbn13" => "978-0241983683" })))
+  end
+
+  def test_malformed_asin_is_rejected
+    assert_violation(/asin/, results(with("format" => { "asin" => "B0XYZ" })))
+  end
+
+  # --- Warnings only --------------------------------------------------------
+
+  def test_placeholder_work_iri_only_warns
+    assert_warning(/work_iri is still a placeholder/, results(with("work_iri" => "https://www.wikidata.org/wiki/Q")))
+  end
+
+  def test_missing_edition_iri_only_warns
+    assert_warning(/edition_iri is missing/, results(without("edition_iri")))
+  end
+
+  def test_deprecated_key_warns_with_its_replacement
+    assert_warning(/full_title is deprecated: split it into title and subtitle/, results(VALID.merge("full_title" => "Invisible Women: Exposing data bias")))
+  end
+
+  def test_misspelt_aisn_warns
+    assert_warning(/format.aisn is a misspelling/, results(with("format" => { "aisn" => "B07N4NW2XH" })))
+  end
+
+  def test_filename_date_mismatch_only_warns
+    assert_warning(/filename date does not match/, results(VALID, filename: "2023-12-02-invisible-women.md"))
+  end
+
+  # --- The collection -------------------------------------------------------
+
+  def test_unreadable_frontmatter_is_an_error_not_a_crash
+    Dir.mktmpdir do |dir|
+      path = File.join(dir, "2023-11-28-broken.md")
+      File.write(path, "no frontmatter here\n")
+      refute_nil BookValidation.record_for(path).error
+    end
+  end
+end
