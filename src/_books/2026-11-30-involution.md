@@ -6,7 +6,7 @@ authors:
 - Gonglao Collective
 - Eli Friedman (translator)
 work_iri: https://www.wikidata.org/wiki/Q142838004
-edition_iri: https://www.wikidata.org/wiki/Q
+edition_iri: https://www.wikidata.org/wiki/Q142838135
 categories: book
 version: 1.0.0
 date_started: '2026-11-30T00:00:00Z'
