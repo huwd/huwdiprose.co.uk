@@ -9,7 +9,7 @@ date_started: "2025-12-03T18:32:01Z"
 rating: 2
 date: 2026-07-19
 date_finished: "2026-07-10T21:51:48Z"
-categories: book
+categories: review book
 version: 1.0.2
 format:
   asin: B0DKY8LZT6

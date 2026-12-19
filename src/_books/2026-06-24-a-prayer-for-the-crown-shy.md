@@ -5,7 +5,7 @@ authors:
   - Becky Chambers
 work_iri: https://www.wikidata.org/wiki/Q113317364
 edition_iri: https://www.wikidata.org/wiki/Q
-categories: book
+categories: review book
 version: 1.0.1
 series: "Monk & Robot #2"
 date_started: "2026-06-24T07:15:51Z"
