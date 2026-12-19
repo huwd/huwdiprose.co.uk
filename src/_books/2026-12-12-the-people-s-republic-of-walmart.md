@@ -1,7 +1,7 @@
 ---
 layout: book
-title: 'The People''s Republic of Walmart: How the World''s Biggest Corporations are
-  Laying the Foundation for Socialism'
+title: The People's Republic of Walmart
+subtitle: How the World's Biggest Corporations are Laying the Foundation for Socialism
 authors:
 - Leigh Phillips
 - Michal Rozworski
