@@ -150,9 +150,9 @@ class AbsBookSync
       pct      = (item.progress * 100).round
       label    = "#{pct}% in progress"
     when :finished
-      started  = item.started_at || item.finished_at
-      date_str = started.strftime("%Y-%m-%d")
-      label    = "finished #{item.finished_at.strftime('%Y-%m-%d')}"
+      # A finished book's file is named by its finish date (#292).
+      date_str = item.finished_at.utc.strftime("%Y-%m-%d")
+      label    = "finished #{date_str}"
     end
 
     title, subtitle = title_parts(r)
@@ -217,14 +217,22 @@ class AbsBookSync
     item         = patch[:item]
     finished_iso = item.finished_at.utc.strftime("%Y-%m-%dT%H:%M:%SZ")
 
-    puts "  [now finished #{item.finished_at.strftime('%Y-%m-%d')}] #{title}"
+    # The file was named by its start date while in progress; once
+    # finished it takes the finish date (#292). The slug stays the same.
+    finished_date = item.finished_at.utc.strftime("%Y-%m-%d")
+    new_path = File.join(File.dirname(path), File.basename(path).sub(/\A\d{4}-\d{2}-\d{2}/, finished_date))
+
+    puts "  [now finished #{finished_date}] #{title}"
     puts "      → #{path}"
+    puts "      renamed to #{new_path}" if new_path != path
 
     if @write
       content = File.read(path)
       patched = content.sub(/(date_started: (['"]).*?\2\n)/, "\\1date_finished: '#{finished_iso}'\n")
       raise "date_started line not found in #{path} — patch not applied" if patched == content
+      raise "#{new_path} already exists — patch not applied" if new_path != path && File.exist?(new_path)
       File.write(path, patched)
+      File.rename(path, new_path) if new_path != path
       puts "      patched"
     else
       puts "      [dry run]"
