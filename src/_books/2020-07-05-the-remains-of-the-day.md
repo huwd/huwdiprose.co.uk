@@ -2,7 +2,6 @@
 layout: book
 authors:
   - Kazuo Ishiguro
-year_published: "1989"
 date_started: "2020-07-04T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q829934
 edition_iri: https://www.wikidata.org/wiki/Q140236374
@@ -10,7 +9,6 @@ format:
   asin: B008PTT3N8
   narrators:
     - Dominic West
-  date_released: "2012-09-06T00:00:00Z"
   date_purchased: "2020-06-30T00:00:00Z"
   version: Unabridged
   language: English
@@ -18,10 +16,8 @@ format:
   type: Audiobook
   publisher:
     name: Faber & Faber
-  year_released: 2012
 title: The Remains of the Day
 rating: 4
-date_published: "1989-05-01"
 date: 2020-11-14
 date_finished: 2020-07-05T00:00:00Z
 categories: review book

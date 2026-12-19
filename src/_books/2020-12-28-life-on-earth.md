@@ -10,14 +10,12 @@ format:
     membership: B07BVZK3XQ
   narrators:
     - David Attenborough
-  date_released: "2018-09-20T00:00:00Z"
   date_purchased: "2020-12-23T00:00:00Z"
   version: Unabridged
   runtime: 12 hours and 26 minutes
   type: Audiobook
   publisher:
     name: HarperCollins Publishers Limited
-  year_released: 2018
 title: Life on Earth
 rating: 4
 edition_iri: https://www.wikidata.org/wiki/Q117480003

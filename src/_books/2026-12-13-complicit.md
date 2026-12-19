@@ -16,5 +16,4 @@ format:
   publisher:
     name: OR Books
   type: Digital Book
-date_published: '2025-10-30T00:00:00Z'
 ---

@@ -2,7 +2,6 @@
 layout: book
 authors:
   - Helen Macdonald
-year_published: 2020
 date_started: "2020-08-28T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q117479865
 edition_iri: https://www.wikidata.org/wiki/Q140236412
@@ -10,7 +9,6 @@ format:
   asin: B083QKYKGF
   narrators:
     - Helen Macdonald
-  date_released: "2020-08-27T00:00:00Z"
   date_purchased: "2020-08-26T00:00:00Z"
   version: Unabridged
   language: English
@@ -18,10 +16,8 @@ format:
   type: Audiobook
   publisher:
     name: Penguin Audio
-  year_released: 2020
 title: Vesper Flights
 rating: 5
-date_published: "2020-08-27T00:00:00Z"
 date: 2020-09-15
 date_finished: 2020-09-05T00:00:00Z
 categories: review book

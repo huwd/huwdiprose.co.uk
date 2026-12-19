@@ -13,7 +13,6 @@ format:
     - Martin Jarvis
   publisher:
     name: The Lindsay Players
-  date_released: "2013-04-15T00:00:00Z"
 date_started: 2026-01-06T23:03:00.000+00:00
 rating: 5
 date: 2026-01-11

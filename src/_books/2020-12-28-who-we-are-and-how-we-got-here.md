@@ -2,7 +2,6 @@
 layout: book
 authors:
   - David Reich
-year_published: 2018
 date_started: "2018-10-01T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q54489223
 edition_iri: https://www.wikidata.org/wiki/Q140236257
@@ -10,7 +9,6 @@ format:
   asin: B07DNH1BKS
   narrators:
     - John Lescault
-  date_released: "2018-06-18T00:00:00Z"
   date_purchased: "2018-09-18T00:00:00Z"
   version: Unabridged
   language: English
@@ -18,10 +16,8 @@ format:
   type: Audiobook
   publisher:
     name: Blackstone Audio, Inc.
-  year_released: 2018
 title: Who We Are and How We Got Here
 rating: 5
-date_published: "2018-06-18T00:00:00Z"
 date: 2021-04-28
 date_finished: 2020-12-28T00:00:00Z
 categories: review book

@@ -3,7 +3,6 @@ layout: book
 authors:
   - Margaret Atwood
 series_entry: 1
-year_published: 2003
 date_started: "2020-06-14T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q2032398
 edition_iri: https://www.wikidata.org/wiki/Q140236361
@@ -12,7 +11,6 @@ format:
   asin: B004FTGCK4
   narrators:
     - John Chancer
-  date_released: "2005-01-21T00:00:00Z"
   date_purchased: "2020-06-14T00:00:00Z"
   version: Unabridged
   language: English
@@ -20,7 +18,6 @@ format:
   type: Audiobook
   publisher:
     name: Bolinda Publishing Pty Ltd.
-  year_released: 2005
 title: Oryx and Crake
 rating: 5
 date: 2020-09-20

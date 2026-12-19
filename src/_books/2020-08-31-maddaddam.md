@@ -3,7 +3,6 @@ layout: book
 authors:
   - Margaret Atwood
 series_entry: 3
-year_published: 2013
 date_started: "2020-08-29T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q16204596
 edition_iri: https://www.wikidata.org/wiki/Q140236413
@@ -14,7 +13,6 @@ format:
     - Bernadette Dunne
     - Bob Walter
     - Robbie Daymond
-  date_released: "2014-06-01T00:00:00Z"
   date_purchased: "2020-08-19T00:00:00Z"
   version: Unabridged Audiobook
   language: English
@@ -22,10 +20,8 @@ format:
   type: Audiobook
   publisher:
     name: Bolinda Publishing Pty Ltd
-  year_released: 2014
 title: MaddAddam
 rating: 4
-date_published: "2013-08-27T00:00:00Z"
 date: 2020-09-20
 date_finished: 2020-08-31T00:00:00Z
 categories: review book

@@ -13,14 +13,12 @@ format:
     membership: "1528880005"
   narrators:
     - Ben Miles
-  date_released: "2020-03-05T00:00:00Z"
   date_purchased: "2021-09-13T00:00:00Z"
   version: Unabridged
   runtime: 38 hours and 11 minutes
   type: Audiobook
   publisher:
     name: W. F. Howes Ltd
-  year_released: 2020
 title: The Mirror and the Light
 rating: 5
 ---

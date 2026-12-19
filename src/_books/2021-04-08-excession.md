@@ -13,14 +13,12 @@ format:
     membership: B07BVZK3XQ
   narrators:
     - Peter Kenny
-  date_released: "2013-03-07T00:00:00Z"
   date_purchased: "2021-03-21T00:00:00Z"
   version: Unabridged
   runtime: 15 hours and 55 minutes
   type: Audiobook
   publisher:
     name: Hachette Audio UK
-  year_released: 2013
 title: Excession
 rating: 5
 ---

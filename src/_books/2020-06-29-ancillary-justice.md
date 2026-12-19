@@ -3,7 +3,6 @@ layout: book
 authors:
   - Ann Leckie
 series_entry: 1
-year_published: "2020-06-14T00:00:00Z"
 date_started: "2020-06-14T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q17001721
 edition_iri: https://www.wikidata.org/wiki/Q140236356
@@ -12,7 +11,6 @@ format:
   asin: B00LPNR9QE
   narrators:
     - Adjoa Andoh
-  date_released: "2014-08-14T00:00:00Z"
   date_purchased: "2020-06-14T00:00:00Z"
   version: Unabridged
   language: English
@@ -20,10 +18,8 @@ format:
   type: Audiobook
   publisher:
     name: Hachette Audio UK
-  year_released: 2014
 title: Ancillary Justice
 rating: 4
-date_published: "2013-09-01T00:00:00Z"
 date: 2020-11-07 00:11:00 +0100
 date_finished: 2020-06-29T00:00:00Z
 categories: review book

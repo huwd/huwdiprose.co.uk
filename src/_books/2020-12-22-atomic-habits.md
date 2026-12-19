@@ -2,7 +2,6 @@
 layout: book
 authors:
   - James Clear
-year_published: 2018
 date_started: "2020-12-20T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q98178602
 edition_iri: https://www.wikidata.org/wiki/Q140236451
@@ -10,7 +9,6 @@ format:
   asin: B07J1XQSNK
   narrators:
     - James Clear
-  date_released: "2018-10-18T00:00:00Z"
   date_purchased: "2020-12-20T00:00:00Z"
   version: Unabridged
   language: English
@@ -18,10 +16,8 @@ format:
   type: Audiobook
   publisher:
     name: Penguin Audio
-  year_released: 2018
 title: Atomic Habits
 rating: 3
-date_published: "2018-06-18T00:00:00Z"
 date: 2021-07-01
 date_finished: 2020-12-22T00:00:00Z
 categories: review book

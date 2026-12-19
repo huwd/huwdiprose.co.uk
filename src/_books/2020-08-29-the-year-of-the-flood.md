@@ -3,7 +3,6 @@ layout: book
 authors:
   - Margaret Atwood
 series_entry: 2
-year_published: 2009
 date_started: "2020-08-25T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q4352956
 edition_iri: https://www.wikidata.org/wiki/Q140236411
@@ -12,7 +11,6 @@ format:
   asin: B004FTII2O
   narrators:
     - Lorelei King
-  date_released: "2019-02-07T00:00:00Z"
   date_purchased: "2020-08-19T00:00:00Z"
   version: Unabridged Audiobook
   language: English
@@ -20,10 +18,8 @@ format:
   type: Audiobook
   publisher:
     name: Doubleday Nan A. Talese
-  year_released: 2019
 title: The Year of the Flood
 rating: 4
-date_published: "2009-09-07T00:00:00Z"
 date: 2020-09-20
 date_finished: 2020-08-29T00:00:00Z
 categories: review book

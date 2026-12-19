@@ -16,5 +16,4 @@ format:
   publisher:
     name: Verso Books
   type: Digital Book
-date_published: '2026-08-21T00:00:00Z'
 ---

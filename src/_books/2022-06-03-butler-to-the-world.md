@@ -18,7 +18,6 @@ format:
   image: https://m.media-amazon.com/images/I/41IuDt9ZD0L._SL500_.jpg
   publisher:
     name: Hachette Audio UK
-  releasedEvent: "2022-03-10"
   language: English
 subtitle:
   How Britain Became the Servant of Tycoons, Tax Dodgers, Kleptocrats and

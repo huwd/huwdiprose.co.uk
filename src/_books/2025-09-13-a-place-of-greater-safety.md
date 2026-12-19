@@ -11,7 +11,6 @@ format:
     product: B00CEF576G
   narrators:
     - Jonathan Keeble
-  date_released: "2013-04-22T00:00:00Z"
 date_started: 2025-08-13T22:26:00.000Z
 rating: 4
 ---
