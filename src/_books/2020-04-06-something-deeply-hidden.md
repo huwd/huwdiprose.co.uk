@@ -5,7 +5,7 @@ authors:
 date_started: "2020-02-11T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q85802021
 formats:
-  - asin: B07QTBYGBQ
+  - asin: '0525592474'
     narrators:
       - Sean Carroll
     language: English

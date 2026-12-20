@@ -6,7 +6,7 @@ authors:
 date_started: "2020-08-20T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q91452788
 formats:
-  - asin: B087RQ8LYP
+  - asin: '000842036X'
     narrators:
       - Emily Woo Zeller
     language: English

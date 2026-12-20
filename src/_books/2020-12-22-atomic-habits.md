@@ -5,7 +5,7 @@ authors:
 date_started: "2020-12-20T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q98178602
 formats:
-  - asin: B07J1XQSNK
+  - asin: '1473565421'
     narrators:
       - James Clear
     language: English

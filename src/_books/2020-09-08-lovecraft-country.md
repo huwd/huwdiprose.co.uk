@@ -5,7 +5,7 @@ authors:
 date_started: "2020-09-05T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q30608520
 formats:
-  - asin: B07GNNDGPM
+  - asin: '152901395X'
     narrators:
       - Kevin Kenerly
     language: English
