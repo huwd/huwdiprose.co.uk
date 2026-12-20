@@ -15,4 +15,9 @@ formats:
     isbn13: '9781907994807'
     library_item_id: '450'
     language: English
+  - type: Paperback
+    isbn13: '9781907994784'
+    language: English
+    publisher:
+      name: London Publishing Partnership
 ---
