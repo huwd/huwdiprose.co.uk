@@ -13,5 +13,5 @@ formats:
     narrators:
       - Cory Doctorow
     language: English
-    edition_iri: https://www.wikidata.org/wiki/Q123916686
+    edition_iri: https://www.wikidata.org/wiki/Q123916723
 ---
