@@ -10,6 +10,7 @@ series_entry: 10
 series: Culture Series
 formats:
   - asin: B009H8H69E
+    isbn13: '9781405517607'
     narrators:
       - Peter Kenny
     language: English
