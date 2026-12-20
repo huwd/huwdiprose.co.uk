@@ -12,6 +12,8 @@ formats:
     library_item_id: 9bda9c7b-f047-4d0c-ba16-fbf5c3c0120a
     narrators:
       - Cory Doctorow
+    publisher:
+      name: Cordoc-Co LLC
     language: English
     edition_iri: https://www.wikidata.org/wiki/Q123916723
 ---
