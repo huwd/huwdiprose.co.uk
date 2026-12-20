@@ -15,6 +15,8 @@ formats:
     publisher:
       name: Orion Publishing Group
     library_item_id: 5edd677b-810e-4562-9d6f-05d2f410de08
+    translators:
+      - David French
 title: Sword of Destiny
 rating: 3
 ---

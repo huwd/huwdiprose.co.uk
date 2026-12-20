@@ -21,6 +21,8 @@ formats:
       name: Penguin Audio
     type: Audiobook
     library_item_id: 799a3f14-2a92-4da4-861a-807c00971fcc
+    translators:
+      - Stephen Snyder
 ---
 
 The LRB recently ran Colin Burrow's review of Helen Vendler's last essays, "[Good Weird or Bad Weird](https://www.lrb.co.uk/the-paper/v48/n16/colin-burrow/good-weird-or-bad-weird)", which opens by asking what the point of literary criticism is. A line about Vendler stood out to me:

@@ -16,6 +16,8 @@ formats:
     publisher:
       name: Orion Publishing Group
     library_item_id: ee90d3a2-9c67-4d4f-9daa-77ac8f55fbdd
+    translators:
+      - Danusia Stok
 title: Blood of Elves
 rating: 3
 ---
