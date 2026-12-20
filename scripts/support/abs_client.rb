@@ -118,14 +118,7 @@ class ABSClient
     end
   end
 
-  private
-
-  def all_progress
-    uri = URI("#{@base}/api/me")
-    res = get(uri)
-    JSON.parse(res.body).fetch("mediaProgress", [])
-  end
-
+  # Every item in the library, as the API returns it.
   def all_library_items
     items = []
     page  = 0
@@ -137,6 +130,19 @@ class ABSClient
       page += 1
     end
     items
+  end
+
+  # Every author record in the library: [{ "id", "name", "asin", "numBooks", ... }].
+  def authors
+    JSON.parse(get(URI("#{@base}/api/libraries/#{@lib_id}/authors")).body).fetch("authors", [])
+  end
+
+  private
+
+  def all_progress
+    uri = URI("#{@base}/api/me")
+    res = get(uri)
+    JSON.parse(res.body).fetch("mediaProgress", [])
   end
 
   def parse_finished_item(item, prog)
