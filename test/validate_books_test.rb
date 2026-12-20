@@ -40,10 +40,10 @@ class ValidateBooksTest < Minitest::Test
   FORMAT = VALID["formats"].first
 
   # Validate one book and return [[severity, message], ...].
-  def results(frontmatter, filename: "2023-12-02-invisible-women.md")
+  def results(frontmatter, filename: "2023-12-02-invisible-women.md", body: "")
     Dir.mktmpdir do |dir|
       path = File.join(dir, filename)
-      File.write(path, "#{YAML.dump(frontmatter)}---\n")
+      File.write(path, "#{YAML.dump(frontmatter)}---\n#{body}")
       record = BookValidation.record_for(path)
       raise record.error if record.error
       BookValidation.results_for(record).map { |r| [BookValidation.severity(r), BookValidation.message(r)] }
@@ -182,15 +182,19 @@ class ValidateBooksTest < Minitest::Test
     assert_warning(/formats\[\]\.runtime should read/, results(with_format({ "runtime" => "9 hrs and 59 mins" })))
   end
 
-  def test_filename_uses_the_finish_date
-    assert_empty results(VALID, filename: "2023-12-02-invisible-women.md")
-    assert_warning(/filename date should be date_finished/, results(VALID, filename: "2023-11-28-invisible-women.md"))
+  REVIEW = "A review.\n"
+
+  def test_reviewed_book_filename_uses_the_finish_date
+    assert_empty violations(results(VALID, body: REVIEW))
+    assert_violation(/filename date must be its date_finished/, results(VALID, filename: "2023-11-28-invisible-women.md", body: REVIEW))
   end
 
-  def test_in_progress_filename_uses_the_start_date
-    in_progress = without("rating", "date_finished")
+  def test_unreviewed_book_filename_may_use_either_date
+    stub = VALID.merge("categories" => "book")
+    assert_empty results(stub, filename: "2023-11-28-invisible-women.md")
+    assert_empty results(stub, filename: "2023-12-02-invisible-women.md")
+    in_progress = without("rating", "date_finished").merge("categories" => "book")
     assert_empty results(in_progress, filename: "2023-11-28-invisible-women.md")
-    assert_warning(/filename date should be date_finished/, results(in_progress, filename: "2023-12-02-invisible-women.md"))
   end
 
   # --- The collection -------------------------------------------------------
