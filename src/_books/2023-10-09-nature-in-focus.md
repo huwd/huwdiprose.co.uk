@@ -7,5 +7,9 @@ work_iri: https://www.wikidata.org/wiki/Q122969865
 date_started: "2023-10-06T00:00:00Z"
 rating: 2
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q122998064
+  - type: Hardcover
+    isbn13: '9780904573343'
+    publisher:
+      name: Caliban Books
+    edition_iri: https://www.wikidata.org/wiki/Q122998064
 ---

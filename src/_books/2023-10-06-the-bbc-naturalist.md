@@ -7,7 +7,7 @@ authors:
   - H. Gwynne Vevers
   - G. K. Yeates
   - Walter J. C. Murray
-  - Earnest Neal
+  - Ernest Neal
   - Humphrey Hewer
   - James Fisher
   - W. S. Bristowe
@@ -29,5 +29,8 @@ work_iri: https://www.wikidata.org/wiki/Q122961060
 date_started: "2023-10-06T00:00:00Z"
 rating: 3
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q122961148
+  - type: Hardcover
+    publisher:
+      name: Rathbone Books
+    edition_iri: https://www.wikidata.org/wiki/Q122961148
 ---
