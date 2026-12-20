@@ -177,6 +177,25 @@ hd:ReviewDatedShape
   sh:message "a 'review book' needs a date: (the review date sets its URL)" .
 
 # Targeted directly, not through sh:node, so each problem gets its own result.
+# A library item ID should match its entry's type: audiobooks live in the
+# audiobook library (GUIDs), digital books in the ebook library (numbers).
+hd:LibraryItemShape
+  a sh:NodeShape ;
+  sh:targetObjectsOf hd:format ;
+  sh:severity sh:Warning ;
+  sh:or (
+    [ sh:path hd:libraryItem ; sh:maxCount 0 ]
+    [ sh:and (
+        [ sh:path hd:formatType ; sh:hasValue "Audiobook" ]
+        [ sh:path hd:libraryItem ; sh:pattern "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$" ]
+      ) ]
+    [ sh:and (
+        [ sh:path hd:formatType ; sh:hasValue "Digital Book" ]
+        [ sh:path hd:libraryItem ; sh:pattern "^[0-9]+$" ]
+      ) ]
+  ) ;
+  sh:message "formats[].library_item_id should be a GUID on an Audiobook entry or a number on a Digital Book entry" .
+
 hd:FormatShape
   a sh:NodeShape ;
   sh:targetObjectsOf hd:format ;
@@ -216,6 +235,15 @@ hd:FormatShape
     sh:path schema:isbn ; sh:name "formats[].isbn13" ;
     sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "^97[89][0-9]{10}$" ;
     sh:message "formats[].isbn13 must be a quoted 13-digit ISBN without hyphens" ;
+  ] ;
+  # The copy's ID in our own library: the audiobook server's item GUID,
+  # or the ebook server's numeric book ID. Always a quoted string. The
+  # entry's type says which library it belongs to (see LibraryItemShape).
+  sh:property [
+    sh:path hd:libraryItem ; sh:name "formats[].library_item_id" ;
+    sh:maxCount 1 ; sh:datatype xsd:string ;
+    sh:pattern "^([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}|[0-9]+)$" ;
+    sh:message "formats[].library_item_id must be a quoted library ID: a GUID or a whole number" ;
   ] ;
   sh:property [ sh:path schema:readBy ; sh:name "formats[].narrators" ; sh:datatype xsd:string ] ;
   sh:property [

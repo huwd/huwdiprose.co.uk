@@ -238,6 +238,31 @@ class ValidateBooksTest < Minitest::Test
     assert_equal ["Warning"], found.map(&:first).uniq
   end
 
+  GUID = "ce09af28-9055-48af-913c-c707166b9e80"
+
+  def test_audiobook_with_a_library_guid_conforms
+    assert_empty results(with_format("library_item_id" => GUID))
+  end
+
+  def test_digital_book_with_a_numeric_library_id_conforms
+    book = VALID.merge("formats" => [FORMAT, { "type" => "Digital Book", "library_item_id" => "1849",
+                                               "edition_iri" => "https://www.wikidata.org/wiki/Q1" }])
+    assert_empty results(book)
+  end
+
+  def test_unquoted_library_id_is_rejected
+    assert_violation(/library_item_id must be a quoted library ID/, results(with_format("library_item_id" => 1849)))
+  end
+
+  def test_malformed_library_id_is_rejected
+    assert_violation(/library_item_id must be a quoted library ID/, results(with_format("library_item_id" => "item-42")))
+  end
+
+  def test_library_id_that_does_not_match_the_type_warns
+    assert_warning(/GUID on an Audiobook entry or a number on a Digital Book/, results(with_format("library_item_id" => "1849")))
+    assert_warning(/GUID on an Audiobook entry or a number on a Digital Book/, results(with_format("type" => "Paperback", "library_item_id" => GUID)))
+  end
+
   def test_old_format_block_is_deprecated
     old = without("formats").merge("format" => { "type" => "Audiobook" }, "edition_iri" => FORMAT["edition_iri"])
     found = results(old)

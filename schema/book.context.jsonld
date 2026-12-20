@@ -33,6 +33,7 @@
         "type": "hd:formatType",
         "edition_iri": { "@id": "hd:edition", "@type": "@id" },
         "asin": "hd:asin",
+        "library_item_id": "hd:libraryItem",
         "isbn13": "schema:isbn",
         "narrators": "schema:readBy",
         "runtime": "hd:runtime",

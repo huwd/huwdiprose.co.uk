@@ -61,6 +61,7 @@ collections:
           - { label: "Type", name: "type", widget: "select", options: ["Audiobook", "Digital Book", "Paperback", "Hardcover"], required: false }
           - { label: "Edition IRI", name: "edition_iri", widget: "string", required: false, hint: "The Wikidata edition, e.g. https://www.wikidata.org/wiki/Q123" }
           - { label: "ASIN", name: "asin", widget: "string", required: false }
+          - { label: "Library item ID", name: "library_item_id", widget: "string", required: false, hint: "This copy's ID in our own library: a GUID for an audiobook, a number for an ebook" }
           - { label: "ISBN-13", name: "isbn13", widget: "string", required: false, hint: "13 digits, no hyphens" }
           - { label: "Narrators", name: "narrators", widget: "list", required: false }
           - { label: "Runtime", name: "runtime", widget: "string", required: false, hint: "N hours and N minutes" }
