@@ -1,6 +1,5 @@
 ---
 date_finished: "2020-12-23T00:00:00Z"
-review_url: "/review/book/2021/07/01/new-david-attenboroughs-new-life-stories/"
 authors:
   - David Attenborough
 date_started: "2020-12-22T00:00:00Z"
