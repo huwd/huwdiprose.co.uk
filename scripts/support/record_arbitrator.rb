@@ -2,6 +2,7 @@ require 'json'
 require 'set'
 require_relative 'helpers'
 require_relative 'data_model'
+require_relative 'authors'
 
 # Structs that form the structured diff output.
 # All are JSON-serialisable via to_h / to_json.
@@ -118,8 +119,8 @@ class RecordArbitrator
   DEFAULT_WORK_TYPE = "Q47461344"  # written work — safest generic type
   ENGLISH_QID       = "Q1860"
 
-  def initialize(author_cache_path: "_data/author_qids.json")
-    @author_cache = load_json_cache(author_cache_path)
+  def initialize(authors: Authors.load)
+    @author_cache = authors.qids
     @data_model   = DataModel.new
   end
 
@@ -328,7 +329,7 @@ class RecordArbitrator
     flags << wikidata.note if wikidata.note
 
     prereqs.each do |p|
-      flags << "Author '#{p.name}' not in author cache — search Wikidata before writing P50" if p.type == :author_node && p.status == :unresolved
+      flags << "Author '#{p.name}' not in _data/authors.json — search Wikidata before writing P50" if p.type == :author_node && p.status == :unresolved
       flags << "Author '#{p.name}' confirmed absent from Wikidata — node must be created first" if p.type == :author_node && p.status == :needs_creation
     end
 
@@ -350,10 +351,5 @@ class RecordArbitrator
     sources << :abs       if abs
     sources << :hardcover if hardcover
     sources
-  end
-
-  def load_json_cache(path)
-    return {} unless File.exist?(path)
-    JSON.parse(File.read(path))
   end
 end

@@ -1,10 +1,10 @@
 require 'json'
 require_relative 'support/helpers'
+require_relative 'support/authors'
 
 class AuthorCacheSeeder
   include Helpers
 
-  CACHE_PATH = '_data/author_qids.json'
 
   def initialize
     @books      = load_stored_books
@@ -76,12 +76,12 @@ class AuthorCacheSeeder
   end
 
   def assign(author, qid, source:)
-    existing = @cache[author]
+    existing = @cache.qid(author)
     if existing && existing != qid
       @conflicts[author] ||= [existing]
       @conflicts[author] << qid unless @conflicts[author].include?(qid)
     else
-      @cache[author] = qid
+      @cache.set_qid(author, qid)
     end
   end
 
@@ -114,17 +114,12 @@ class AuthorCacheSeeder
     best_overlap.positive? ? best_qid : nil
   end
 
-  def load_existing_cache
-    return {} unless File.exist?(CACHE_PATH)
-    JSON.parse(File.read(CACHE_PATH))
-  end
+  def load_existing_cache = Authors.load
 
-  def save_cache
-    File.write(CACHE_PATH, JSON.pretty_generate(@cache.sort.to_h))
-  end
+  def save_cache = @cache.save
 
   def print_summary(total)
-    puts "\n\nSeeded #{@cache.count} authors from #{total} confirmed books → #{CACHE_PATH}"
+    puts "\n\nSeeded #{@cache.count} authors from #{total} confirmed books → #{@cache.path}"
 
     if @conflicts.any?
       puts "\n⚠  #{@conflicts.count} QID conflict(s) — same author name mapped to different QIDs:"
