@@ -281,6 +281,35 @@ hd:LibraryItemShape
   ) ;
   sh:message "formats[].library_item_id should be a GUID on an Audiobook entry or a number on a Digital Book entry" .
 
+# A published copy links its Wikidata edition. A lecture recording was
+# never published (#347), so it has no edition and says where it came
+# from instead.
+hd:FormatEditionShape
+  a sh:NodeShape ;
+  sh:targetObjectsOf hd:format ;
+  sh:severity sh:Warning ;
+  sh:or (
+    [ sh:property [ sh:path hd:formatType ; sh:hasValue "Lecture recording" ] ]
+    [ sh:property [ sh:path hd:edition ; sh:minCount 1 ] ]
+  ) ;
+  sh:message "edition_iri is missing: needs a Wikidata QID" .
+
+hd:LectureRecordingShape
+  a sh:NodeShape ;
+  sh:targetObjectsOf hd:format ;
+  sh:or (
+    [ sh:and (
+        [ sh:property [ sh:path hd:formatType ; sh:hasValue "Lecture recording" ] ]
+        [ sh:property [ sh:path hd:copySource ; sh:minCount 1 ] ]
+        [ sh:property [ sh:path hd:edition ; sh:maxCount 0 ] ]
+      ) ]
+    [ sh:and (
+        [ sh:not [ sh:property [ sh:path hd:formatType ; sh:hasValue "Lecture recording" ] ] ]
+        [ sh:property [ sh:path hd:copySource ; sh:maxCount 0 ] ]
+      ) ]
+  ) ;
+  sh:message "a Lecture recording entry needs a source and no edition_iri; other entries take no source" .
+
 hd:FormatShape
   a sh:NodeShape ;
   sh:targetObjectsOf hd:format ;
@@ -300,17 +329,17 @@ hd:FormatShape
   ] ;
   sh:property [
     sh:path hd:edition ; sh:name "formats[].edition_iri" ;
-    sh:minCount 1 ;
     sh:pattern "^https://www\\.wikidata\\.org/wiki/Q[0-9]+$" ; sh:severity sh:Warning ;
-    sh:message "edition_iri is missing or still a placeholder: needs a Wikidata QID" ;
+    sh:message "edition_iri is still a placeholder: needs a Wikidata QID" ;
   ] ;
 
   sh:property [
     sh:path hd:formatType ; sh:name "formats[].type" ;
     sh:maxCount 1 ;
-    sh:in ( "Audiobook" "Digital Book" "Paperback" "Hardcover" ) ;
-    sh:message "formats[].type must be Audiobook, Digital Book, Paperback or Hardcover" ;
+    sh:in ( "Audiobook" "Digital Book" "Paperback" "Hardcover" "Lecture recording" ) ;
+    sh:message "formats[].type must be Audiobook, Digital Book, Paperback, Hardcover or Lecture recording" ;
   ] ;
+  sh:property [ sh:path hd:copySource ; sh:name "formats[].source" ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
   sh:property [
     sh:path hd:asin ; sh:name "formats[].asin" ;
     sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "^[A-Z0-9]{10}$" ;

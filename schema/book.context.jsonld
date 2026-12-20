@@ -43,6 +43,7 @@
         "runtime": "hd:runtime",
         "pages": "schema:numberOfPages",
         "language": "schema:inLanguage",
+        "source": "hd:copySource",
         "publisher": {
           "@id": "schema:publisher",
           "@context": { "name": "schema:name", "publisher_link": "old:publisher_link" }
