@@ -49,4 +49,19 @@ class ItemImproverTest < Minitest::Test
     step = plan({ "P856" => [statement("s1", "https://jwmason.org")] }, { "add" => "P856", "value" => "https://jwmason.org/" }).first
     assert_equal :skip, step.kind
   end
+
+  def test_a_failed_run_says_how_many_edits_were_written
+    created = Struct.new(:code, :body).new(201, "")
+    api = Object.new
+    calls = 0
+    api.define_singleton_method(:post_item_statement) { |*| (calls += 1) == 1 ? created : raise(ApiAdaptor::TimedOutException) }
+    improver = ItemImprover.new(summary: "test")
+    improver.define_singleton_method(:api) { api }
+    improver.define_singleton_method(:write) { |&blk| blk.call }
+    steps = %w[P1 P2 P3].map { |p| ItemImprover::Step.new(qid: "Q1", kind: :create, property: p, value: "x", references: [], value_type: "string") }
+
+    _, err = capture_io { assert_raises(ApiAdaptor::TimedOutException) { improver.apply!(steps) } }
+    assert_match(/1 edit\(s\) were written before this one failed/, err)
+    assert_match(/Rerun the same proposal/, err)
+  end
 end
