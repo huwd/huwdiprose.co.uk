@@ -189,27 +189,34 @@ hd:CoveredBookShape
   sh:not [ sh:property [ sh:path hd:hasReviewText ; sh:hasValue true ] ] ;
   sh:message "this book has its own review text and is also covered by a review in src/_reviews/" .
 
-# Most filenames carry the start date, but 2025 files use the finish date and
-# the convention is undecided (issue #292). Until then this only warns. A shape of its own,
-# because SHACL takes severity from the shape, not the SPARQL constraint.
-# The gem does not fill {?var} templates, so the message is plain text.
+# A reviewed book (categorised "review book", with review text) is the only
+# kind with a page, and Huw reviews only finished books, so its filename
+# carries the finish date. The page URL takes its date from `date` when that
+# is set, and from the filename otherwise. Other books write no page, so their
+# filenames are free: the sync script names a stub by its start date, and it
+# can be renamed when reviewed (#292). A review in src/_reviews/ that names a
+# renamed book is caught by the books_reviewed shape.
+# A shape of its own, because SHACL takes severity from the shape, not the
+# SPARQL constraint. The gem does not fill {?var} templates, so the message
+# is plain text. The review flag is bound to a variable and filtered:
+# matching the literal `true` in the pattern makes the gem's SPARQL engine
+# take minutes instead of seconds over the whole collection.
 hd:FilenameDateShape
   a sh:NodeShape ;
   sh:targetClass hd:BookRecord ;
-  sh:severity sh:Warning ;
+  sh:severity sh:Violation ;
   sh:sparql [
     a sh:SPARQLConstraint ;
-    sh:message "filename date should be date_finished (or date_started while in progress)" ;
+    sh:message "a reviewed book's filename date must be its date_finished" ;
     sh:select """
       SELECT $this ?value WHERE {
         $this <https://www.huwdiprose.co.uk/ns/book#filenameDate> ?fd .
-        {
-          $this <https://schema.org/endTime> ?value .
-        } UNION {
-          $this <https://schema.org/startTime> ?value .
-          FILTER NOT EXISTS { $this <https://schema.org/endTime> ?end }
-        }
+        $this <https://schema.org/endTime> ?value .
         FILTER (SUBSTR(STR(?value), 1, 10) != STR(?fd))
+        $this <https://www.huwdiprose.co.uk/ns/book#hasReviewText> ?reviewed .
+        FILTER (?reviewed)
+        $this <https://www.huwdiprose.co.uk/ns/book#categories> ?categories .
+        FILTER (CONTAINS(STR(?categories), "review book"))
       }
     """ ;
   ] .
