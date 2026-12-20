@@ -10,6 +10,19 @@ date: 2025-12-13
 date_finished: 2025-12-12T18:56:00.000+00:00
 categories: review book
 version: 1.0.1
+formats:
+  - type: Audiobook
+    asin: B0FG7PKJVW
+    isbn13: '9781405982948'
+    library_item_id: a126e599-f883-4730-9f84-9022956c22e0
+    narrators:
+      - Hannah Curtis
+    runtime: 2 hours and 31 minutes
+    language: English
+    publisher:
+      name: Penguin
+    translators:
+      - Martin Aitken
 ---
 
 So this book is intentionally confusing. Which is forgiveable as it's very short. I feel fine being asked to sit in discomfort so long as I know it's not going to be that way for all my reading time across a week or more.
