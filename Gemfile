@@ -32,4 +32,4 @@ gem "ostruct" # rdf requires it; leaves the default gems in Ruby 3.5
 
 gem "shacl", "~> 0.4"
 
-gem "minitest", "~> 5.25"
+gem "minitest", "~> 6.1"
