@@ -1,33 +1,6 @@
 <% books_this_year = finished_books.reverse.select { |book| time_for(book.data.date_finished).year.to_s == year } %>
 <% if books_this_year.any? %>
-<ul>
-  <% books_this_year.each do |book| %>
-  <% link = review_link_for(book) %>
-  <li>
-    <% if link %>
-    <a class="title" href="<%= link %>">
-      <%= book.data.title %>
-    </a>
-    <% else %>
-    <div class="title">
-      <%= book.data.title %>
-    </div>
-    <% end %>
-    <div class="authors">
-      <%= Array(book.data.authors).join(", ") %>
-    </div>
-    <time datetime="<%= time_for(book.data.date_finished).xmlschema %>">
-      <%= time_for(book.data.date_finished).strftime("%Y-%m-%d") %>
-    </time>
-    <div class="rating">
-      <% if book.data.rating %>
-      <span class="visually-hidden">Rated <%= book.data.rating.to_i %> out of 5</span>
-      <span aria-hidden="true"><%= "\u2605" * book.data.rating.to_i %></span>
-      <% end %>
-    </div>
-  </li>
-  <% end %>
-</ul>
+<%= render "book_table", books: books_this_year, caption: "Books I finished in #{year}" %>
 <span>(<%= books_this_year.size %> books total)</span>
 <% else %>
 <p>So far, I've not read anything in <%= year %></p>

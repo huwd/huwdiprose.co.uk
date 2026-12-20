@@ -1,0 +1,40 @@
+<%# A list of finished books as a table, so screen readers can announce
+    each value with its column and move along rows and columns. The
+    header row and caption are visually hidden: the page looks as it did.
+    The ARIA roles keep the table semantics when CSS stacks the rows on
+    narrow screens, which some browsers otherwise drop. %>
+<table class="book-table" role="table">
+  <caption class="visually-hidden"><%= caption %></caption>
+  <thead class="visually-hidden" role="rowgroup">
+    <tr role="row">
+      <th scope="col" role="columnheader">Title</th>
+      <th scope="col" role="columnheader">Author</th>
+      <th scope="col" role="columnheader">Finished</th>
+      <th scope="col" role="columnheader">Rating</th>
+    </tr>
+  </thead>
+  <tbody role="rowgroup">
+    <% books.each do |book| %>
+    <% link = review_link_for(book) %>
+    <tr role="row">
+      <th scope="row" role="rowheader" class="title">
+        <% if link %>
+        <a class="title" href="<%= link %>"><%= book.data.title %></a>
+        <% else %>
+        <%= book.data.title %>
+        <% end %>
+      </th>
+      <td role="cell" class="authors"><%= Array(book.data.authors).join(", ") %></td>
+      <td role="cell">
+        <time datetime="<%= time_for(book.data.date_finished).xmlschema %>"><%= time_for(book.data.date_finished).strftime("%Y-%m-%d") %></time>
+      </td>
+      <td role="cell" class="rating">
+        <% if book.data.rating %>
+        <span class="visually-hidden">Rated <%= book.data.rating.to_i %> out of 5</span>
+        <span aria-hidden="true"><%= "★" * book.data.rating.to_i %></span>
+        <% end %>
+      </td>
+    </tr>
+    <% end %>
+  </tbody>
+</table>
