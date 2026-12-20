@@ -205,6 +205,16 @@ PAGES = [
     checks: post_checks('/review/book/2025/11/25/the-karla-trilogy/') + [
       ['shows the review title', ->(html) { has?(html, 'Karla Trilogy') }],
       ['renders book-to-book navigation for each reviewed book', ->(html) { has?(html, 'book-nav-group') }],
+      ['lists the three books it covers, in reading order',
+       ->(html) {
+         section = html[%r{<section class="listing reviewed-books".*?</section>}m].to_s
+         titles = section.scan(%r{class="title"[^>]*>([^<]+)<}).flatten.map(&:strip)
+         titles == ['Tinker Tailor Soldier Spy', 'The Honourable Schoolboy', "Smiley's People"] ||
+           titles == ['Tinker Tailor Soldier Spy', 'The Honourable Schoolboy', 'Smiley&#39;s People']
+       }],
+      ['shows each covered book\'s rating', ->(html) { html.scan('out of 5').size == 3 }],
+      ['JSON-LD Review names the three books it covers',
+       ->(html) { Array(json_ld(html)&.dig('itemReviewed')).map { _1['name'] }.size == 3 }],
       feed_autodiscovery_check('/reviews/feed.xml'),
     ],
   },

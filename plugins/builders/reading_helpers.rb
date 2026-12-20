@@ -36,6 +36,16 @@ module Builders
         review&.relative_url
       end
 
+      # The books a review in src/_reviews/ covers, in the order they were
+      # read. books_reviewed lists each book's page path; a book with no
+      # review text of its own has no page, but keeps that path as its ID.
+      helper "books_reviewed_for" do |review|
+        paths = Array(review.data.books_reviewed)
+        site.collections["books"].resources
+          .select { |book| paths.include?(book.relative_url) }
+          .sort_by { |book| Time.parse((book.data.date_finished || book.data.date_started).to_s) }
+      end
+
       # Same "reviewed book or multi-book review, newest first" query
       # reviews.erb builds inline - pulled out here so the reviews feed
       # (issue #187) can list exactly what the reviews page lists, without

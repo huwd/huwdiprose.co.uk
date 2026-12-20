@@ -2,8 +2,54 @@
 layout: default
 ---
 
+<% books = books_reviewed_for(resource) %>
 <article class="post">
   <h1><%= data.title %></h1>
+
+  <% if books.any? %>
+  <script type="application/ld+json">
+    <%= {
+      "@context" => "https://schema.org/",
+      "@type" => "Review",
+      "name" => data.title,
+      "itemReviewed" => books.map { |book|
+        {
+          "@type" => "Book",
+          "name" => book.data.title,
+          "author" => Array(book.data.authors).map { |name| { "@type" => "Person", "name" => name } },
+        }
+      },
+      "author" => { "@type" => "Person", "name" => "Huw Diprose" },
+      "datePublished" => time_for(data.date).xmlschema,
+    }.to_json.gsub("</", '<\/').html_safe %>
+  </script>
+
+  <section class="listing reviewed-books" aria-labelledby="reviewed-books">
+    <h2 id="reviewed-books">Books in this review</h2>
+    <ul>
+      <% books.each do |book| %>
+      <li>
+        <% if book.data.has_review %>
+        <a class="title" href="<%= book.relative_url %>"><%= book.data.title %></a>
+        <% else %>
+        <div class="title"><%= book.data.title %></div>
+        <% end %>
+        <div class="authors"><%= Array(book.data.authors).join(", ") %></div>
+        <% if book.data.date_finished %>
+        <time datetime="<%= time_for(book.data.date_finished).xmlschema %>"><%= time_for(book.data.date_finished).strftime("%Y-%m-%d") %></time>
+        <% end %>
+        <div class="rating">
+          <% if book.data.rating %>
+          <span class="visually-hidden">Rated <%= book.data.rating.to_i %> out of 5</span>
+          <span aria-hidden="true"><%= "\u2605" * book.data.rating.to_i %></span>
+          <% end %>
+        </div>
+      </li>
+      <% end %>
+    </ul>
+  </section>
+  <% end %>
+
   <%= yield %>
   <span class="meta">
     <time datetime="<%= time_for(data.date).xmlschema %>"><%= time_for(data.date).strftime("%B %-d, %Y") %></time>
