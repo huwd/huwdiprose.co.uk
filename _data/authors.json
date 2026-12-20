@@ -66,6 +66,14 @@
       ]
     }
   },
+  "Andrew Greenway": {
+    "qid": "Q133358203",
+    "library_ids": {
+      "ebooks": [
+        "72"
+      ]
+    }
+  },
   "Andrew Krivak": {
     "qid": "Q19661729",
     "library_ids": {
@@ -141,6 +149,14 @@
     "library_ids": {
       "audiobooks": [
         "c8030120-271c-498b-a362-7c46ef38b9ec"
+      ]
+    }
+  },
+  "Ben Terrett": {
+    "qid": "Q59655945",
+    "library_ids": {
+      "ebooks": [
+        "73"
       ]
     }
   },
@@ -1171,7 +1187,12 @@
     "qid": "Q122969877"
   },
   "Pankaj Mishra": {
-    "qid": "Q277575"
+    "qid": "Q277575",
+    "library_ids": {
+      "ebooks": [
+        "48"
+      ]
+    }
   },
   "Pat Barker": {
     "qid": "Q61198",
@@ -1202,6 +1223,14 @@
     "library_ids": {
       "audiobooks": [
         "1bf1bd39-e0d6-4735-8848-7b3e8b59c0fb"
+      ]
+    }
+  },
+  "Peter Oborne": {
+    "qid": "Q7176204",
+    "library_ids": {
+      "ebooks": [
+        "257"
       ]
     }
   },
@@ -1263,7 +1292,12 @@
     }
   },
   "Richard Pope": {
-    "qid": "Q136800747"
+    "qid": "Q136800747",
+    "library_ids": {
+      "ebooks": [
+        "54"
+      ]
+    }
   },
   "Richard Rumelt": {
     "qid": "Q16692936",
