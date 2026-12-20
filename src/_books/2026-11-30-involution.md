@@ -4,7 +4,6 @@ title: Involution
 subtitle: A Worker Inquiry Amid China’s Youth Unemployment Wave
 authors:
 - Gonglao Collective
-- Eli Friedman (translator)
 work_iri: https://www.wikidata.org/wiki/Q142838004
 categories: book
 version: 1.0.0
@@ -16,4 +15,6 @@ formats:
       name: Verso Books
     type: Digital Book
     edition_iri: https://www.wikidata.org/wiki/Q142838135
+    translators:
+      - Eli Friedman
 ---
