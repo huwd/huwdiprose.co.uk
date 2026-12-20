@@ -13,14 +13,18 @@ date_started: '2026-09-09T06:15:34Z'
 rating: 3
 date_finished: '2026-09-24T23:17:35Z'
 formats:
-  - asin: B09RRKTNNP
-    narrators:
-    - Richard Higgins
-    runtime: 2 hours and 53 minutes
-    type: Audiobook
+  - type: Audiobook
+    asin: B09RRKTNNP
+    isbn13: '9780358718765'
     library_item_id: fae2ad2a-3c26-46a3-ac12-955ad444a37d
+    narrators:
+      - Richard Higgins
     translators:
       - William Weaver
+    runtime: 2 hours and 53 minutes
+    language: English
+    publisher:
+      name: Mariner Books
 ---
 
 A man speaks to an emperor about places that exist, or perhaps do not, or only in Kublai Khan's imagination, or only _because_ the Khan imagines them.
