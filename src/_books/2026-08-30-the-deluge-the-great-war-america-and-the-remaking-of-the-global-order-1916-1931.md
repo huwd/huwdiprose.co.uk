@@ -10,7 +10,8 @@ date_started: "2026-08-18T10:06:22Z"
 rating: 4
 date_finished: '2026-08-30T17:40:48Z'
 formats:
-  - narrators:
+  - asin: B00P0050ZU
+    narrators:
       - Ralph Lister
     runtime: 21 hours and 57 minutes
     type: Audiobook

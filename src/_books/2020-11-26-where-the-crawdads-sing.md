@@ -5,7 +5,8 @@ authors:
 date_started: "2018-11-08T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q65063529
 formats:
-  - narrators:
+  - asin: '1405543043'
+    narrators:
       - Cassandra Campbell
     language: English
     runtime: 12 hours and 12 minutes

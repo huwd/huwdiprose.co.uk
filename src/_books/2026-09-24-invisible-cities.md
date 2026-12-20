@@ -13,7 +13,8 @@ date_started: '2026-09-09T06:15:34Z'
 rating: 3
 date_finished: '2026-09-24T23:17:35Z'
 formats:
-  - narrators:
+  - asin: B09RRKTNNP
+    narrators:
     - Richard Higgins
     runtime: 2 hours and 53 minutes
     type: Audiobook

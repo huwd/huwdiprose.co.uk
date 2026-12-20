@@ -5,7 +5,8 @@ authors:
 date_started: "2020-10-25T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q95075560
 formats:
-  - narrators:
+  - asin: '140554290X'
+    narrators:
       - Robin Miles
     language: English
     runtime: 16 hours and 11 minutes
