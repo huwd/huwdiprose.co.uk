@@ -22,7 +22,7 @@ formats:
     language: English
     publisher:
       name: HarperVoyager
-    edition_iri: https://www.wikidata.org/wiki/Q137627155
+    edition_iri: https://www.wikidata.org/wiki/Q142846556
 ---
 
 I enjoyed this, but not as much as Kuang's other books.
