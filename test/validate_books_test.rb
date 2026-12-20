@@ -280,10 +280,9 @@ class ValidateBooksTest < Minitest::Test
     assert_empty results(VALID.merge("formats" => [FORMAT, hardback]))
   end
 
-  def test_format_with_only_an_edition_warns_about_the_type
+  def test_format_without_a_type_is_a_violation
     found = results(VALID.merge("formats" => [{ "edition_iri" => FORMAT["edition_iri"] }]))
-    assert_warning(/formats\[\]\.type is missing/, found)
-    assert_equal ["Warning"], found.map(&:first).uniq
+    assert_violation(/formats\[\]\.type is missing/, found)
   end
 
   def test_audiobook_without_an_asin_or_isbn_warns
