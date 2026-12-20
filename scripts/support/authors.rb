@@ -49,6 +49,28 @@ class Authors
     Array(@entries.dig(name, "library_ids", library))
   end
 
+  # Record an author's ID in one of our libraries. Returns false when the
+  # ID was already there.
+  def add_library_id(name, library, id)
+    raise ArgumentError, "unknown library #{library.inspect}" unless LIBRARIES.include?(library)
+
+    ids = ((@entries[name] ||= {})["library_ids"] ||= {})[library] ||= []
+    return false if ids.include?(id)
+
+    ids << id
+    ids.sort!
+    true
+  end
+
+  # Yields [name, library, id] for every library ID recorded.
+  def each_library_id
+    return enum_for(:each_library_id) unless block_given?
+
+    @entries.each do |name, entry|
+      LIBRARIES.each { |library| Array(entry.dig("library_ids", library)).each { |id| yield name, library, id } }
+    end
+  end
+
   def save
     File.write(@path, "#{JSON.pretty_generate(@entries.sort.to_h)}\n")
   end
