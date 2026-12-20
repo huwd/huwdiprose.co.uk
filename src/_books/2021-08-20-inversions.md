@@ -2,7 +2,7 @@
 date_finished: "2021-08-20T00:00:00Z"
 authors:
   - Iain M. Banks
-series_entry: 5
+series_entry: 6
 date_started: "2021-08-19T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q666405
 series: Culture Series
