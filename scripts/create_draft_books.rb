@@ -83,6 +83,8 @@ class DraftBookCreator
       format_block["asin"]      = record.asin        if record.asin
       format_block["library_item_id"] = record.abs_id if record.abs_id
       format_block["narrators"] = record.narrators    unless record.narrators.empty?
+      format_block["translators"] = record.translators if record.translators&.any?
+      format_block["editors"]     = record.editors     if record.editors&.any?
       format_block["runtime"]   = duration            if duration
       format_block["publisher"] = { "name" => record.publisher } if record.publisher
       fm["formats"] = [format_block]
