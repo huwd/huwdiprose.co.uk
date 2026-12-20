@@ -5,6 +5,14 @@
     narrow screens, which some browsers otherwise drop. %>
 <table class="book-table" role="table">
   <caption class="visually-hidden"><%= caption %></caption>
+  <%# A fixed-layout table takes its widths from the columns, not from the
+      hidden header row, so the widths are set here. %>
+  <colgroup>
+    <col class="book-table__title">
+    <col class="book-table__authors">
+    <col class="book-table__finished">
+    <col class="book-table__rating">
+  </colgroup>
   <thead class="visually-hidden" role="rowgroup">
     <tr role="row">
       <th scope="col" role="columnheader">Title</th>
