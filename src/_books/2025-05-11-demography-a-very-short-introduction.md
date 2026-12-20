@@ -1,6 +1,7 @@
 ---
 date_finished: 2025-05-11T17:38:00.000Z
-title: "Demography: A Very Short Introduction"
+title: "Demography"
+subtitle: "A Very Short Introduction"
 series: A Very Short Introduction
 series_entry: 565
 authors:

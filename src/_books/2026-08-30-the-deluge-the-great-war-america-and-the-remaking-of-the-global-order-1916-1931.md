@@ -1,6 +1,7 @@
 ---
 layout: book
-title: "The Deluge: The Great War, America and the Remaking of the Global Order, 1916-1931"
+title: "The Deluge"
+subtitle: "The Great War, America and the Remaking of the Global Order, 1916-1931"
 authors:
   - Adam Tooze
 work_iri: https://www.wikidata.org/wiki/Q60749018

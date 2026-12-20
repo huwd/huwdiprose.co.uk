@@ -1,6 +1,7 @@
 ---
 layout: book
-title: "Thinking in Systems: A Primer"
+title: "Thinking in Systems"
+subtitle: "A Primer"
 authors:
   - Donella H. Meadows
 work_iri: https://www.wikidata.org/wiki/Q111945826

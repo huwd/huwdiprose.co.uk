@@ -1,6 +1,7 @@
 ---
 layout: book
-title: 'The Wages of Destruction: The Making and Breaking of the Nazi Economy'
+title: "The Wages of Destruction"
+subtitle: "The Making and Breaking of the Nazi Economy"
 authors:
 - Adam Tooze
 work_iri: https://www.wikidata.org/wiki/Q7773186

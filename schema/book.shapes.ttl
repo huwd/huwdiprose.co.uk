@@ -35,7 +35,7 @@ hd:BookRecordShape
     sh:message "title is required and must be a single string (quote numeric titles)" ;
   ] ;
   sh:property [
-    sh:path hd:subtitle ; sh:name "subtitle" ;
+    sh:path <http://www.wikidata.org/prop/direct/P1680> ; sh:name "subtitle" ;
     sh:maxCount 1 ; sh:datatype xsd:string ;
   ] ;
   sh:property [

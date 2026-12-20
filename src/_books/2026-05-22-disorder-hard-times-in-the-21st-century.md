@@ -1,6 +1,7 @@
 ---
 layout: book
-title: "Disorder: Hard Times in the 21st Century"
+title: "Disorder"
+subtitle: "Hard Times in the 21st Century"
 authors:
   - Helen Thompson
 work_iri: https://www.wikidata.org/wiki/Q140206032

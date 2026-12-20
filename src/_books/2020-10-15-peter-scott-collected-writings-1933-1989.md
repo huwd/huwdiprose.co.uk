@@ -1,5 +1,6 @@
 ---
-title: "Peter Scott: Collected Writings, 1933-1989"
+title: "Peter Scott"
+subtitle: "Collected Writings, 1933-1989"
 authors:
   - Peter Scott
 formats:

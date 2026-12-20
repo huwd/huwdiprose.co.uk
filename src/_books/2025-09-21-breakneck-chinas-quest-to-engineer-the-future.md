@@ -1,6 +1,7 @@
 ---
 date_finished: 2025-09-21T00:32:00.000Z
-title: "Breakneck: China's Quest to Engineer the Future"
+title: "Breakneck"
+subtitle: "China's Quest to Engineer the Future"
 authors:
   - Dan Wang
 work_iri: https://www.wikidata.org/wiki/Q136335157
