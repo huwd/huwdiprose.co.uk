@@ -280,8 +280,25 @@ class ValidateBooksTest < Minitest::Test
     assert_empty results(VALID.merge("formats" => [FORMAT, hardback]))
   end
 
-  def test_format_with_only_an_edition_is_valid
-    assert_empty results(VALID.merge("formats" => [{ "edition_iri" => FORMAT["edition_iri"] }]))
+  def test_format_with_only_an_edition_warns_about_the_type
+    found = results(VALID.merge("formats" => [{ "edition_iri" => FORMAT["edition_iri"] }]))
+    assert_warning(/formats\[\]\.type is missing/, found)
+    assert_equal ["Warning"], found.map(&:first).uniq
+  end
+
+  def test_audiobook_without_an_asin_or_isbn_warns
+    found = results(VALID.merge("formats" => [FORMAT.reject { |k, _| k == "asin" }]))
+    assert_warning(/Audiobook entry has no asin or isbn13/, found)
+    assert_equal ["Warning"], found.map(&:first).uniq
+  end
+
+  def test_audiobook_with_only_an_isbn_conforms
+    assert_empty results(VALID.merge("formats" => [FORMAT.reject { |k, _| k == "asin" }.merge("isbn13" => "9781473569003")]))
+  end
+
+  def test_print_copy_needs_no_asin_or_isbn
+    hardback = { "type" => "Hardcover", "edition_iri" => "https://www.wikidata.org/wiki/Q123916558" }
+    assert_empty results(VALID.merge("formats" => [FORMAT, hardback]))
   end
 
   def test_format_with_only_a_type_just_warns_about_the_edition
