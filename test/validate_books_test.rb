@@ -307,6 +307,27 @@ class ValidateBooksTest < Minitest::Test
     assert_equal ["Warning"], found.map(&:first).uniq
   end
 
+  LECTURE = { "type" => "Lecture recording", "narrators" => ["Stafford Beer"],
+              "source" => "a home compilation of the 1973 broadcasts" }.freeze
+
+  def test_lecture_recording_with_a_source_and_no_edition_conforms
+    assert_empty results(VALID.merge("formats" => [LECTURE]))
+  end
+
+  def test_lecture_recording_needs_a_source
+    found = results(VALID.merge("formats" => [LECTURE.reject { |k, _| k == "source" }]))
+    assert_violation(/Lecture recording entry needs a source/, found)
+  end
+
+  def test_lecture_recording_takes_no_edition
+    found = results(VALID.merge("formats" => [LECTURE.merge("edition_iri" => FORMAT["edition_iri"])]))
+    assert_violation(/Lecture recording entry needs a source and no edition_iri/, found)
+  end
+
+  def test_other_entries_take_no_source
+    assert_violation(/other entries take no source/, results(with_format("source" => "a shop")))
+  end
+
   def test_format_needs_a_type_or_an_edition
     assert_violation(/needs a type or an edition_iri/, results(VALID.merge("formats" => [{ "asin" => "B07N4NW2XH" }])))
   end
