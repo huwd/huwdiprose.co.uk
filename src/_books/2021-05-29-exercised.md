@@ -13,6 +13,7 @@ formats:
     publisher:
       name: Penguin Audio
     edition_iri: https://www.wikidata.org/wiki/Q140237107
+    library_item_id: e91b6c6d-a803-4812-817e-86e376780f4d
 date_started: "2021-05-14T00:00:00Z"
 rating: 5
 work_iri: https://www.wikidata.org/wiki/Q117480240

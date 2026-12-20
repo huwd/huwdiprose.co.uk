@@ -14,6 +14,7 @@ formats:
     type: Audiobook
     publisher:
       name: HarperCollins
+    library_item_id: 4f9076b9-5e6d-47c6-8170-4096f2aaf91e
 title: Wuhan Diary
 subtitle: Dispatches from the Original Epicenter
 rating: 4

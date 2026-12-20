@@ -17,5 +17,6 @@ formats:
     publisher:
       name: Macmillan Audio
     type: Audiobook
+    library_item_id: 3d057ed9-c662-4853-991b-928cc50328a9
 ---
 

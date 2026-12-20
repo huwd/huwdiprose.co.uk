@@ -16,6 +16,7 @@ formats:
     publisher:
       name: Audible Studios
     edition_iri: https://www.wikidata.org/wiki/Q140236364
+    library_item_id: f2e83d22-5d15-43fb-9475-a2add2176708
 title: Will Save the Galaxy for Food
 rating: 3
 date: 2020-12-08

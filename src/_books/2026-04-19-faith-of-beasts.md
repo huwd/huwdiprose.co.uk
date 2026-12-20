@@ -14,6 +14,7 @@ formats:
     publisher:
       name: Recorded Books
     edition_iri: https://www.wikidata.org/wiki/Q140237469
+    library_item_id: 53ff16c1-6431-455a-9dbb-7a8aceb48ca9
 date_started: 2026-04-17T00:37:00.000Z
 rating: 3
 date: 2026-05-01

@@ -15,6 +15,7 @@ formats:
     type: Audiobook
     publisher:
       name: Orion Publishing Group
+    library_item_id: c8752017-0547-47ce-95b8-a574094761ab
 subtitle: The Witcher, Book 3
 title: Baptism of Fire
 rating: 2

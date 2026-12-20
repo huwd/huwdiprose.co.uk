@@ -14,5 +14,6 @@ formats:
     - Simon Vance
     runtime: 4 hours and 21 minutes
     type: Audiobook
+    library_item_id: 1cc3b6b4-df9b-478c-bc42-76506dc7eccb
 ---
 

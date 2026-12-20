@@ -15,6 +15,7 @@ formats:
     publisher:
       name: Hachette Audio UK
     edition_iri: https://www.wikidata.org/wiki/Q140237106
+    library_item_id: 6b9c8844-0f48-4021-b4e9-40900c25a18f
 title: Excession
 rating: 5
 ---

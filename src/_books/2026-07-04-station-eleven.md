@@ -18,6 +18,7 @@ formats:
     publisher:
       name: Picador
     type: Audiobook
+    library_item_id: 461fe33a-249d-4238-90fa-5c2e0fe48fc0
 ---
 
 I like science and speculative fiction as a cloudy mirror.

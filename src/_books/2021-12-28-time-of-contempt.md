@@ -15,6 +15,7 @@ formats:
     type: Audiobook
     publisher:
       name: Orion Publishing Group
+    library_item_id: 5b6aea78-acbe-4397-a7e1-bcce459b1f8e
 title: Time of Contempt
 rating: 3
 ---

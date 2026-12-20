@@ -17,6 +17,7 @@ formats:
     - Richard Higgins
     runtime: 2 hours and 53 minutes
     type: Audiobook
+    library_item_id: fae2ad2a-3c26-46a3-ac12-955ad444a37d
 ---
 
 A man speaks to an emperor about places that exist, or perhaps do not, or only in Kublai Khan's imagination, or only _because_ the Khan imagines them.

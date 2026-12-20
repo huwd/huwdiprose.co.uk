@@ -11,6 +11,7 @@ formats:
   - type: Audiobook
     narrators:
       - Peter Kenny
+    library_item_id: b44fd553-d5c2-4e45-ae7c-d8375026b664
 subtitle: The Witcher, Book 6
 title: Season of Storms
 rating: 4

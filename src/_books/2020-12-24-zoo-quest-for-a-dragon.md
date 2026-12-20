@@ -14,6 +14,7 @@ formats:
     publisher:
       name: BBC Worldwide Ltd
     edition_iri: https://www.wikidata.org/wiki/Q140236456
+    library_item_id: ce09af28-9055-48af-913c-c707166b9e80
 title: Zoo Quest for a Dragon
 rating: 5
 ---

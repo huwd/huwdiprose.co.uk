@@ -21,6 +21,7 @@ formats:
     publisher:
       name: Simon & Schuster Audio UK
     type: Audiobook
+    library_item_id: a03f6802-ed18-4635-9d31-7247727fcdca
 ---
 
 I found the introduction stark and a little off-puttingly polemic.

@@ -15,6 +15,7 @@ formats:
     publisher:
       name: BBC Worldwide Ltd
     edition_iri: https://www.wikidata.org/wiki/Q140236453
+    library_item_id: a869cecb-3338-464f-b0f5-8338b6ed42d0
 title: Quest under Capricorn
 rating: 5
 ---

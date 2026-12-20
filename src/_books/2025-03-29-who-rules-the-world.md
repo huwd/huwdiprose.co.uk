@@ -16,5 +16,6 @@ formats:
     publisher:
       name: Penguin Audio
     type: Audiobook
+    library_item_id: 5b15bafe-4293-4831-871a-d57c83edbafd
 ---
 

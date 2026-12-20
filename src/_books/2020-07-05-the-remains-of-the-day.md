@@ -14,6 +14,7 @@ formats:
     publisher:
       name: Faber & Faber
     edition_iri: https://www.wikidata.org/wiki/Q140236374
+    library_item_id: 48d161d1-6133-4a83-b3b3-bf3fdf57dee6
 title: The Remains of the Day
 rating: 4
 date: 2020-11-14

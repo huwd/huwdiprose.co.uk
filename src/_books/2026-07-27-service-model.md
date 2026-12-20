@@ -18,6 +18,7 @@ formats:
     publisher:
       name: Tor
     type: Audiobook
+    library_item_id: aee6947f-b0e6-403c-a089-392631b9cf69
 ---
 
 An odd, fun book.

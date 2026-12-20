@@ -16,6 +16,7 @@ formats:
     publisher:
       name: Audible Studios
     edition_iri: https://www.wikidata.org/wiki/Q140236373
+    library_item_id: 11ad8326-105b-4b14-98cd-08697ef8ed49
 title: The Collapsing Empire
 rating: 1
 date: 2020-11-06

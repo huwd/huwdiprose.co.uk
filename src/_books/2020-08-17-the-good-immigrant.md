@@ -32,6 +32,7 @@ formats:
     publisher:
       name: Random House Audiobooks
     edition_iri: https://www.wikidata.org/wiki/Q140236363
+    library_item_id: bffd3806-2989-4196-a90a-9efacdba5f08
 title: The Good Immigrant
 rating: 5
 date: 2020-12-21

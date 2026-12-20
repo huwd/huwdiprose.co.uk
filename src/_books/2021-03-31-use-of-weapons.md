@@ -15,6 +15,7 @@ formats:
     publisher:
       name: Hachette Audio UK
     edition_iri: https://www.wikidata.org/wiki/Q140237103
+    library_item_id: 2b9bb573-83b0-462f-9375-c9a4c3baf0fe
 title: Use of Weapons
 rating: 4
 ---

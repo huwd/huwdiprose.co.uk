@@ -14,6 +14,7 @@ formats:
     publisher:
       name: Penguin Audio
     edition_iri: https://www.wikidata.org/wiki/Q140236451
+    library_item_id: 313a4c51-9911-4947-b098-77ef046af863
 title: Atomic Habits
 rating: 3
 date: 2021-07-01

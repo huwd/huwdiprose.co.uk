@@ -16,6 +16,7 @@ formats:
     publisher:
       name: Bolinda Publishing Pty Ltd.
     edition_iri: https://www.wikidata.org/wiki/Q140236361
+    library_item_id: 33627bf8-2cfa-492b-8e2b-9a19a904f7c2
 title: Oryx and Crake
 rating: 5
 date: 2020-09-20

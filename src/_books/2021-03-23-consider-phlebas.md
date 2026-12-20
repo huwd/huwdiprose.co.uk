@@ -15,6 +15,7 @@ formats:
     publisher:
       name: Hachette Audio UK
     edition_iri: https://www.wikidata.org/wiki/Q140237099
+    library_item_id: d705b9e6-8ccf-4c8b-9411-43c00319d9b9
 title: Consider Phlebas
 rating: 4
 ---

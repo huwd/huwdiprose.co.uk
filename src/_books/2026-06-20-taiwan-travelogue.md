@@ -18,6 +18,7 @@ formats:
     publisher:
       name: Tantor Media
     type: Audiobook
+    library_item_id: 3fedaa96-3420-4e72-9ef1-462749c12df5
 ---
 
 I am a bit mystified by this book.

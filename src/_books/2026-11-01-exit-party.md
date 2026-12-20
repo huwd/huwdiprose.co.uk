@@ -24,6 +24,7 @@ formats:
     publisher:
       name: Picador
     type: Audiobook
+    library_item_id: 996e0066-c34c-4663-9d5b-8d13cd6f1851
 ---
 I really enjoyed Station Eleven, I bought Exit Party soon after finishing it.
 

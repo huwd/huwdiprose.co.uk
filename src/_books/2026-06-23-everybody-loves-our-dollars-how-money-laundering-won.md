@@ -18,6 +18,7 @@ formats:
     publisher:
       name: Weidenfeld & Nicolson
     type: Audiobook
+    library_item_id: 0c4cdc0f-3169-4379-8b67-d57bd4bb73c6
 ---
 
 I do like a Bullough book.

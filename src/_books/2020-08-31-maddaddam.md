@@ -18,6 +18,7 @@ formats:
     publisher:
       name: Bolinda Publishing Pty Ltd
     edition_iri: https://www.wikidata.org/wiki/Q140236413
+    library_item_id: d0bc3a22-5180-467e-bd90-53618587b8e0
 title: MaddAddam
 rating: 4
 date: 2020-09-20

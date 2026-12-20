@@ -18,4 +18,5 @@ formats:
     publisher:
       name: Hachette Audio UK
     edition_iri: https://www.wikidata.org/wiki/Q140237138
+    library_item_id: be555878-ad0b-4f4d-b9c0-b0f07e96c92c
 ---

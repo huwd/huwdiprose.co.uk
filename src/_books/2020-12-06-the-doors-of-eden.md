@@ -14,6 +14,7 @@ formats:
     publisher:
       name: Macmillan
     edition_iri: https://www.wikidata.org/wiki/Q140236419
+    library_item_id: e6bb5c16-831d-419b-a5a6-a8a9b89eefca
 title: The Doors of Eden
 rating: 5
 date: 2021-04-28

@@ -13,6 +13,7 @@ formats:
     publisher:
       name: Bloomsbury Publishing Plc
     edition_iri: https://www.wikidata.org/wiki/Q140236457
+    library_item_id: a802ede1-ba51-4aea-a390-eaff0454f820
 subtitle: Crossing the Lines That Divide Us
 title: The Book of Trespass
 rating: 4
