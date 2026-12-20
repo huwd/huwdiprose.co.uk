@@ -64,3 +64,71 @@
     width: 10rem;
   }
 }
+
+// Reading lists (src/_partials/_book_table.erb). On phones each book
+// stacks, as the list did; on wider screens it's a table laid out like
+// the old row of columns, with long titles and authors truncated.
+.listing .book-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 0.75rem;
+}
+
+.listing .book-table,
+.listing .book-table tbody,
+.listing .book-table tr,
+.listing .book-table th,
+.listing .book-table td {
+  display: block;
+}
+
+.listing .book-table tbody tr {
+  padding-bottom: 0.75rem;
+}
+
+.listing .book-table th,
+.listing .book-table td {
+  padding: 0;
+  text-align: left;
+  font-weight: normal;
+}
+
+// The generic .listing .title sizing is for the list layout; inside a
+// table cell the link just fills the cell.
+.listing .book-table a.title {
+  min-width: 0;
+  max-width: none;
+  width: auto;
+  margin: 0;
+}
+
+@media screen and (min-width: 40rem) {
+  .listing .book-table {
+    display: table;
+    table-layout: fixed;
+  }
+
+  .listing .book-table tbody { display: table-row-group; }
+  .listing .book-table tr { display: table-row; }
+
+  .listing .book-table th,
+  .listing .book-table td {
+    display: table-cell;
+    padding-bottom: 0.75rem;
+    vertical-align: top;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .listing .book-table .title {
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    padding-right: 1rem;
+  }
+
+  .listing .book-table .authors { width: 10rem; padding-right: 1rem; }
+  .listing .book-table td:nth-child(3) { width: 6rem; }
+  .listing .book-table .rating { width: 4.5rem; padding-left: 0.4rem; }
+}
