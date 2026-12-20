@@ -330,7 +330,7 @@ class ValidateBooksTest < Minitest::Test
   end
 
   def test_author_with_a_role_is_rejected
-    ["Michael Berry (translator)", "Elizabeth Chandler - translator", "John Schoeffel - Editor"].each do |name|
+    ["Michael Berry (translator)", "Elizabeth Chandler - translator", "John Schoeffel - Editor", "Ros Schwartz — Translator"].each do |name|
       found = results(with("authors" => ["Fang Fang", name]))
       assert_violation(/authors must be names only/, found)
     end

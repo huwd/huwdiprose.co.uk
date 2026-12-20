@@ -47,7 +47,7 @@ hd:BookRecordShape
   # Those people belong on the format, not among the authors.
   sh:property [
     sh:path schema:author ; sh:name "authors" ;
-    sh:pattern "^(?!.*(\\(\\s*|\\s-\\s*)(?i:translator|editor|narrator|illustrator|foreword|introduction)\\s*\\)?\\s*$)" ;
+    sh:pattern "^(?!.*(\\(\\s*|\\s[-–—]\\s*)(?i:translator|editor|narrator|illustrator|foreword|introduction)\\s*\\)?\\s*$)" ;
     sh:message "authors must be names only: put translators in formats[].translators, editors in formats[].editors and narrators in formats[].narrators" ;
   ] ;
   sh:property [ sh:path hd:series ; sh:name "series" ; sh:maxCount 1 ; sh:datatype xsd:string ] ;

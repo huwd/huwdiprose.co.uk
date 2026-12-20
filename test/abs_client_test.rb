@@ -15,6 +15,13 @@ class ABSClientTest < Minitest::Test
     assert_equal ["John Schoeffel"], found[:editors]
   end
 
+  def test_a_role_after_an_en_or_em_dash_is_split_too
+    found = people(["Jacqueline Harpman", "Ros Schwartz — Translator", "Jane Doe – editor"])
+    assert_equal ["Jacqueline Harpman"], found[:authors]
+    assert_equal ["Ros Schwartz"], found[:translators]
+    assert_equal ["Jane Doe"], found[:editors]
+  end
+
   def test_hyphenated_names_stay_authors
     assert_equal({ authors: ["Reni Eddo-Lodge"], translators: [], editors: [] }, people(["Reni Eddo-Lodge"]))
   end
