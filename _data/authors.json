@@ -246,6 +246,9 @@
       ]
     }
   },
+  "Chris Riccomini": {
+    "qid": "Q139479636"
+  },
   "Chris van Tulleken": {
     "qid": "Q16217672",
     "library_ids": {
@@ -507,6 +510,9 @@
   "Frances Pitt": {
     "qid": "Q19598646"
   },
+  "Francis Fukuyama": {
+    "qid": "Q186123"
+  },
   "Frederick P. Brooks": {
     "qid": "Q92609",
     "library_ids": {
@@ -678,6 +684,9 @@
         "abeed421-e0f5-4af9-8cb0-7ce99ef34aeb"
       ]
     }
+  },
+  "Italo Calvino": {
+    "qid": "Q154756"
   },
   "J. A. Baker": {
     "qid": "Q11865403",
@@ -1052,6 +1061,9 @@
       ]
     }
   },
+  "Michael A. Heller": {
+    "qid": "Q6831066"
+  },
   "Mick Herron": {
     "qid": "Q24929761",
     "library_ids": {
@@ -1245,6 +1257,9 @@
   "Peter Scott": {
     "qid": "Q731311"
   },
+  "Qntm": {
+    "qid": "Q106988964"
+  },
   "Quentin Tarantino": {
     "qid": "Q3772",
     "library_ids": {
@@ -1330,6 +1345,9 @@
         "4ce39b05-b6e8-44d9-9dec-c5aed33ef66d"
       ]
     }
+  },
+  "Robin Wigglesworth": {
+    "qid": "Q115861145"
   },
   "Rosie Collington": {
     "qid": "Q116872084",
@@ -1473,6 +1491,9 @@
       ]
     }
   },
+  "Stephen Witt": {
+    "qid": "Q30156588"
+  },
   "Steve Yegge": {
     "qid": "Q7614378",
     "library_ids": {
@@ -1488,6 +1509,9 @@
         "04c4e195-6add-4b5c-8e01-9b2892a75ae5"
       ]
     }
+  },
+  "Susan Sontag": {
+    "qid": "Q152824"
   },
   "Susanna Clarke": {
     "qid": "Q232772",
@@ -1636,5 +1660,8 @@
         "252c75aa-17ef-45ef-a78c-5e7bbb077dea"
       ]
     }
+  },
+  "Yoko Ogawa": {
+    "qid": "Q449473"
   }
 }
