@@ -36,6 +36,8 @@
         "library_item_id": "hd:libraryItem",
         "isbn13": "schema:isbn",
         "narrators": "schema:readBy",
+        "translators": "schema:translator",
+        "editors": "schema:editor",
         "runtime": "hd:runtime",
         "pages": "schema:numberOfPages",
         "language": "schema:inLanguage",
