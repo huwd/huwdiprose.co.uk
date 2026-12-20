@@ -68,10 +68,11 @@
 // Reading lists (src/_partials/_book_table.erb). On phones each book
 // stacks, as the list did; on wider screens it's a table laid out like
 // the old row of columns, with long titles and authors truncated.
+// The same margin the list had, not the general table margin.
 .listing .book-table {
   width: 100%;
   border-collapse: collapse;
-  margin-bottom: 0.75rem;
+  margin: 0.5em 0 0;
 }
 
 .listing .book-table,
@@ -121,6 +122,15 @@
     text-overflow: ellipsis;
   }
 
+  // The same widths as the list layout: a 15rem title and 10rem authors,
+  // each with a 1rem gap, then the date pushed right with the stars just
+  // after it.
+  .listing .book-table__title { width: 16rem; }
+  .listing .book-table__authors { width: 11rem; }
+  .listing .book-table__rating { width: 4.9rem; }
+
+  .listing .book-table .authors { padding-right: 1rem; }
+
   .listing .book-table .title {
     width: auto;
     min-width: 0;
@@ -128,7 +138,13 @@
     padding-right: 1rem;
   }
 
-  .listing .book-table .authors { width: 10rem; padding-right: 1rem; }
-  .listing .book-table td:nth-child(3) { width: 6rem; }
-  .listing .book-table .rating { width: 4.5rem; padding-left: 0.4rem; }
+  .listing .book-table time { margin-left: 0; }
+  .listing .book-table td:nth-child(3) { text-align: right; }
+  // Five stars are wider than the column, so they spill past its edge,
+  // as they did in the list, rather than being cut off.
+  .listing .book-table .rating {
+    padding-left: 0.4rem;
+    overflow: visible;
+    text-overflow: clip;
+  }
 }
