@@ -25,6 +25,7 @@ formats:
     language: English
     publisher:
       name: Mariner Books
+    edition_iri: https://www.wikidata.org/wiki/Q142846876
 ---
 
 A man speaks to an emperor about places that exist, or perhaps do not, or only in Kublai Khan's imagination, or only _because_ the Khan imagines them.
