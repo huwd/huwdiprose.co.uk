@@ -103,6 +103,7 @@ Before the first stage, read the frontmatter of a `_books/` file and check:
 
   Propose an item only if its description matches the book: the same author, and a book or literary work rather than a film, track or disambiguation page. Give its Q-id with the evidence (description, author, publication date). If nothing matches, say so: new work items are made by the author's own Wikidata flow, not by you.
 - `edition_iri` (inside each `formats` entry): never look one up or invent one. Audiobook editions are almost never on Wikidata, and a hardcover edition's IRI is not the audiobook's. If an entry has none, just note it.
+- `library_item_id` (inside each `formats` entry): the copy's ID in our own library, a GUID for an audiobook or a number for an ebook. Leave it as it is; never add or change one in a review.
 
 Then validate the frontmatter against the SHACL shapes (see "Validate before committing"):
 
