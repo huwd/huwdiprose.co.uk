@@ -110,7 +110,8 @@ paths by name. If a multi-book review in `_reviews/` lists the book in
 `books_reviewed`, update that URL to the new date too.
 
 For every **new** stub, open it and re-check title, authors, dates, and the
-`formats` entry look complete and plausible.
+`formats` entry look complete and plausible. The entry should carry the
+item's `library_item_id`, the GUID the script read it under.
 
 ## Step 5 — Rate newly finished books
 
