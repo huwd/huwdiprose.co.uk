@@ -236,14 +236,12 @@ hd:ReviewDatedShape
   ) ;
   sh:message "a 'review book' needs a date: (the review date sets its URL)" .
 
-# Each formats entry describes the copy that was read, so it should say what
-# kind of copy that was. An entry holding only an edition_iri is left over
-# from before the formats list. These only warn until the last such entries
-# are typed (#328); then the type becomes required.
+# Each formats entry describes the copy that was read, so it must say what
+# kind of copy that was. The last entries left over from before the formats
+# list, which held only an edition_iri, were typed in December 2026 (#328).
 hd:FormatTypedShape
   a sh:NodeShape ;
   sh:targetObjectsOf hd:format ;
-  sh:severity sh:Warning ;
   sh:property [ sh:path hd:formatType ; sh:minCount 1 ] ;
   sh:message "formats[].type is missing: say what kind of copy was read" .
 
