@@ -4,6 +4,7 @@ require 'yaml'
 require 'fileutils'
 require_relative 'support/helpers'
 require_relative 'support/abs_client'
+require_relative 'support/stub_check'
 
 # Syncs Audiobookshelf → src/_books/ stub files.
 #
@@ -64,6 +65,7 @@ class AbsBookSync
     @include_finished = include_finished
     @cutoff           = cutoff
     @abs              = ABSClient.new
+    @invalid          = []
   end
 
   def run
@@ -96,6 +98,8 @@ class AbsBookSync
       patches.each { |p| apply_patch(p) }
       puts "\nRe-run with --write to apply patches." unless @write
     end
+
+    report_invalid
   end
 
   private
@@ -165,14 +169,36 @@ class AbsBookSync
     puts "      #{r.authors.join(', ')}"
     puts "      → #{path}"
 
-    if @write
-      content = build_frontmatter(r, item)
+    content = build_frontmatter(r, item)
+    if invalid?(content, filename)
+      # Reported by invalid?; nothing is written.
+    elsif @write
       File.write(path, content)
       puts "      written"
     else
       puts "      [dry run]"
     end
     puts
+  end
+
+  # Validates a file's content before it is written (#292). Prints any
+  # violations and remembers the file, so the run ends with a failure.
+  def invalid?(content, filename)
+    found = StubCheck.violations(content, filename)
+    return false if found.empty?
+
+    @invalid << filename
+    puts "      not written: it breaks the book shapes"
+    found.each { |line| puts "        #{line}" }
+    true
+  end
+
+  def report_invalid
+    return if @invalid.empty?
+
+    warn "\n#{@invalid.size} file(s) not written, because they break schema/book.shapes.ttl:"
+    @invalid.each { |name| warn "  #{name}" }
+    exit 1
   end
 
   def build_frontmatter(record, item)
@@ -227,10 +253,13 @@ class AbsBookSync
     puts "      → #{path}"
     puts "      renamed to #{new_path}" if new_path != path
 
-    if @write
-      content = File.read(path)
-      patched = content.sub(/(date_started: (['"]).*?\2\n)/, "\\1date_finished: '#{finished_iso}'\n")
-      raise "date_started line not found in #{path} — patch not applied" if patched == content
+    content = File.read(path)
+    patched = content.sub(/(date_started: (['"]).*?\2\n)/, "\\1date_finished: '#{finished_iso}'\n")
+    raise "date_started line not found in #{path} — patch not applied" if patched == content
+
+    if invalid?(patched, File.basename(new_path))
+      # Reported by invalid?; nothing is written.
+    elsif @write
       raise "#{new_path} already exists — patch not applied" if new_path != path && File.exist?(new_path)
       File.write(path, patched)
       File.rename(path, new_path) if new_path != path

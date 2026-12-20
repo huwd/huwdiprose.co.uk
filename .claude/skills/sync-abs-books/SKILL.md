@@ -88,6 +88,14 @@ relying on the auto cutoff.
 
 ## Step 4 — Verify writes actually landed
 
+The script validates every stub and patch against `schema/book.shapes.ttl`
+before writing it, and writes nothing for a file that has a violation. It
+prints the violations under "not written" and exits non-zero at the end.
+Fix the cause in the script (or, for a genuine one-off, in the source
+data) and re-run; don't hand-write the file to get around the check. A
+finished stub without a rating is allowed through, because Step 5 adds the
+rating.
+
 Don't trust the script's stdout alone — confirm with git:
 
 ```bash
