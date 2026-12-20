@@ -124,7 +124,7 @@ Do not name the bookstore product or any of its API paths in commit messages, PR
 
 ### Validate before committing
 
-`scripts/validate_books.rb` checks a book's frontmatter against the SHACL shapes in `schema/book.shapes.ttl`. Before every commit that touches a `_books/` file, run it on that file:
+`scripts/validate_books.rb` checks book and review frontmatter against the SHACL shapes in `schema/book.shapes.ttl`, including that each `books_reviewed` entry in a `_reviews/` file names an existing book. Before every commit that touches a `_books/` or `_reviews/` file, run it on that file:
 
 ```bash
 bundle exec ruby scripts/validate_books.rb {file path}
@@ -348,7 +348,7 @@ Ask the user: "Would you like to continue to the next file?" If yes, repeat the 
 
 - Never commit directly to main. Always work on a branch.
 - Commit only the reviewed file. Do not touch `work_iri` or `edition_iri` unless the author picks a value you proposed in the pre-flight, and do not edit a `_books/` review's wording except to apply options the author picked (author-choice mode) or the amender's spelling and grammar fixes (direct mode).
-- Never commit a `_books/` file that has SHACL Violations; run `scripts/validate_books.rb` first (see "Validate before committing").
+- Never commit a `_books/` or `_reviews/` file that has SHACL Violations; run `scripts/validate_books.rb` first (see "Validate before committing").
 - Only the coordinator touches the `version` field, and only once per pass (Step 6). Unpublished reviews (not yet on main) stay at `1.0.0`.
 - Do not open a PR if no changes were made to the source file (i.e. no errors were found and no quotes were corrected). In that case, update the state registry and move on.
 - If any agent fails or produces unexpected output, stop and report the issue to the user rather than proceeding silently.

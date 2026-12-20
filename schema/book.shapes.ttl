@@ -1,7 +1,11 @@
-# SHACL shapes for book frontmatter (src/_books/*.md).
+# SHACL shapes for book and review frontmatter (src/_books/*.md and
+# src/_reviews/*.md).
 #
-# Spike. The frontmatter is mapped to RDF by schema/book.context.jsonld and
-# each book becomes one hd:BookRecord node. These shapes validate that graph.
+# The frontmatter is mapped to RDF by schema/book.context.jsonld. Each book
+# becomes one hd:BookRecord node: one reading of a work, whether or not it is
+# reviewed. Each file in src/_reviews/ becomes a schema:Review that points at
+# the books it covers. Books come first: only the review stores the link.
+# All the records are validated together as one graph.
 #
 # Severity:
 #   sh:Violation  the record is wrong or incomplete
@@ -106,7 +110,8 @@ hd:BookRecordShape
   sh:property [ sh:path hd:publishDate ; sh:name "date" ; sh:maxCount 1 ; sh:pattern "^[0-9]{4}-[0-9]{2}-[0-9]{2}" ] ;
   sh:property [ sh:path hd:published ; sh:name "published" ; sh:datatype xsd:boolean ] ;
   sh:property [ sh:path hd:redirectFrom ; sh:name "redirect_from" ; sh:pattern "^/" ] ;
-  sh:property [ sh:path hd:reviewUrl ; sh:name "review_url" ; sh:pattern "^/" ] ;
+  # Set by the validator: the book's file has review text below its frontmatter.
+  sh:property [ sh:path hd:hasReviewText ; sh:maxCount 1 ; sh:datatype xsd:boolean ] ;
 
   # One entry per copy read: a book read as ebook and hardback has two.
   sh:property [ sh:path hd:format ; sh:name "formats" ; sh:nodeKind sh:BlankNodeOrIRI ] ;
@@ -134,7 +139,55 @@ hd:BookRecordShape
   sh:property [ sh:path old:metadata ; sh:maxCount 0 ; sh:severity sh:Warning ;
     sh:message "metadata is deprecated: scrape bookkeeping" ] ;
   sh:property [ sh:path old:publisher_link ; sh:maxCount 0 ; sh:severity sh:Warning ;
-    sh:message "publisher_link is deprecated: a store search URL" ] .
+    sh:message "publisher_link is deprecated: a store search URL" ] ;
+  sh:property [ sh:path old:review_url ; sh:maxCount 0 ; sh:severity sh:Warning ;
+    sh:message "review_url is deprecated: a review lists its books in books_reviewed, and the link back is worked out from that" ] .
+
+# --- Reviews ---------------------------------------------------------------
+
+# A review in src/_reviews/: one document about one or more books. A review
+# written in a book's own file is not validated here: it is that book's text.
+hd:ReviewShape
+  a sh:NodeShape ;
+  sh:targetClass schema:Review ;
+  sh:closed true ;
+  sh:ignoredProperties ( rdf:type ) ;
+  sh:property [
+    sh:path schema:name ; sh:name "title" ;
+    sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+    sh:message "title is required and must be a single string" ;
+  ] ;
+  sh:property [
+    sh:path hd:publishDate ; sh:name "date" ;
+    sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^[0-9]{4}-[0-9]{2}-[0-9]{2}" ;
+    sh:message "a review needs a date: (the review date sets its URL)" ;
+  ] ;
+  sh:property [
+    sh:path schema:itemReviewed ; sh:name "books_reviewed" ; sh:minCount 1 ;
+    sh:message "books_reviewed must list at least one book" ;
+  ] ;
+  sh:property [
+    sh:path schema:itemReviewed ; sh:name "books_reviewed" ; sh:class hd:BookRecord ;
+    sh:message "books_reviewed must name existing books, each by its page path: /review/book/YYYY/MM/DD/slug/" ;
+  ] ;
+  sh:property [ sh:path hd:filenameDate ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:date ] ;
+  sh:property [ sh:path hd:layout ; sh:name "layout" ; sh:in ( "review" ) ] ;
+  sh:property [ sh:path hd:categories ; sh:name "categories" ; sh:in ( "review book" ) ] ;
+  sh:property [
+    sh:path hd:version ; sh:name "version" ;
+    sh:maxCount 1 ; sh:pattern "^[0-9]+\\.[0-9]+\\.[0-9]+$" ;
+  ] ;
+  sh:property [ sh:path hd:published ; sh:name "published" ; sh:datatype xsd:boolean ] ;
+  sh:property [ sh:path hd:redirectFrom ; sh:name "redirect_from" ; sh:pattern "^/" ] .
+
+# A book covered by a review in src/_reviews/ usually has no review text of
+# its own. Having both is allowed, but is more likely a mistake.
+hd:CoveredBookShape
+  a sh:NodeShape ;
+  sh:targetObjectsOf schema:itemReviewed ;
+  sh:severity sh:Warning ;
+  sh:not [ sh:property [ sh:path hd:hasReviewText ; sh:hasValue true ] ] ;
+  sh:message "this book has its own review text and is also covered by a review in src/_reviews/" .
 
 # Most filenames carry the start date, but 2025 files use the finish date and
 # the convention is undecided (issue #292). Until then this only warns. A shape of its own,
