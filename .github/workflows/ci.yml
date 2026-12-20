@@ -1,0 +1,69 @@
+# One job per check, so each can become a required status check later.
+# Job `name:` values are what rulesets require: keep them stable.
+#
+# Non-blocking for now (#292): a failing check posts a warning annotation
+# and the job still passes. To make a check blocking, delete its
+# `|| echo "::warning ..."` and add the job to a ruleset once it has
+# reported on main.
+#
+# No `on: paths:` filters: a required check that never runs blocks the PR.
+
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name == 'pull_request' && github.ref || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  test:
+    name: Unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: ruby/setup-ruby@v1.349.0
+        with:
+          bundler-cache: true
+
+      - run: >-
+          bundle exec rake test
+          || echo "::warning title=Unit tests failed::Some unit tests failed. Non-blocking for now; see the log."
+
+  validate-books:
+    name: Validate books
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+          # The pull request check compares against the base branch.
+          fetch-depth: 0
+
+      - uses: ruby/setup-ruby@v1.349.0
+        with:
+          bundler-cache: true
+
+      # On a pull request, check only the books it changes; on main, all.
+      - name: Validate changed books
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: >-
+          bundle exec rake "validate_changed_books[origin/${BASE_REF}]"
+          || echo "::warning title=Book violations::Some changed books break the shapes in schema/book.shapes.ttl. Non-blocking for now; see the log."
+
+      - name: Validate all books
+        if: github.event_name == 'push'
+        run: >-
+          bundle exec rake validate_books
+          || echo "::warning title=Book violations::Some books break the shapes in schema/book.shapes.ttl. Non-blocking for now; see the log."

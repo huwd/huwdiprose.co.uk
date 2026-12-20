@@ -5,6 +5,21 @@
 
 version: 2
 updates:
+  # Actions are locked in .github/workflows/actions.lock; Dependabot
+  # updates the lockfile in the same pull request as the workflow.
+  # Bumped by hand: the gh-actions-lock extension version pinned in
+  # .github/workflows/verify-pins.yml.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
+    groups:
+      github-actions-minor-and-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+
   - package-ecosystem: "bundler"
     directory: "/"
     schedule:
