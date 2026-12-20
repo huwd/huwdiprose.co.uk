@@ -10,6 +10,8 @@ ABSRecord = Struct.new(
   :subtitle,
   :authors,           # Array<String>
   :narrators,         # Array<String>
+  :translators,       # Array<String> — contributors Audible marks "- translator"
+  :editors,           # Array<String> — contributors Audible marks "- editor"
   :publisher,
   :published_date,    # Date or nil (note: ABS field is named publishedYear but contains full ISO date)
   :asin,
@@ -152,7 +154,7 @@ class ABSClient
       abs_id:           item["id"],
       title:            meta["title"],
       subtitle:         meta["subtitle"],
-      authors:          split_names(meta["authorName"]),
+      **people(split_names(meta["authorName"])),
       narrators:        split_names(meta["narratorName"]),
       publisher:        meta["publisher"],
       published_date:   parse_date(meta["publishedYear"] || meta["publishedDate"]),
@@ -201,7 +203,7 @@ class ABSClient
       abs_id:           item["id"],
       title:            meta["title"],
       subtitle:         meta["subtitle"],
-      authors:          split_names(meta["authorName"]),
+      **people(split_names(meta["authorName"])),
       narrators:        split_names(meta["narratorName"]),
       publisher:        meta["publisher"],
       published_date:   parse_date(meta["publishedYear"] || meta["publishedDate"]),
@@ -232,6 +234,19 @@ class ABSClient
     nil
   end
 
+  # Audible lists translators and editors among the authors, with their role
+  # appended: "Michael Berry (translator)" or "Elizabeth Chandler - translator".
+  ROLE_SUFFIX = /(?:\s*\(\s*(translator|editor)\s*\)|\s+-\s*(translator|editor))\s*\z/i
+
+  def people(names)
+    found = { authors: [], translators: [], editors: [] }
+    names.each do |name|
+      role = name.match(ROLE_SUFFIX)&.then { |m| (m[1] || m[2]).downcase }
+      role ? found[:"#{role}s"] << name.sub(ROLE_SUFFIX, "") : found[:authors] << name
+    end
+    found
+  end
+
   def split_names(str)
     return [] if str.nil? || str.strip.empty?
     str.split(/,\s*/).map(&:strip).reject(&:empty?)
@@ -248,7 +263,7 @@ class ABSClient
       abs_id:           item.dig("libraryItem", "id"),
       title:            meta["title"],
       subtitle:         meta["subtitle"],
-      authors:          Array(meta["authors"]).map { |a| a["name"] },
+      **people(Array(meta["authors"]).map { |a| a["name"] }),
       narrators:        Array(meta["narrators"]),
       publisher:        meta["publisher"],
       published_date:   parse_date(meta["publishedYear"]),

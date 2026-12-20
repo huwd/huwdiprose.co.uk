@@ -1,0 +1,21 @@
+# Tests for how scripts/support/abs_client.rb reads contributor names.
+#
+#   bundle exec ruby test/abs_client_test.rb
+
+require "minitest/autorun"
+require_relative "../scripts/support/abs_client"
+
+class ABSClientTest < Minitest::Test
+  def people(names) = ABSClient.allocate.send(:people, names)
+
+  def test_translators_and_editors_are_split_from_authors
+    found = people(["Andrzej Sapkowski", "David French - translator", "Michael Berry (Translator)", "John Schoeffel - editor"])
+    assert_equal ["Andrzej Sapkowski"], found[:authors]
+    assert_equal ["David French", "Michael Berry"], found[:translators]
+    assert_equal ["John Schoeffel"], found[:editors]
+  end
+
+  def test_hyphenated_names_stay_authors
+    assert_equal({ authors: ["Reni Eddo-Lodge"], translators: [], editors: [] }, people(["Reni Eddo-Lodge"]))
+  end
+end
