@@ -15,6 +15,7 @@ formats:
     publisher:
       name: Hachette Audio UK
     edition_iri: https://www.wikidata.org/wiki/Q140237104
+    library_item_id: 3dcfb87e-eb6f-4f81-bdaf-08bd2811c934
 title: The State of the Art
 rating: 4
 ---

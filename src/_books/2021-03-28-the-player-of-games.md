@@ -15,6 +15,7 @@ formats:
     publisher:
       name: Hachette Audio UK
     edition_iri: https://www.wikidata.org/wiki/Q140237101
+    library_item_id: 1cbc37a6-3b92-4425-b437-e9b73ba3e2fe
 title: The Player of Games
 rating: 4
 ---

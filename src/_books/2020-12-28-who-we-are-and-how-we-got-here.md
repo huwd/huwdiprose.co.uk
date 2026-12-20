@@ -14,6 +14,7 @@ formats:
     publisher:
       name: Blackstone Audio, Inc.
     edition_iri: https://www.wikidata.org/wiki/Q140236257
+    library_item_id: 193a01b0-0e52-4c98-ab62-1a3200132ace
 title: Who We Are and How We Got Here
 rating: 5
 date: 2021-04-28

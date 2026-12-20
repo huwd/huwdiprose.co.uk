@@ -16,6 +16,7 @@ formats:
     - Stephen Witt
     runtime: 10 hours and 17 minutes
     type: Audiobook
+    library_item_id: e7e2229c-6e48-4263-a09e-a1516afe777e
 ---
 
 This book collects evidence for a better story than it ends up telling. I could not love it for that reason. Yet I thought about it consistently through the weeks of November and December 2026. Its sudden relevance in late 2026 drew me to it, but what it seemed to show about our tech moguls stayed on my mind for longer.

@@ -15,5 +15,6 @@ formats:
     publisher:
       name: Blackstone Audio, Inc.
     type: Audiobook
+    library_item_id: d6438aac-7cfa-4cfc-b364-e2c9d90e465c
 ---
 

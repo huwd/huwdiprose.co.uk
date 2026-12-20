@@ -16,6 +16,7 @@ formats:
     publisher:
       name: Hachette Audio UK
     edition_iri: https://www.wikidata.org/wiki/Q140236372
+    library_item_id: b2e3a3bf-83b8-4597-9888-687278154f93
 title: Ancillary Mercy
 rating: 3
 date: 2020-11-07 00:15:00 +0100

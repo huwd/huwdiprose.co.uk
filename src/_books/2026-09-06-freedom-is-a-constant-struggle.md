@@ -17,6 +17,7 @@ formats:
     - Coleen Marlo
     runtime: 5 hours and 47 minutes
     type: Audiobook
+    library_item_id: 44ff3f46-1ae5-4e32-a725-12b1d8277801
 ---
 
 A fascinating chaser to [Hyperpolitics](/review/book/2026/11/08/hyperpolitics/).

@@ -14,6 +14,7 @@ formats:
     type: Audiobook
     publisher:
       name: Random House AudioBooks
+    library_item_id: 0f522c8e-4252-4c1e-b51d-72040616e98a
 title: The Fat Years
 rating: 3
 date: 2021-04-28

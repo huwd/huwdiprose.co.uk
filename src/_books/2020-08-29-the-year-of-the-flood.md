@@ -16,6 +16,7 @@ formats:
     publisher:
       name: Doubleday Nan A. Talese
     edition_iri: https://www.wikidata.org/wiki/Q140236411
+    library_item_id: a101ccc4-9004-40f6-8c1a-8b612bad9776
 title: The Year of the Flood
 rating: 4
 date: 2020-09-20

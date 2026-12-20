@@ -14,6 +14,7 @@ formats:
     publisher:
       name: Macmillan Digital Audio
     edition_iri: https://www.wikidata.org/wiki/Q140236415
+    library_item_id: 3e47003c-50a7-48f1-85c6-b7925d5df758
 title: Lovecraft Country
 rating: 4
 date: 2020-09-10

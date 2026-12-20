@@ -14,6 +14,7 @@ formats:
     publisher:
       name: Isis Publishing Ltd
     edition_iri: https://www.wikidata.org/wiki/Q140236447
+    library_item_id: 409caa26-59be-4194-adad-9900a231daa4
 title: The Song of Achilles
 rating: 5
 date: 2020-12-18

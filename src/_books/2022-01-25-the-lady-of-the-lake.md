@@ -16,6 +16,7 @@ formats:
     type: Audiobook
     publisher:
       name: Orion
+    library_item_id: 3f26ba52-39e3-42e0-abcc-ee913191cfb6
 subtitle: The Witcher, Book 5
 title: The Lady of the Lake
 rating: 3

@@ -15,6 +15,7 @@ formats:
     publisher:
       name: BBC Worldwide Ltd
     edition_iri: https://www.wikidata.org/wiki/Q140236452
+    library_item_id: 4a75df9f-552f-4f47-a30c-72091649e12c
 title: David Attenborough's New Life Stories
 rating: 5
 ---

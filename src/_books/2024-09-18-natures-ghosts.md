@@ -11,6 +11,7 @@ formats:
     narrators:
       - Emily Pennant-Rea
     edition_iri: https://www.wikidata.org/wiki/Q140237653
+    library_item_id: f6058533-50e8-417f-833b-e6128b099eb2
 date_started: "2024-08-28T00:00:00Z"
 rating: 5
 ---

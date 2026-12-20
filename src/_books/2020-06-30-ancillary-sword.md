@@ -16,6 +16,7 @@ formats:
     publisher:
       name: Hachette Audio UK
     edition_iri: https://www.wikidata.org/wiki/Q140236369
+    library_item_id: 93454459-1064-4e26-b9bc-b94dafda87d5
 title: Ancillary Sword
 rating: 3
 date: 2020-11-07 00:17:00 +0100

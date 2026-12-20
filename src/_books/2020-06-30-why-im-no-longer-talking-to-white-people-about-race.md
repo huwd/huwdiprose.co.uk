@@ -14,6 +14,7 @@ formats:
     publisher:
       name: Audible Studios for Bloomsbury
     edition_iri: https://www.wikidata.org/wiki/Q140236355
+    library_item_id: f69c5e70-83d4-46fd-99e3-0615ae5802e6
 title: Why I'm No Longer Talking to White People About Race
 rating: 5
 date: 2021-01-31

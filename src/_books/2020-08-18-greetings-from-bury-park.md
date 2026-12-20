@@ -14,6 +14,7 @@ formats:
     publisher:
       name: Whole Story Audio
     edition_iri: https://www.wikidata.org/wiki/Q140236376
+    library_item_id: e4b47e3f-1483-4121-b30b-828483d33204
 title: Greetings from Bury Park
 rating: 4
 date: 2021-01-31

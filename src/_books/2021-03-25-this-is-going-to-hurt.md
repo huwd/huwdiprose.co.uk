@@ -13,6 +13,7 @@ formats:
     publisher:
       name: Picador
     edition_iri: https://www.wikidata.org/wiki/Q140237100
+    library_item_id: 4e73207b-13ee-49c0-960b-84acd1cc50da
 date_started: "2021-03-23T00:00:00Z"
 rating: 4
 work_iri: https://www.wikidata.org/wiki/Q54488606

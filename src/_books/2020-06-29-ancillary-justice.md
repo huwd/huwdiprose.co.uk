@@ -16,6 +16,7 @@ formats:
     publisher:
       name: Hachette Audio UK
     edition_iri: https://www.wikidata.org/wiki/Q140236356
+    library_item_id: 1ad7342b-d3e8-44c5-b49e-d98c8f9d7305
 title: Ancillary Justice
 rating: 4
 date: 2020-11-07 00:11:00 +0100

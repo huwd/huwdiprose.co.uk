@@ -16,4 +16,5 @@ formats:
     publisher:
       name: Ascent Audio
     type: Audiobook
+    library_item_id: 173543be-e095-4ad4-8d21-ee47e4ff6522
 ---

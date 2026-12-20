@@ -15,6 +15,7 @@ formats:
     publisher:
       name: Hachette Audio UK
     edition_iri: https://www.wikidata.org/wiki/Q140237113
+    library_item_id: a47214c5-53c0-45dd-99bd-053f0b7286c9
 title: Inversions
 rating: 4
 ---

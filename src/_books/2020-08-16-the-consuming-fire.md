@@ -16,6 +16,7 @@ formats:
     publisher:
       name: Audible Studios
     edition_iri: https://www.wikidata.org/wiki/Q140236230
+    library_item_id: 5341b388-0aaa-4d76-b544-a3796c4dcc97
 title: The Consuming Fire
 rating: 2
 date: 2020-11-06

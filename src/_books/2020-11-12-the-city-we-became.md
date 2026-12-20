@@ -13,6 +13,7 @@ formats:
     publisher:
       name: Hachette Audio UK
     edition_iri: https://www.wikidata.org/wiki/Q140236417
+    library_item_id: 1ff2c91f-b6a9-4c8c-a260-03f66036e285
 title: The City We Became
 rating: 4
 date: 2021-01-31

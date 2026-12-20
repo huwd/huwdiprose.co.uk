@@ -16,6 +16,7 @@ formats:
     publisher:
       name: Hodder & Stoughton
     edition_iri: https://www.wikidata.org/wiki/Q140236446
+    library_item_id: a83b333e-c081-4bdd-947a-4a882d6fef32
 title: A Closed and Common Orbit
 rating: 3
 date: 2021-07-01

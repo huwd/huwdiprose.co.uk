@@ -18,6 +18,7 @@ formats:
     publisher:
       name: Penguin Audio
     type: Audiobook
+    library_item_id: d8748e0c-581b-4148-b29b-0a299fef69fd
 ---
 
 What is the relationship between who we are, and what we remember?

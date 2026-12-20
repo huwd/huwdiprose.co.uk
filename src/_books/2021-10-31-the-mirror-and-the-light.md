@@ -15,6 +15,7 @@ formats:
     publisher:
       name: W. F. Howes Ltd
     edition_iri: https://www.wikidata.org/wiki/Q140237118
+    library_item_id: 8cc1bbc4-1f60-44d6-a8c2-aaf4a0b40e2a
 title: The Mirror and the Light
 rating: 5
 ---

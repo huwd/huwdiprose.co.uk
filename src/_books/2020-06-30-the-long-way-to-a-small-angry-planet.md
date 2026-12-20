@@ -16,6 +16,7 @@ formats:
     publisher:
       name: Hodder & Stoughton
     edition_iri: https://www.wikidata.org/wiki/Q140236296
+    library_item_id: 908f2ec6-0b1a-45c2-9a3b-8b4e6dd0ea0a
 title: The Long Way to a Small, Angry Planet
 rating: 3
 date: 2020-11-14

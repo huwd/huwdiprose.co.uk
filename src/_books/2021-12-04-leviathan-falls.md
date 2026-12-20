@@ -16,6 +16,7 @@ formats:
     publisher:
       name: Recorded Books, Inc.
     edition_iri: https://www.wikidata.org/wiki/Q140237132
+    library_item_id: d7247218-8ea6-47c0-a75f-bca2897ff662
 title: Leviathan Falls
 rating: 4
 ---

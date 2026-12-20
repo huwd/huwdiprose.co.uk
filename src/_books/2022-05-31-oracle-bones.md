@@ -14,6 +14,7 @@ formats:
       name: Audible Studios
     language: English
     edition_iri: https://www.wikidata.org/wiki/Q140237140
+    library_item_id: f0f9164f-a431-4ff6-8f26-227ae1d6994f
 subtitle: A Journey Through Time in China
 title: Oracle Bones
 rating: 3

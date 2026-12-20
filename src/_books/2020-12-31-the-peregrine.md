@@ -14,6 +14,7 @@ formats:
     publisher:
       name: William Collins
     edition_iri: https://www.wikidata.org/wiki/Q140236460
+    library_item_id: fedc4766-a46b-4982-9034-5386b82ff357
 date_started: "2020-12-29T00:00:00Z"
 rating: 5
 work_iri: https://www.wikidata.org/wiki/Q117480103

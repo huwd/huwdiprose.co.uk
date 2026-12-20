@@ -13,6 +13,7 @@ formats:
     publisher:
       name: HarperCollins Publishers Limited
     edition_iri: https://www.wikidata.org/wiki/Q117480003
+    library_item_id: 5978108d-8185-4653-8103-229c7f550a21
 title: Life on Earth
 rating: 4
 date: 2021-04-14

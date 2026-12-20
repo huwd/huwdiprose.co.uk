@@ -14,6 +14,7 @@ formats:
     publisher:
       name: Penguin Audio
     edition_iri: https://www.wikidata.org/wiki/Q140236412
+    library_item_id: cca6c4cc-d3fa-4c5a-91ac-3b79e6ec8462
 title: Vesper Flights
 rating: 5
 date: 2020-09-15

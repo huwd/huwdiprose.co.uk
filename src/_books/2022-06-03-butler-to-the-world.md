@@ -14,6 +14,7 @@ formats:
       name: Hachette Audio UK
     language: English
     edition_iri: https://www.wikidata.org/wiki/Q140237141
+    library_item_id: 1d0ba4b2-efc3-47d9-b653-52622adcd128
 subtitle:
   How Britain Became the Servant of Tycoons, Tax Dodgers, Kleptocrats and
   Criminals

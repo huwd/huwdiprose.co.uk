@@ -17,6 +17,7 @@ formats:
     publisher:
       name: Whole Story Audiobooks
     edition_iri: https://www.wikidata.org/wiki/Q140236449
+    library_item_id: 19882709-728b-4550-b573-0890a7b995b0
 title: Bring Up the Bodies
 rating: 4
 ---

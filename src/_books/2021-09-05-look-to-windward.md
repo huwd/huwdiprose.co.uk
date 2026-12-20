@@ -14,6 +14,7 @@ formats:
     publisher:
       name: Hachette Audio UK
     edition_iri: https://www.wikidata.org/wiki/Q140237115
+    library_item_id: eddb2c17-9253-480c-a2b1-ab9f0511d775
 date_started: "2021-09-01T00:00:00Z"
 rating: 4
 work_iri: https://www.wikidata.org/wiki/Q884010

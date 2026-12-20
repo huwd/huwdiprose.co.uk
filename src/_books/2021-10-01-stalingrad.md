@@ -16,6 +16,7 @@ formats:
     type: Audiobook
     publisher:
       name: Penguin Audio
+    library_item_id: 47849b6e-c1f0-4a13-a9bd-bda0dc68797a
 title: Stalingrad
 rating: 4
 ---

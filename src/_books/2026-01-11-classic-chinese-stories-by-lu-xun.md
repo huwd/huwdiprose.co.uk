@@ -12,6 +12,7 @@ formats:
     publisher:
       name: The Lindsay Players
     edition_iri: https://www.wikidata.org/wiki/Q140237658
+    library_item_id: 08d30cb0-e80a-4a24-b591-099649d1b06d
 date_started: 2026-01-06T23:03:00.000+00:00
 rating: 5
 date: 2026-01-11

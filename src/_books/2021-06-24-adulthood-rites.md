@@ -15,6 +15,7 @@ formats:
     publisher:
       name: Audible Studios
     edition_iri: https://www.wikidata.org/wiki/Q140237109
+    library_item_id: e1c2d195-963a-4090-a216-d1768dc041d5
 title: Adulthood Rites
 rating: 4
 ---
