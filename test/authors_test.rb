@@ -34,6 +34,20 @@ class AuthorsTest < Minitest::Test
     assert_raises(ArgumentError) { authors.library_ids("Iain Banks", "podcasts") }
   end
 
+  def test_add_library_id_sorts_and_skips_duplicates
+    a = authors
+    assert a.add_library_id("Iain M. Banks", "audiobooks", "0000aaaa-0000-0000-0000-000000000000")
+    refute a.add_library_id("Iain M. Banks", "audiobooks", "0000aaaa-0000-0000-0000-000000000000")
+    assert_equal "0000aaaa-0000-0000-0000-000000000000", a.library_ids("Iain M. Banks", "audiobooks").first
+    assert a.add_library_id("Iain Banks", "ebooks", "57")
+    assert_equal ["57"], a.library_ids("Iain Banks", "ebooks")
+    assert_raises(ArgumentError) { a.add_library_id("Iain Banks", "podcasts", "1") }
+  end
+
+  def test_each_library_id
+    assert_equal [["Iain M. Banks", "audiobooks", "aeebb119-5afa-4da2-9cbc-de2a040e483a"]], authors.each_library_id.to_a
+  end
+
   def test_set_qid_keeps_library_ids
     a = authors
     a.set_qid("Iain M. Banks", "Q1")

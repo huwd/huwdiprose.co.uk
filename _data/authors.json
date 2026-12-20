@@ -1,486 +1,1172 @@
 {
   "Abdulrazak Gurnah": {
-    "qid": "Q317877"
+    "qid": "Q317877",
+    "library_ids": {
+      "audiobooks": [
+        "04acda34-1b50-4ffc-96c3-17f4116df016"
+      ]
+    }
   },
   "Adam Kay": {
-    "qid": "Q16220992"
+    "qid": "Q16220992",
+    "library_ids": {
+      "audiobooks": [
+        "aceed5b0-f31f-4f7e-bb10-a6c0618a04cc"
+      ]
+    }
   },
   "Adam Tooze": {
-    "qid": "Q351075"
+    "qid": "Q351075",
+    "library_ids": {
+      "audiobooks": [
+        "91419a96-1dd9-4d8b-ab6d-2cb0cbceac76"
+      ]
+    }
   },
   "Adrian Tchaikovsky": {
-    "qid": "Q4685389"
+    "qid": "Q4685389",
+    "library_ids": {
+      "audiobooks": [
+        "45182b52-3a7f-44c1-bff3-a1ef67db33ea"
+      ]
+    }
   },
   "Akala": {
-    "qid": "Q415502"
+    "qid": "Q415502",
+    "library_ids": {
+      "audiobooks": [
+        "1c6261d5-540f-4f7c-ae2b-3c65e4a24488"
+      ]
+    }
   },
   "Albert Camus": {
-    "qid": "Q34670"
+    "qid": "Q34670",
+    "library_ids": {
+      "audiobooks": [
+        "73425395-0c62-4d1e-9660-f271a3bee8f4"
+      ]
+    }
   },
   "Alice Roberts": {
-    "qid": "Q2836657"
+    "qid": "Q2836657",
+    "library_ids": {
+      "audiobooks": [
+        "79136a7a-c668-4187-8b69-e861d17246fd"
+      ]
+    }
   },
   "Amia Srinivasan": {
     "qid": "Q66501587"
   },
   "Andreas Malm": {
-    "qid": "Q5973460"
+    "qid": "Q5973460",
+    "library_ids": {
+      "audiobooks": [
+        "ecc60a12-9f43-4ccd-9a34-a44efbe9a858"
+      ]
+    }
   },
   "Andrew Krivak": {
-    "qid": "Q19661729"
+    "qid": "Q19661729",
+    "library_ids": {
+      "audiobooks": [
+        "2b28d4e2-16fc-4964-83ff-3ad8bab15f1f"
+      ]
+    }
   },
   "Andrzej Sapkowski": {
-    "qid": "Q312101"
+    "qid": "Q312101",
+    "library_ids": {
+      "audiobooks": [
+        "25f17f26-397a-4692-8019-f29ef9f73d73"
+      ]
+    }
   },
   "Andy Weir": {
-    "qid": "Q18590295"
+    "qid": "Q18590295",
+    "library_ids": {
+      "audiobooks": [
+        "09f514e5-6d6f-42fd-80f6-3024f7b58603"
+      ]
+    }
   },
   "Ann Leckie": {
-    "qid": "Q16204354"
+    "qid": "Q16204354",
+    "library_ids": {
+      "audiobooks": [
+        "f40a217a-457d-4c24-a38f-237846a29cd5"
+      ]
+    }
   },
   "Arjun Jayadev": {
-    "qid": "Q140196122"
+    "qid": "Q140196122",
+    "library_ids": {
+      "audiobooks": [
+        "186f14c6-96f9-4e2b-a3e3-83b4c2ce23a5"
+      ]
+    }
   },
   "Arkady Martine": {
-    "qid": "Q58640138"
+    "qid": "Q58640138",
+    "library_ids": {
+      "audiobooks": [
+        "66b4cf78-a1af-4d2e-8223-2642622e76b3"
+      ]
+    }
   },
   "Arthur C. Clarke": {
     "qid": "Q47087"
   },
   "Becky Chambers": {
-    "qid": "Q25298820"
+    "qid": "Q25298820",
+    "library_ids": {
+      "audiobooks": [
+        "7a4b8d04-3a3e-47a3-8aff-c1ba4918bb3d"
+      ]
+    }
   },
   "Ben Ansell": {
-    "qid": "Q20055455"
+    "qid": "Q20055455",
+    "library_ids": {
+      "audiobooks": [
+        "55a1663e-01bc-48ea-8ebd-f3037a639ecf"
+      ]
+    }
   },
   "Ben Hatke": {
     "qid": "Q32946532"
   },
   "Ben Tarnoff": {
-    "qid": "Q116938175"
+    "qid": "Q116938175",
+    "library_ids": {
+      "audiobooks": [
+        "c8030120-271c-498b-a362-7c46ef38b9ec"
+      ]
+    }
   },
   "Benedict Macdonald": {
-    "qid": "Q112552446"
+    "qid": "Q112552446",
+    "library_ids": {
+      "audiobooks": [
+        "c42e99b9-d0a9-4e78-94cf-30c65f2f9f65"
+      ]
+    }
   },
   "Bethany Jacobs": {
-    "qid": "Q123916493"
+    "qid": "Q123916493",
+    "library_ids": {
+      "audiobooks": [
+        "79457ee6-cb27-4b95-ba98-af45889733bb"
+      ]
+    }
   },
   "Blake Crouch": {
-    "qid": "Q20630583"
+    "qid": "Q20630583",
+    "library_ids": {
+      "audiobooks": [
+        "cbdf7bff-1b89-4dae-90e6-1d6135449709"
+      ]
+    }
   },
   "Bryan Talbot": {
     "qid": "Q2927188"
   },
   "Caroline Criado Perez": {
-    "qid": "Q14945692"
+    "qid": "Q14945692",
+    "library_ids": {
+      "audiobooks": [
+        "edbd550c-914c-4c31-ab0a-e84865d5ee2c"
+      ]
+    }
   },
   "Chan Koonchung": {
-    "qid": "Q8928926"
+    "qid": "Q8928926",
+    "library_ids": {
+      "audiobooks": [
+        "c33e97b0-b694-4d88-a198-88253c9a2a6b"
+      ]
+    }
   },
   "Charles Fernyhough": {
     "qid": "Q53551415"
   },
   "Cheon Myeong-kwan": {
-    "qid": "Q16168336"
+    "qid": "Q16168336",
+    "library_ids": {
+      "audiobooks": [
+        "a349353d-accf-460a-80ed-da2aee51b15a"
+      ]
+    }
   },
   "Chimamanda Ngozi Adichie": {
-    "qid": "Q230141"
+    "qid": "Q230141",
+    "library_ids": {
+      "audiobooks": [
+        "6b8941a4-78d0-4b2d-b31a-eecd7cfc99d9"
+      ]
+    }
   },
   "China Mieville": {
-    "qid": "Q319196"
+    "qid": "Q319196",
+    "library_ids": {
+      "audiobooks": [
+        "61a881a8-a14b-47ae-8f38-f137900fe1b5"
+      ]
+    }
   },
   "China Miéville": {
-    "qid": "Q319196"
+    "qid": "Q319196",
+    "library_ids": {
+      "audiobooks": [
+        "61a881a8-a14b-47ae-8f38-f137900fe1b5",
+        "d97cc098-8a9b-4c9e-862b-5fc317098750"
+      ]
+    }
   },
   "Chris Packham": {
-    "qid": "Q5107671"
+    "qid": "Q5107671",
+    "library_ids": {
+      "audiobooks": [
+        "84370a63-3587-440c-bfc5-f8f180cd99eb"
+      ]
+    }
   },
   "Chris van Tulleken": {
-    "qid": "Q16217672"
+    "qid": "Q16217672",
+    "library_ids": {
+      "audiobooks": [
+        "34b28d03-24e5-431d-bb8c-4372cad8bf80"
+      ]
+    }
   },
   "Cixin Liu": {
-    "qid": "Q607588"
+    "qid": "Q607588",
+    "library_ids": {
+      "audiobooks": [
+        "4a1e3064-7625-49e2-82b4-49ae9e20ea52"
+      ]
+    }
   },
   "Claire North": {
-    "qid": "Q526761"
+    "qid": "Q526761",
+    "library_ids": {
+      "audiobooks": [
+        "0b80e948-607b-4cda-909c-5061d59b1d81"
+      ]
+    }
   },
   "Cliff Tan": {
     "qid": "Q122070715"
   },
   "Cory Doctorow": {
-    "qid": "Q110436"
+    "qid": "Q110436",
+    "library_ids": {
+      "audiobooks": [
+        "edd3ed0e-f6f4-4689-8563-41511daa4cc8"
+      ]
+    }
   },
   "Dan Davies": {
-    "qid": "Q130898863"
+    "qid": "Q130898863",
+    "library_ids": {
+      "audiobooks": [
+        "00854d2e-9231-4c5d-aee1-2b279e6c8e40"
+      ]
+    }
   },
   "Dan Powell": {
     "qid": "Q114051761"
   },
   "Dan Wang": {
-    "qid": "Q125470280"
+    "qid": "Q125470280",
+    "library_ids": {
+      "audiobooks": [
+        "eb111bf8-bcc0-496c-823d-f8edebcb9766"
+      ]
+    }
   },
   "Daniel Kehlmann": {
-    "qid": "Q57477"
+    "qid": "Q57477",
+    "library_ids": {
+      "audiobooks": [
+        "842559f5-e041-43c2-8876-ab40f3c80006"
+      ]
+    }
   },
   "Daniel Lieberman": {
-    "qid": "Q16195648"
+    "qid": "Q16195648",
+    "library_ids": {
+      "audiobooks": [
+        "58d83eea-43ea-40b2-a560-1f7242f3e0ff"
+      ]
+    }
   },
   "David Attenborough": {
-    "qid": "Q183337"
+    "qid": "Q183337",
+    "library_ids": {
+      "audiobooks": [
+        "63da891d-14f5-477d-8bff-21bcc92b55e9"
+      ]
+    }
   },
   "David Grann": {
-    "qid": "Q4354395"
+    "qid": "Q4354395",
+    "library_ids": {
+      "audiobooks": [
+        "d5843ded-52a7-4b4d-956c-110321096950"
+      ]
+    }
   },
   "David Heinemeier Hansson": {
     "qid": "Q719413"
   },
   "David McComb": {
-    "qid": "Q93432342"
+    "qid": "Q93432342",
+    "library_ids": {
+      "audiobooks": [
+        "8d09588f-98c0-4c29-a69f-5e1b50629c86"
+      ]
+    }
   },
   "David Omand": {
-    "qid": "Q5238228"
+    "qid": "Q5238228",
+    "library_ids": {
+      "audiobooks": [
+        "d9beb55a-ec63-4ee4-9ee7-a99bc1c26c1b"
+      ]
+    }
   },
   "David Reich": {
-    "qid": "Q5238967"
+    "qid": "Q5238967",
+    "library_ids": {
+      "audiobooks": [
+        "2e3e6ade-1905-4b39-b8f5-f0b5db7f0134"
+      ]
+    }
   },
   "David Spiegelhalter": {
-    "qid": "Q3709231"
+    "qid": "Q3709231",
+    "library_ids": {
+      "audiobooks": [
+        "8e7472c6-bff4-4064-9894-a5e437f40d90"
+      ]
+    }
   },
   "Delia Owens": {
-    "qid": "Q62112277"
+    "qid": "Q62112277",
+    "library_ids": {
+      "audiobooks": [
+        "57d36e21-d46a-4c4b-9e3a-1f6e50d29fbd"
+      ]
+    }
   },
   "Derek Gow": {
-    "qid": "Q109296949"
+    "qid": "Q109296949",
+    "library_ids": {
+      "audiobooks": [
+        "a1f54629-4369-4b09-808f-9e93fe5c277b"
+      ]
+    }
   },
   "Derek Thompson": {
-    "qid": "Q45099198"
+    "qid": "Q45099198",
+    "library_ids": {
+      "audiobooks": [
+        "e8b41661-12b3-4c2c-b24b-a11e32c62325"
+      ]
+    }
   },
   "Desmond Hawkins": {
     "qid": "Q5264736"
   },
   "Dieter Helm": {
-    "qid": "Q5275092"
+    "qid": "Q5275092",
+    "library_ids": {
+      "audiobooks": [
+        "2b976a71-14c3-4245-9215-5b68c693e501"
+      ]
+    }
   },
   "Donella H. Meadows": {
-    "qid": "Q271226"
+    "qid": "Q271226",
+    "library_ids": {
+      "audiobooks": [
+        "ce46b757-148f-44a9-8e51-2b1a0a35809a"
+      ]
+    }
   },
   "Donella Meadows": {
     "qid": "Q271226"
   },
   "Dr. Mark Avery": {
-    "qid": "Q59261371"
+    "qid": "Q59261371",
+    "library_ids": {
+      "audiobooks": [
+        "8333fdbd-6aee-441b-bce8-f1f5d2c7c107"
+      ]
+    }
   },
   "E. P. Thompson": {
     "qid": "Q434160"
   },
   "Ed Conway": {
-    "qid": "Q13522462"
+    "qid": "Q13522462",
+    "library_ids": {
+      "audiobooks": [
+        "f4974006-6498-4e09-a0ba-e1e4f2ec38b3"
+      ]
+    }
   },
   "Elena Ferrante": {
-    "qid": "Q368127"
+    "qid": "Q368127",
+    "library_ids": {
+      "audiobooks": [
+        "e9da9750-8226-4b86-bd6a-7a0b33e77c38"
+      ]
+    }
   },
   "Eliot Higgins": {
-    "qid": "Q16218443"
+    "qid": "Q16218443",
+    "library_ids": {
+      "audiobooks": [
+        "ef9103d8-f449-468f-9cd0-6c1ec4ab6470"
+      ]
+    }
   },
   "Ellie Middleton": {
-    "qid": "Q136799873"
+    "qid": "Q136799873",
+    "library_ids": {
+      "audiobooks": [
+        "963de8ad-9d2d-4d59-b1a0-41594466c776"
+      ]
+    }
   },
   "Emily St. John Mandel": {
-    "qid": "Q3052385"
+    "qid": "Q3052385",
+    "library_ids": {
+      "audiobooks": [
+        "f37c8349-e875-4bee-9d20-c8ebcd94c542"
+      ]
+    }
   },
   "Emmanuel Carrère": {
-    "qid": "Q713747"
+    "qid": "Q713747",
+    "library_ids": {
+      "audiobooks": [
+        "296055be-6c1a-4f7b-9e55-aa94e24763fc"
+      ]
+    }
   },
   "Eric Hobsbawm": {
-    "qid": "Q34933"
+    "qid": "Q34933",
+    "library_ids": {
+      "audiobooks": [
+        "8ca12f57-58b4-4af6-82d7-3c656b4f5840"
+      ]
+    }
   },
   "Ezra Klein": {
-    "qid": "Q605"
+    "qid": "Q605",
+    "library_ids": {
+      "audiobooks": [
+        "4d9feb4b-3dd0-4c41-b4e2-48b78673179b"
+      ]
+    }
   },
   "Fang Fang": {
-    "qid": "Q275139"
+    "qid": "Q275139",
+    "library_ids": {
+      "audiobooks": [
+        "d3cec05f-5652-42f9-8460-960165643911"
+      ]
+    }
   },
   "Ferdia Lennon": {
-    "qid": "Q127163836"
+    "qid": "Q127163836",
+    "library_ids": {
+      "audiobooks": [
+        "2e0f96b3-44f4-4031-931d-c78b0450c84c"
+      ]
+    }
   },
   "Frances Pitt": {
     "qid": "Q19598646"
   },
   "Frederick P. Brooks": {
-    "qid": "Q92609"
+    "qid": "Q92609",
+    "library_ids": {
+      "audiobooks": [
+        "6de366a6-49ca-486e-93d3-d64acc920706"
+      ]
+    }
   },
   "Fyodor Dostoevsky": {
-    "qid": "Q991"
+    "qid": "Q991",
+    "library_ids": {
+      "audiobooks": [
+        "27862da5-e288-4a5f-af98-5211d53c2433"
+      ]
+    }
   },
   "G. K. Yeates": {
     "qid": "Q108575817"
   },
   "Gavin Thurston": {
-    "qid": "Q3758995"
+    "qid": "Q3758995",
+    "library_ids": {
+      "audiobooks": [
+        "d6a8ba2e-350f-461d-a74b-13f80ed7071c"
+      ]
+    }
   },
   "Gene Kim": {
-    "qid": "Q5531290"
+    "qid": "Q5531290",
+    "library_ids": {
+      "audiobooks": [
+        "b8d29573-c817-4987-8be7-5b3ecef99f74"
+      ]
+    }
   },
   "Genevieve Gornichec": {
-    "qid": "Q115616055"
+    "qid": "Q115616055",
+    "library_ids": {
+      "audiobooks": [
+        "127ca9ec-8279-45d8-9e22-41e5669b3d26"
+      ]
+    }
   },
   "George Monbiot": {
-    "qid": "Q390147"
+    "qid": "Q390147",
+    "library_ids": {
+      "audiobooks": [
+        "b688ead2-19c2-40ea-baa9-67840dcb5c3e"
+      ]
+    }
   },
   "George Orwell": {
-    "qid": "Q3335"
+    "qid": "Q3335",
+    "library_ids": {
+      "audiobooks": [
+        "f2eb9117-0ede-4558-aba2-8498948f22e9"
+      ]
+    }
   },
   "Guy Shrubsole": {
-    "qid": "Q86919836"
+    "qid": "Q86919836",
+    "library_ids": {
+      "audiobooks": [
+        "9f4b5027-4569-4226-b882-bd0897b0e46a"
+      ]
+    }
   },
   "Ha-Joon Chang": {
-    "qid": "Q32729"
+    "qid": "Q32729",
+    "library_ids": {
+      "audiobooks": [
+        "eb5f2696-9b4b-4854-8994-18f1dd04dc4e"
+      ]
+    }
   },
   "Han Kang": {
-    "qid": "Q5646626"
+    "qid": "Q5646626",
+    "library_ids": {
+      "audiobooks": [
+        "3be17df7-ce8d-448f-9ecc-bb8a9e2e3b24"
+      ]
+    }
   },
   "Hannah Arendt": {
     "qid": "Q60025"
   },
   "Hannah Ritchie": {
-    "qid": "Q96139192"
+    "qid": "Q96139192",
+    "library_ids": {
+      "audiobooks": [
+        "22ed1f18-82e0-4f69-ae48-dc9873e9de90"
+      ]
+    }
   },
   "Helen Macdonald": {
-    "qid": "Q18921880"
+    "qid": "Q18921880",
+    "library_ids": {
+      "audiobooks": [
+        "00bbf412-a344-4f2d-a7b2-40201f29d8d1"
+      ]
+    }
   },
   "Helen Thompson": {
-    "qid": "Q97476503"
+    "qid": "Q97476503",
+    "library_ids": {
+      "audiobooks": [
+        "05e5840f-8c09-4b8f-b988-fab3fabfeb23"
+      ]
+    }
   },
   "Herman Melville": {
-    "qid": "Q4985"
+    "qid": "Q4985",
+    "library_ids": {
+      "audiobooks": [
+        "6a544a9b-1e2d-4003-a553-309d1ec5aa1b"
+      ]
+    }
   },
   "Herman Pontzer": {
-    "qid": "Q89737724"
+    "qid": "Q89737724",
+    "library_ids": {
+      "audiobooks": [
+        "0a749859-d145-4180-8052-e4a6ceacd366"
+      ]
+    }
   },
   "Hilary Cottam": {
     "qid": "Q5760932"
   },
   "Hilary Mantel": {
-    "qid": "Q465700"
+    "qid": "Q465700",
+    "library_ids": {
+      "audiobooks": [
+        "9c22027e-5b4c-4fff-9acf-56d2a1c2d7f4"
+      ]
+    }
   },
   "Hussein Agha": {
-    "qid": "Q140601324"
+    "qid": "Q140601324",
+    "library_ids": {
+      "audiobooks": [
+        "c8a43dc9-53d1-4f81-86da-ec2447d5ab52"
+      ]
+    }
   },
   "Iain M. Banks": {
-    "qid": "Q312579"
+    "qid": "Q312579",
+    "library_ids": {
+      "audiobooks": [
+        "aeebb119-5afa-4da2-9cbc-de2a040e483a"
+      ]
+    }
   },
   "Ian Carter": {
     "qid": "Q114051732"
   },
   "Isabel Hardman": {
-    "qid": "Q18216844"
+    "qid": "Q18216844",
+    "library_ids": {
+      "audiobooks": [
+        "024be641-1e6d-4c99-bf12-544f4f2e5bd1"
+      ]
+    }
   },
   "Isabella Tree": {
-    "qid": "Q26935201"
+    "qid": "Q26935201",
+    "library_ids": {
+      "audiobooks": [
+        "abeed421-e0f5-4af9-8cb0-7ce99ef34aeb"
+      ]
+    }
   },
   "J. A. Baker": {
-    "qid": "Q11865403"
+    "qid": "Q11865403",
+    "library_ids": {
+      "audiobooks": [
+        "51e26047-8598-4b0a-a929-50a083e1c9f6"
+      ]
+    }
   },
   "J. W. Mason": {
-    "qid": "Q140196099"
+    "qid": "Q140196099",
+    "library_ids": {
+      "audiobooks": [
+        "5c5a5515-3868-4d46-9e1c-8127a5467f10"
+      ]
+    }
   },
   "Jacqueline Harpman": {
-    "qid": "Q371922"
+    "qid": "Q371922",
+    "library_ids": {
+      "audiobooks": [
+        "78670f55-1179-413d-a5db-528d7f671461"
+      ]
+    }
   },
   "James Baldwin": {
-    "qid": "Q273210"
+    "qid": "Q273210",
+    "library_ids": {
+      "audiobooks": [
+        "2c883ad4-04b7-4f3b-a1c9-e618e476e8e8"
+      ]
+    }
   },
   "James Clear": {
-    "qid": "Q98178306"
+    "qid": "Q98178306",
+    "library_ids": {
+      "audiobooks": [
+        "22ab95f0-95d9-4b5d-9be9-c23cc2c86d7a"
+      ]
+    }
   },
   "James Fisher": {
     "qid": "Q1680386"
   },
   "James Plunkett": {
-    "qid": "Q136799726"
+    "qid": "Q136799726",
+    "library_ids": {
+      "audiobooks": [
+        "1eeb1460-5bee-4ebb-9c26-7815242c92a8"
+      ]
+    }
   },
   "James S. A. Corey": {
-    "qid": "Q6142591"
+    "qid": "Q6142591",
+    "library_ids": {
+      "audiobooks": [
+        "13055f72-e3fc-4066-8a1a-30b745317e56"
+      ]
+    }
   },
   "James S.A. Corey": {
-    "qid": "Q6142591"
+    "qid": "Q6142591",
+    "library_ids": {
+      "audiobooks": [
+        "13055f72-e3fc-4066-8a1a-30b745317e56"
+      ]
+    }
   },
   "James Salzman": {
-    "qid": "Q47029804"
+    "qid": "Q47029804",
+    "library_ids": {
+      "audiobooks": [
+        "883fc7d6-a999-41d7-8e0e-33ba156811da"
+      ]
+    }
   },
   "Jason Fried": {
     "qid": "Q23795888"
   },
   "Jennifer Pahlka": {
-    "qid": "Q6178697"
+    "qid": "Q6178697",
+    "library_ids": {
+      "audiobooks": [
+        "f089b111-5c6e-417d-bfd8-23a691f0031b"
+      ]
+    }
   },
   "Jerry Fishenden": {
     "qid": "Q6183570"
   },
   "Jez Humble": {
-    "qid": "Q63313256"
+    "qid": "Q63313256",
+    "library_ids": {
+      "audiobooks": [
+        "b7233885-3785-4dbb-974d-ddd032b875a0"
+      ]
+    }
   },
   "Jimmy Wales": {
-    "qid": "Q181"
+    "qid": "Q181",
+    "library_ids": {
+      "audiobooks": [
+        "58a0ee17-4564-49c3-897c-01e3690c450f"
+      ]
+    }
   },
   "John Barlee": {
     "qid": "Q108538593"
   },
   "John Green": {
-    "qid": "Q630446"
+    "qid": "Q630446",
+    "library_ids": {
+      "audiobooks": [
+        "3cbcc07a-9d7d-4364-9633-e929e9b41d16"
+      ]
+    }
   },
   "John Hawks": {
-    "qid": "Q15130741"
+    "qid": "Q15130741",
+    "library_ids": {
+      "audiobooks": [
+        "90ce7d6a-0c3b-4a28-b461-4e0ab2084111"
+      ]
+    }
   },
   "John Scalzi": {
-    "qid": "Q277308"
+    "qid": "Q277308",
+    "library_ids": {
+      "audiobooks": [
+        "b4dd60b2-d8dd-42a4-952b-a98476a2d5d1"
+      ]
+    }
   },
   "John le Carré": {
-    "qid": "Q209641"
+    "qid": "Q209641",
+    "library_ids": {
+      "audiobooks": [
+        "b116a670-5ae1-4ded-9bbd-b3c51b536c65"
+      ]
+    }
   },
   "Jonathan Coe": {
     "qid": "Q734278"
   },
   "Jonathan Haidt": {
-    "qid": "Q845573"
+    "qid": "Q845573",
+    "library_ids": {
+      "audiobooks": [
+        "ec0c4c4f-0984-451c-9aa8-889b854c9fa9"
+      ]
+    }
   },
   "Karen Hao": {
-    "qid": "Q106111546"
+    "qid": "Q106111546",
+    "library_ids": {
+      "audiobooks": [
+        "d78ba876-9206-48fa-8231-9a92fef9ab52"
+      ]
+    }
   },
   "Kate Fox": {
-    "qid": "Q6375498"
+    "qid": "Q6375498",
+    "library_ids": {
+      "audiobooks": [
+        "5a246985-f023-4e1c-ac80-a748490c7347"
+      ]
+    }
   },
   "Kazuo Ishiguro": {
-    "qid": "Q272855"
+    "qid": "Q272855",
+    "library_ids": {
+      "audiobooks": [
+        "03cea08c-c060-4fa2-8161-4b269e009ba4"
+      ]
+    }
   },
   "Ken Liu": {
-    "qid": "Q151720"
+    "qid": "Q151720",
+    "library_ids": {
+      "audiobooks": [
+        "00038f70-4827-4ac6-bc0c-a05196783b7d"
+      ]
+    }
   },
   "Kim Stanley Robinson": {
-    "qid": "Q130779"
+    "qid": "Q130779",
+    "library_ids": {
+      "audiobooks": [
+        "124c55b7-512a-482f-920a-74015ae841ad"
+      ]
+    }
   },
   "Kristen Ghodsee": {
-    "qid": "Q6437793"
+    "qid": "Q6437793",
+    "library_ids": {
+      "audiobooks": [
+        "5e9b5919-4d51-4c65-a223-309d97186965"
+      ]
+    }
   },
   "Laura Bates": {
-    "qid": "Q17579877"
+    "qid": "Q17579877",
+    "library_ids": {
+      "audiobooks": [
+        "71675909-0f36-4a07-a950-98ae0ca0ff9d"
+      ]
+    }
   },
   "Laura Spinney": {
-    "qid": "Q30152437"
+    "qid": "Q30152437",
+    "library_ids": {
+      "audiobooks": [
+        "260d2eaa-9cbd-4262-aa93-efab804ec507"
+      ]
+    }
   },
   "Lea Ypi": {
-    "qid": "Q109453577"
+    "qid": "Q109453577",
+    "library_ids": {
+      "audiobooks": [
+        "9dd8cb27-2e25-4430-9d86-381fb162108a"
+      ]
+    }
   },
   "Lee Berger": {
-    "qid": "Q54554302"
+    "qid": "Q54554302",
+    "library_ids": {
+      "audiobooks": [
+        "426a13a2-7ddd-4cf3-9a87-34123e4a1bb1"
+      ]
+    }
   },
   "Lu Xun": {
-    "qid": "Q23114"
+    "qid": "Q23114",
+    "library_ids": {
+      "audiobooks": [
+        "da8b4ea2-2171-4fcd-a923-6edd05427a25"
+      ]
+    }
   },
   "Lyndsey Stonebridge": {
-    "qid": "Q56686049"
+    "qid": "Q56686049",
+    "library_ids": {
+      "audiobooks": [
+        "b268b878-fd41-49be-acf3-607b0ef3f404"
+      ]
+    }
   },
   "Madeline Miller": {
-    "qid": "Q469349"
+    "qid": "Q469349",
+    "library_ids": {
+      "audiobooks": [
+        "b63591ce-3dba-46b0-861e-7821d21f03a1"
+      ]
+    }
   },
   "Margaret Atwood": {
-    "qid": "Q183492"
+    "qid": "Q183492",
+    "library_ids": {
+      "audiobooks": [
+        "b2b1c4b8-b658-4fb6-a7d3-740e95dfd548"
+      ]
+    }
   },
   "Mariana Mazzucato": {
-    "qid": "Q15127513"
+    "qid": "Q15127513",
+    "library_ids": {
+      "audiobooks": [
+        "a7002b01-3e16-4008-b87a-12ac1b4898c7"
+      ]
+    }
   },
   "Marina Nitze": {
-    "qid": "Q140600724"
+    "qid": "Q140600724",
+    "library_ids": {
+      "audiobooks": [
+        "4a2970bc-93a6-4b69-912c-fcc90bc6cb76"
+      ]
+    }
   },
   "Marjane Satrapi": {
     "qid": "Q126633"
   },
   "Mark Fisher": {
-    "qid": "Q20740852"
+    "qid": "Q20740852",
+    "library_ids": {
+      "audiobooks": [
+        "de262f4d-0b73-40a1-b8d7-a0d5a3d6eddf"
+      ]
+    }
   },
   "Marlon James": {
-    "qid": "Q16211564"
+    "qid": "Q16211564",
+    "library_ids": {
+      "audiobooks": [
+        "9316f4ba-ca21-4c24-98a3-7030c24e2855"
+      ]
+    }
   },
   "Martha Wells": {
-    "qid": "Q6774606"
+    "qid": "Q6774606",
+    "library_ids": {
+      "audiobooks": [
+        "fad9a63d-f9b5-4b6e-9346-858cf1362c36"
+      ]
+    }
   },
   "Martin Kleppmann": {
-    "qid": "Q99748636"
+    "qid": "Q99748636",
+    "library_ids": {
+      "audiobooks": [
+        "34f5e6ab-99ec-453a-b267-f32cdc8f642e"
+      ]
+    }
   },
   "Matt Ruff": {
-    "qid": "Q558138"
+    "qid": "Q558138",
+    "library_ids": {
+      "audiobooks": [
+        "1f035ebc-c444-4892-96cb-47a177e6afa3"
+      ]
+    }
   },
   "Matthew Skelton": {
-    "qid": "Q131581942"
+    "qid": "Q131581942",
+    "library_ids": {
+      "audiobooks": [
+        "d8119ad5-7b9b-4e92-8e0f-eb983198788e"
+      ]
+    }
   },
   "Matthew Weaver": {
-    "qid": "Q140600725"
+    "qid": "Q140600725",
+    "library_ids": {
+      "audiobooks": [
+        "2b7604dc-bf2e-40e3-a3d4-0a19742884fb"
+      ]
+    }
   },
   "Maxwell Knight": {
     "qid": "Q6796120"
   },
   "Megan McCubbin": {
-    "qid": "Q95951285"
+    "qid": "Q95951285",
+    "library_ids": {
+      "audiobooks": [
+        "17c72f81-7736-4c91-a1c7-f43834e47aa7"
+      ]
+    }
   },
   "Meghan O'Gieblyn": {
-    "qid": "Q110969398"
+    "qid": "Q110969398",
+    "library_ids": {
+      "audiobooks": [
+        "143731a1-6444-44c7-bd88-75e100da2f10"
+      ]
+    }
   },
   "Melanie Challenger": {
-    "qid": "Q120235587"
+    "qid": "Q120235587",
+    "library_ids": {
+      "audiobooks": [
+        "102effec-63d5-4532-9d32-c7bd4285b3a5"
+      ]
+    }
   },
   "Merlin Sheldrake": {
-    "qid": "Q89428526"
+    "qid": "Q89428526",
+    "library_ids": {
+      "audiobooks": [
+        "ef35c667-96d6-45e7-81ed-66a785e2b644"
+      ]
+    }
   },
   "Mick Herron": {
-    "qid": "Q24929761"
+    "qid": "Q24929761",
+    "library_ids": {
+      "audiobooks": [
+        "d91dee30-bdca-4bd3-aa04-db79274773d8"
+      ]
+    }
   },
   "Mikey Dickerson": {
-    "qid": "Q64009652"
+    "qid": "Q64009652",
+    "library_ids": {
+      "audiobooks": [
+        "1d865d31-2042-4f98-a892-32f98ee9e648"
+      ]
+    }
   },
   "Monisha Rajesh": {
-    "qid": "Q62055131"
+    "qid": "Q62055131",
+    "library_ids": {
+      "audiobooks": [
+        "11122ada-996c-4b66-b46a-42b3974f09b5"
+      ]
+    }
   },
   "N. K. Jemisin": {
-    "qid": "Q2427544"
+    "qid": "Q2427544",
+    "library_ids": {
+      "audiobooks": [
+        "4854427d-55c6-4a1f-865a-9f503952090d"
+      ]
+    }
   },
   "Natalie Haynes": {
-    "qid": "Q6968175"
+    "qid": "Q6968175",
+    "library_ids": {
+      "audiobooks": [
+        "fdcd1d91-e037-4c42-a05b-f0933cc5f0b8"
+      ]
+    }
   },
   "Neil Price": {
-    "qid": "Q13430531"
+    "qid": "Q13430531",
+    "library_ids": {
+      "audiobooks": [
+        "6bc33fda-b1a4-4eb5-8502-61eef7f6cca1"
+      ]
+    }
   },
   "Nick Harkaway": {
-    "qid": "Q1985398"
+    "qid": "Q1985398",
+    "library_ids": {
+      "audiobooks": [
+        "15f484b7-7cdc-4fd8-a190-caf2bda1cf27"
+      ]
+    }
   },
   "Nick Hayes": {
-    "qid": "Q106452209"
+    "qid": "Q106452209",
+    "library_ids": {
+      "audiobooks": [
+        "11865226-fca0-482f-a3c4-5f756e4d8c48"
+      ]
+    }
   },
   "Nicole Forsgren": {
-    "qid": "Q63190363"
+    "qid": "Q63190363",
+    "library_ids": {
+      "audiobooks": [
+        "74bd4263-2831-4f2a-a44c-08bb09a9761c"
+      ]
+    }
   },
   "Nikesh Shukla": {
-    "qid": "Q51630731"
+    "qid": "Q51630731",
+    "library_ids": {
+      "audiobooks": [
+        "0676dc0a-f807-4105-a035-5f37bc350f25"
+      ]
+    }
   },
   "Noam Chomsky": {
-    "qid": "Q9049"
+    "qid": "Q9049",
+    "library_ids": {
+      "audiobooks": [
+        "b22a4863-5d76-4481-9876-cbb29f86410d"
+      ]
+    }
   },
   "Octavia E. Butler": {
-    "qid": "Q239739"
+    "qid": "Q239739",
+    "library_ids": {
+      "audiobooks": [
+        "20540484-de07-45db-9491-d0fffb927a99"
+      ]
+    }
   },
   "Olga Ravn": {
-    "qid": "Q12330176"
+    "qid": "Q12330176",
+    "library_ids": {
+      "audiobooks": [
+        "fbbc2fe6-6d54-4b33-9b09-bff1af1011e3"
+      ]
+    }
   },
   "Oliver Bullough": {
-    "qid": "Q55939106"
+    "qid": "Q55939106",
+    "library_ids": {
+      "audiobooks": [
+        "d8279aef-06c8-4401-8627-a4d81882726b"
+      ]
+    }
   },
   "Oliver Rackham": {
     "qid": "Q2888789"
   },
   "Oliver Sacks": {
-    "qid": "Q258662"
+    "qid": "Q258662",
+    "library_ids": {
+      "audiobooks": [
+        "24a54816-b57b-4e49-b980-b87ecaa9d2cf"
+      ]
+    }
   },
   "Omar El Akkad": {
-    "qid": "Q29453380"
+    "qid": "Q29453380",
+    "library_ids": {
+      "audiobooks": [
+        "72446fb2-4352-494b-86d9-9ef9964983fa"
+      ]
+    }
   },
   "P. S. Crowson": {
     "qid": "Q122969877"
@@ -489,31 +1175,71 @@
     "qid": "Q277575"
   },
   "Pat Barker": {
-    "qid": "Q61198"
+    "qid": "Q61198",
+    "library_ids": {
+      "audiobooks": [
+        "5ccf802f-9949-4917-bd37-c0c73c450995"
+      ]
+    }
   },
   "Paul Johnson": {
-    "qid": "Q19874724"
+    "qid": "Q19874724",
+    "library_ids": {
+      "audiobooks": [
+        "4f93125e-18b3-4022-af2c-45fcf3dd1456"
+      ]
+    }
   },
   "Peter Fryer": {
-    "qid": "Q3379041"
+    "qid": "Q3379041",
+    "library_ids": {
+      "audiobooks": [
+        "443b5320-ecbc-4f87-b079-9425fbaa92e9"
+      ]
+    }
   },
   "Peter Hessler": {
-    "qid": "Q1070268"
+    "qid": "Q1070268",
+    "library_ids": {
+      "audiobooks": [
+        "1bf1bd39-e0d6-4735-8848-7b3e8b59c0fb"
+      ]
+    }
   },
   "Peter S. Goodman": {
-    "qid": "Q7176737"
+    "qid": "Q7176737",
+    "library_ids": {
+      "audiobooks": [
+        "8c189336-e02c-4836-a816-33f05dc88035"
+      ]
+    }
   },
   "Peter Scott": {
     "qid": "Q731311"
   },
   "Quentin Tarantino": {
-    "qid": "Q3772"
+    "qid": "Q3772",
+    "library_ids": {
+      "audiobooks": [
+        "cae530b1-c428-4e88-9f09-aca8e0825298"
+      ]
+    }
   },
   "Quinn Slobodian": {
-    "qid": "Q61746938"
+    "qid": "Q61746938",
+    "library_ids": {
+      "audiobooks": [
+        "725110e2-b573-4328-8b83-a14e41e05c56"
+      ]
+    }
   },
   "R. F. Kuang": {
-    "qid": "Q53411010"
+    "qid": "Q53411010",
+    "library_ids": {
+      "audiobooks": [
+        "26100a2c-5d8f-4a37-a6a1-a35cdea2a60b"
+      ]
+    }
   },
   "Ralph Whitlock": {
     "qid": "Q59530787"
@@ -522,127 +1248,307 @@
     "qid": "Q16007166"
   },
   "Rebecca Wragg Sykes": {
-    "qid": "Q64732886"
+    "qid": "Q64732886",
+    "library_ids": {
+      "audiobooks": [
+        "db5e68e1-9906-4b84-aab3-470322e7037a"
+      ]
+    }
   },
   "Reni Eddo-Lodge": {
-    "qid": "Q16735129"
+    "qid": "Q16735129",
+    "library_ids": {
+      "audiobooks": [
+        "94126964-928d-4df5-8faf-da1b8903c565"
+      ]
+    }
   },
   "Richard Pope": {
     "qid": "Q136800747"
   },
   "Richard Rumelt": {
-    "qid": "Q16692936"
+    "qid": "Q16692936",
+    "library_ids": {
+      "audiobooks": [
+        "655101e9-9d0a-4df8-98e4-11fa447d9dae"
+      ]
+    }
   },
   "Robert C. Martin": {
-    "qid": "Q93010"
+    "qid": "Q93010",
+    "library_ids": {
+      "audiobooks": [
+        "3180ab9b-76fc-4b8f-8f5d-70a24b7ab926"
+      ]
+    }
   },
   "Robert Macfarlane": {
-    "qid": "Q7347248"
+    "qid": "Q7347248",
+    "library_ids": {
+      "audiobooks": [
+        "c91fd1d1-e7c8-4e28-8ed8-f07519dc85b1"
+      ]
+    }
   },
   "Robert Malley": {
-    "qid": "Q7347302"
+    "qid": "Q7347302",
+    "library_ids": {
+      "audiobooks": [
+        "4ce39b05-b6e8-44d9-9dec-c5aed33ef66d"
+      ]
+    }
   },
   "Rosie Collington": {
-    "qid": "Q116872084"
+    "qid": "Q116872084",
+    "library_ids": {
+      "audiobooks": [
+        "2f1c5a02-3834-45f3-85c5-489db1784be2"
+      ]
+    }
   },
   "Sabrina Mahfouz": {
-    "qid": "Q19666496"
+    "qid": "Q19666496",
+    "library_ids": {
+      "audiobooks": [
+        "f7dd8ad0-712b-4144-b5c8-060aafac1ea3"
+      ]
+    }
   },
   "Sally Rooney": {
-    "qid": "Q54861296"
+    "qid": "Q54861296",
+    "library_ids": {
+      "audiobooks": [
+        "990be85a-a023-4838-b61a-3e7ca3b2f4f7"
+      ]
+    }
   },
   "Sam Freedman": {
-    "qid": "Q134524205"
+    "qid": "Q134524205",
+    "library_ids": {
+      "audiobooks": [
+        "dac6d65b-7682-461f-bf16-fc3d9ab6d353"
+      ]
+    }
   },
   "Sarah Drasner": {
-    "qid": "Q136800484"
+    "qid": "Q136800484",
+    "library_ids": {
+      "audiobooks": [
+        "5226e3f4-3f2e-4552-9eda-8c0489a3b10b"
+      ]
+    }
   },
   "Sarah Hall": {
-    "qid": "Q3473359"
+    "qid": "Q3473359",
+    "library_ids": {
+      "audiobooks": [
+        "482ff189-3a74-4e8b-bc24-a54637047c2e"
+      ]
+    }
   },
   "Sarah Harper": {
-    "qid": "Q7422370"
+    "qid": "Q7422370",
+    "library_ids": {
+      "audiobooks": [
+        "4e96151b-52be-464f-888f-611a2d311411"
+      ]
+    }
   },
   "Sarah Wynn-Williams": {
-    "qid": "Q133260286"
+    "qid": "Q133260286",
+    "library_ids": {
+      "audiobooks": [
+        "7835d82b-d016-4823-9610-cc767800229c"
+      ]
+    }
   },
   "Sarfraz Manzoor": {
-    "qid": "Q7423877"
+    "qid": "Q7423877",
+    "library_ids": {
+      "audiobooks": [
+        "9312ec8b-6193-43a3-a615-566c6bc4f6fe"
+      ]
+    }
   },
   "Sathnam Sanghera": {
-    "qid": "Q7426160"
+    "qid": "Q7426160",
+    "library_ids": {
+      "audiobooks": [
+        "e965ff43-842a-41e3-8b87-d50b28ca2858"
+      ]
+    }
   },
   "Sean Carroll": {
-    "qid": "Q3129354"
+    "qid": "Q3129354",
+    "library_ids": {
+      "audiobooks": [
+        "2029f81d-1cac-4328-8f83-0e6e0cee0bcc"
+      ]
+    }
   },
   "Serhii Plokhy": {
     "qid": "Q1257297"
   },
   "Shirley Jackson": {
-    "qid": "Q239910"
+    "qid": "Q239910",
+    "library_ids": {
+      "audiobooks": [
+        "1ee194cf-4ed6-49dd-b804-a6a6a8bb0dcf"
+      ]
+    }
   },
   "Shoshana Zuboff": {
-    "qid": "Q15953956"
+    "qid": "Q15953956",
+    "library_ids": {
+      "audiobooks": [
+        "201e41ba-3425-4375-84d5-af9603a5b444"
+      ]
+    }
   },
   "Simon Blackburn": {
-    "qid": "Q287357"
+    "qid": "Q287357",
+    "library_ids": {
+      "audiobooks": [
+        "ed6c1e82-ea63-4c51-a093-40f7c3f92d6a"
+      ]
+    }
   },
   "Sophie Yeo": {
-    "qid": "Q130303354"
+    "qid": "Q130303354",
+    "library_ids": {
+      "audiobooks": [
+        "32845961-6967-419f-abb7-ffff6444b4a8"
+      ]
+    }
   },
   "Stafford Beer": {
     "qid": "Q796226"
   },
   "Stephen Chbosky": {
-    "qid": "Q2070360"
+    "qid": "Q2070360",
+    "library_ids": {
+      "audiobooks": [
+        "144f7e6a-cf21-4b15-9b60-4ada7fe2c02c"
+      ]
+    }
   },
   "Stephen Graham Jones": {
-    "qid": "Q7609341"
+    "qid": "Q7609341",
+    "library_ids": {
+      "audiobooks": [
+        "7601cba4-8cb6-40c6-8343-2d86296f792d"
+      ]
+    }
   },
   "Steve Yegge": {
-    "qid": "Q7614378"
+    "qid": "Q7614378",
+    "library_ids": {
+      "audiobooks": [
+        "da6b4259-dfea-4cb1-a070-671592ccedda"
+      ]
+    }
   },
   "Susan Hill": {
-    "qid": "Q269982"
+    "qid": "Q269982",
+    "library_ids": {
+      "audiobooks": [
+        "04c4e195-6add-4b5c-8e01-9b2892a75ae5"
+      ]
+    }
   },
   "Susanna Clarke": {
-    "qid": "Q232772"
+    "qid": "Q232772",
+    "library_ids": {
+      "audiobooks": [
+        "061e0fde-b534-41f0-a330-c07e15ca64d7"
+      ]
+    }
   },
   "Suzanne Heywood": {
-    "qid": "Q57719320"
+    "qid": "Q57719320",
+    "library_ids": {
+      "audiobooks": [
+        "59c94726-f315-4a04-a6f6-4796b08fad63"
+      ]
+    }
   },
   "Tara Westover": {
-    "qid": "Q50345244"
+    "qid": "Q50345244",
+    "library_ids": {
+      "audiobooks": [
+        "e2fa3985-227b-4ff0-9163-37337a5f5d98"
+      ]
+    }
   },
   "Te-Ping Chen": {
     "qid": "Q105564606"
   },
   "The Secret Barrister": {
-    "qid": "Q122070915"
+    "qid": "Q122070915",
+    "library_ids": {
+      "audiobooks": [
+        "419e9006-fc51-43de-a0f0-5516e6441585"
+      ]
+    }
   },
   "Thomas Orlik": {
-    "qid": "Q112488586"
+    "qid": "Q112488586",
+    "library_ids": {
+      "audiobooks": [
+        "d92c1293-d100-47e9-9c2f-637450c1792e"
+      ]
+    }
   },
   "Thomas Piketty": {
-    "qid": "Q984448"
+    "qid": "Q984448",
+    "library_ids": {
+      "audiobooks": [
+        "2be6affc-ddfa-4b41-99c9-27d128b62f23"
+      ]
+    }
   },
   "Tim Harford": {
-    "qid": "Q1141956"
+    "qid": "Q1141956",
+    "library_ids": {
+      "audiobooks": [
+        "e26df885-4787-4c58-95b7-af4a218c0e9b"
+      ]
+    }
   },
   "Tim Lang": {
-    "qid": "Q60697188"
+    "qid": "Q60697188",
+    "library_ids": {
+      "audiobooks": [
+        "964927f5-21f1-4f19-811f-9b1d8adaa3c5"
+      ]
+    }
   },
   "Timothy Snyder": {
-    "qid": "Q747312"
+    "qid": "Q747312",
+    "library_ids": {
+      "audiobooks": [
+        "239438c0-fe4d-4171-9c68-41eed6d5a3d9"
+      ]
+    }
   },
   "Tristan Gooley": {
     "qid": "Q76069542"
   },
   "Ursula K. Le Guin": {
-    "qid": "Q181659"
+    "qid": "Q181659",
+    "library_ids": {
+      "audiobooks": [
+        "2bd7ca2d-565d-4615-a098-aef5e012d73b"
+      ]
+    }
   },
   "Vasily Grossman": {
-    "qid": "Q313767"
+    "qid": "Q313767",
+    "library_ids": {
+      "audiobooks": [
+        "896e972c-797e-4abf-a830-5aed5c360faf"
+      ]
+    }
   },
   "W. S. Bristowe": {
     "qid": "Q3568983"
@@ -651,21 +1557,51 @@
     "qid": "Q59919275"
   },
   "Walter Tevis": {
-    "qid": "Q740928"
+    "qid": "Q740928",
+    "library_ids": {
+      "audiobooks": [
+        "dc2f03b8-da9a-4205-bf76-3e79c0507c03"
+      ]
+    }
   },
   "Werner Herzog": {
-    "qid": "Q44131"
+    "qid": "Q44131",
+    "library_ids": {
+      "audiobooks": [
+        "53d36f3a-4cb4-44f9-886a-6da323b85eae"
+      ]
+    }
   },
   "Will Larson": {
-    "qid": "Q136799836"
+    "qid": "Q136799836",
+    "library_ids": {
+      "audiobooks": [
+        "196e0c7f-2f5a-4251-a466-08f89e25bf3d"
+      ]
+    }
   },
   "Yahtzee Croshaw": {
-    "qid": "Q730941"
+    "qid": "Q730941",
+    "library_ids": {
+      "audiobooks": [
+        "52ad2d18-ad86-4800-89f7-cb76aed52c4c"
+      ]
+    }
   },
   "Yang Shuang-Zi": {
-    "qid": "Q65045983"
+    "qid": "Q65045983",
+    "library_ids": {
+      "audiobooks": [
+        "48512d37-57fc-4998-a44a-01543acbcb53"
+      ]
+    }
   },
   "Yanis Varoufakis": {
-    "qid": "Q40688"
+    "qid": "Q40688",
+    "library_ids": {
+      "audiobooks": [
+        "252c75aa-17ef-45ef-a78c-5e7bbb077dea"
+      ]
+    }
   }
 }
