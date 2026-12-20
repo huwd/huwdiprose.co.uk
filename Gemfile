@@ -33,3 +33,4 @@ gem "ostruct" # rdf requires it; leaves the default gems in Ruby 3.5
 gem "shacl", "~> 0.4"
 
 gem "minitest", "~> 6.1"
+gem "minitest-mock", "~> 5.27" # minitest 6 moved Minitest::Mock out of minitest
