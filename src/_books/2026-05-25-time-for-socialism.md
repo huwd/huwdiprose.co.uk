@@ -1,6 +1,7 @@
 ---
 layout: book
-title: "Time for Socialism: Dispatches from a World on Fire, 2016–2021"
+title: "Time for Socialism"
+subtitle: "Dispatches from a World on Fire, 2016–2021"
 authors:
   - Thomas Piketty
 work_iri: https://www.wikidata.org/wiki/Q111178031

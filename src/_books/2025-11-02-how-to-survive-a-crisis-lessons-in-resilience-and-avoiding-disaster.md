@@ -1,6 +1,7 @@
 ---
 layout: book
-title: "How to Survive a Crisis: Lessons in Resilience and avoiding disaster"
+title: "How to Survive a Crisis"
+subtitle: "Lessons in Resilience and Avoiding Disaster"
 authors:
   - David Omand
 work_iri: https://www.wikidata.org/wiki/Q136765133

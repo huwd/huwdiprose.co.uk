@@ -1,6 +1,7 @@
 ---
 layout: book
-title: 'Staying Power: The History of Black People in Britain'
+title: "Staying Power"
+subtitle: "The History of Black People in Britain"
 authors:
 - Peter Fryer
 work_iri: https://www.wikidata.org/wiki/Q104869436

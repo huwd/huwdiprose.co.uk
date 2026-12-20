@@ -1,6 +1,7 @@
 ---
 date_finished: 2026-04-20T13:37:00.000Z
-title: "The Mythical Man-Month: Essays on Software Engineering, Anniversary Edition"
+title: "The Mythical Man-Month"
+subtitle: "Essays on Software Engineering"
 authors:
   - Frederick P. Brooks
 work_iri: https://www.wikidata.org/wiki/Q1192316

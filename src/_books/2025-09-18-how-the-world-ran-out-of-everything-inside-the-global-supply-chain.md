@@ -1,6 +1,7 @@
 ---
 date_finished: 2025-09-18T00:24:00.000Z
-title: "How the World ran out of everything: Inside the global supply chain"
+title: "How the World Ran Out of Everything"
+subtitle: "Inside the Global Supply Chain"
 authors:
   - Peter S. Goodman
 work_iri: https://www.wikidata.org/wiki/Q136799759

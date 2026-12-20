@@ -1,6 +1,7 @@
 ---
 layout: book
-title: "The Age of Empire: 1875–1914"
+title: "The Age of Empire"
+subtitle: "1875–1914"
 authors:
   - Eric Hobsbawm
 work_iri: https://www.wikidata.org/wiki/Q7712845

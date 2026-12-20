@@ -1,6 +1,7 @@
 ---
 layout: book
-title: "On Tyranny: Twenty Lessons from the Twentieth Century"
+title: "On Tyranny"
+subtitle: "Twenty Lessons from the Twentieth Century"
 authors:
   - Timothy Snyder
 work_iri: https://www.wikidata.org/wiki/Q96397405

@@ -8,7 +8,7 @@
     "old": "https://www.huwdiprose.co.uk/ns/deprecated#",
 
     "title": "schema:name",
-    "subtitle": "hd:subtitle",
+    "subtitle": "http://www.wikidata.org/prop/direct/P1680",
     "authors": "schema:author",
     "series": "hd:series",
     "series_entry": "hd:seriesEntry",
