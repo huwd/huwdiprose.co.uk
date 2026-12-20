@@ -13,7 +13,7 @@ formats:
     isbn13: '9780008353155'
     library_item_id: 672c58a3-dfd7-46e2-91f7-806c1c558f15
     narrators:
-      - Helen Llyod
+      - Helen Lloyd
     runtime: 20 hours and 35 minutes
     language: English
     publisher:
