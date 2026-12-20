@@ -31,7 +31,7 @@
       <td role="cell" class="rating">
         <% if book.data.rating %>
         <span class="visually-hidden">Rated <%= book.data.rating.to_i %> out of 5</span>
-        <span aria-hidden="true"><%= "★" * book.data.rating.to_i %></span>
+        <span aria-hidden="true"><%= "\u2605" * book.data.rating.to_i %></span>
         <% end %>
       </td>
     </tr>
