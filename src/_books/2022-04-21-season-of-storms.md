@@ -8,7 +8,8 @@ date_started: "2022-04-19T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q15260619
 series: The Witcher Saga
 formats:
-  - type: Audiobook
+  - asin: B074MFT2Q9
+    type: Audiobook
     narrators:
       - Peter Kenny
     library_item_id: b44fd553-d5c2-4e45-ae7c-d8375026b664
