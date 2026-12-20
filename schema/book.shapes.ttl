@@ -236,6 +236,31 @@ hd:ReviewDatedShape
   ) ;
   sh:message "a 'review book' needs a date: (the review date sets its URL)" .
 
+# Each formats entry describes the copy that was read, so it should say what
+# kind of copy that was. An entry holding only an edition_iri is left over
+# from before the formats list. These only warn until the last such entries
+# are typed (#328); then the type becomes required.
+hd:FormatTypedShape
+  a sh:NodeShape ;
+  sh:targetObjectsOf hd:format ;
+  sh:severity sh:Warning ;
+  sh:property [ sh:path hd:formatType ; sh:minCount 1 ] ;
+  sh:message "formats[].type is missing: say what kind of copy was read" .
+
+# An audiobook copy is identified by its ASIN or its audio ISBN-13. A few
+# copies have neither, such as one sold only by its author or made at home,
+# so this only warns.
+hd:AudiobookIdentifiedShape
+  a sh:NodeShape ;
+  sh:targetObjectsOf hd:format ;
+  sh:severity sh:Warning ;
+  sh:or (
+    [ sh:not [ sh:property [ sh:path hd:formatType ; sh:hasValue "Audiobook" ] ] ]
+    [ sh:property [ sh:path hd:asin ; sh:minCount 1 ] ]
+    [ sh:property [ sh:path schema:isbn ; sh:minCount 1 ] ]
+  ) ;
+  sh:message "an Audiobook entry has no asin or isbn13: identify the copy if it has either" .
+
 # Targeted directly, not through sh:node, so each problem gets its own result.
 # A library item ID should match its entry's type: audiobooks live in the
 # audiobook library (GUIDs), digital books in the ebook library (numbers).
