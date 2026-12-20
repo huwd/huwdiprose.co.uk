@@ -10,4 +10,5 @@ formats:
     language: English
     publisher:
       name: Allen Lane
+    edition_iri: https://www.wikidata.org/wiki/Q142846816
 ---

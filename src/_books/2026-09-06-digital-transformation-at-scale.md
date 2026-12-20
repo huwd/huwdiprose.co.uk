@@ -20,4 +20,5 @@ formats:
     language: English
     publisher:
       name: London Publishing Partnership
+    edition_iri: https://www.wikidata.org/wiki/Q142846817
 ---
