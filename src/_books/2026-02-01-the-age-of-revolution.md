@@ -11,7 +11,17 @@ date_finished: 2026-02-01T11:40:00.000+00:00
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237266
+  - type: Audiobook
+    asin: '0349144176'
+    isbn13: '9780349144177'
+    library_item_id: fea454db-8503-4476-a440-74bace7c9f46
+    narrators:
+      - Hugh Kermode
+    runtime: 14 hours and 29 minutes
+    language: English
+    publisher:
+      name: Little, Brown Book Group
+    edition_iri: https://www.wikidata.org/wiki/Q140237266
 ---
 
 When Fredric Jameson writes:
