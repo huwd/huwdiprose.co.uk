@@ -16,7 +16,8 @@ require_relative 'wikidata_writer'
 # reference counts as present when the statement has one with the same
 # reference URL (P854).
 class ItemImprover < WikidataWriter
-  Step = Struct.new(:qid, :kind, :property, :value, :statement_id, :references, :value_type, keyword_init: true) do
+  Step = Struct.new(:qid, :kind, :property, :value, :statement_id, :references, :value_type, :unit, :precision,
+                    keyword_init: true) do
     def describe
       what = "#{property} #{value}"
       case kind
@@ -37,7 +38,8 @@ class ItemImprover < WikidataWriter
       found = Array(existing[prop]).find { |s| same_value?(s.dig('value', 'content'), value) }
 
       if found.nil?
-        Step.new(qid:, kind: :create, property: prop, value:, references: refs, value_type: c['value_type'] || guess_type(value))
+        Step.new(qid:, kind: :create, property: prop, value:, references: refs,
+                 value_type: c['value_type'] || guess_type(value), unit: c['unit'], precision: c['precision'])
       else
         have = Array(found['references']).flat_map { |r| r['parts'] }.select { |p| p.dig('property', 'id') == 'P854' }
                                          .map { |p| p.dig('value', 'content') }
@@ -48,8 +50,13 @@ class ItemImprover < WikidataWriter
     end
   end
 
+  # A quantity matches on its amount and a date on its time, so a rerun
+  # finds a runtime or publication date it has already written.
   def self.same_value?(content, value)
-    norm = ->(v) { (v.is_a?(Hash) ? v['id'] || v['text'] : v).to_s.sub(%r{/\z}, '') }
+    norm = lambda do |v|
+      v = v['id'] || v['text'] || v['amount'] || v['time'] if v.is_a?(Hash)
+      v.to_s.sub(%r{/\z}, '').sub(/\A\+(?=\d+(\.\d+)?\z)/, '')
+    end
     norm.(content) == norm.(value)
   end
 
@@ -78,7 +85,8 @@ class ItemImprover < WikidataWriter
       case step.kind
       when :create
         statement = { property: { id: step.property },
-                      value: { type: 'value', content: build_value_content('value_type' => step.value_type, 'value' => step.value) } }
+                      value: { type: 'value', content: build_value_content(step.to_h.slice(:value_type, :value, :unit, :precision)
+                                                                                .transform_keys(&:to_s)) } }
         statement[:references] = build_references(step.references) if step.references.any?
         r = write { api.post_item_statement(step.qid, { statement:, comment: @summary }) }
         raise "Wikidata API error #{r.code}: #{r.body}" unless r.code.to_i == 201
