@@ -39,6 +39,13 @@ hd:BookRecordShape
     sh:minCount 1 ; sh:datatype xsd:string ;
     sh:message "authors must list at least one name" ;
   ] ;
+  # Audible appends a role to some contributors ("Jane Doe - translator").
+  # Those people belong on the format, not among the authors.
+  sh:property [
+    sh:path schema:author ; sh:name "authors" ;
+    sh:pattern "^(?!.*(\\(\\s*|\\s-\\s*)(?i:translator|editor|narrator|illustrator|foreword|introduction)\\s*\\)?\\s*$)" ;
+    sh:message "authors must be names only: put translators in formats[].translators, editors in formats[].editors and narrators in formats[].narrators" ;
+  ] ;
   sh:property [ sh:path hd:series ; sh:name "series" ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
   # A bare number, so it maps onto a position: 2, or 0.5 for a novella.
   # JSON-LD reads whole numbers as xsd:integer and fractions as xsd:double.
@@ -246,6 +253,10 @@ hd:FormatShape
     sh:message "formats[].library_item_id must be a quoted library ID: a GUID or a whole number" ;
   ] ;
   sh:property [ sh:path schema:readBy ; sh:name "formats[].narrators" ; sh:datatype xsd:string ] ;
+  # Who translated or edited this edition's text. On Wikidata these are the
+  # edition's translator (P655) and editor (P98).
+  sh:property [ sh:path schema:translator ; sh:name "formats[].translators" ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path schema:editor ; sh:name "formats[].editors" ; sh:datatype xsd:string ] ;
   sh:property [
     sh:path hd:runtime ; sh:name "formats[].runtime" ;
     sh:maxCount 1 ; sh:pattern "^[0-9]+ hours? and [0-9]+ minutes?$" ; sh:severity sh:Warning ;

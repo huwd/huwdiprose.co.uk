@@ -263,6 +263,21 @@ class ValidateBooksTest < Minitest::Test
     assert_warning(/GUID on an Audiobook entry or a number on a Digital Book/, results(with_format("type" => "Paperback", "library_item_id" => GUID)))
   end
 
+  def test_translators_and_editors_on_a_format_conform
+    assert_empty results(with_format("translators" => ["Michael Berry"], "editors" => ["John Schoeffel"]))
+  end
+
+  def test_author_with_a_role_is_rejected
+    ["Michael Berry (translator)", "Elizabeth Chandler - translator", "John Schoeffel - Editor"].each do |name|
+      found = results(with("authors" => ["Fang Fang", name]))
+      assert_violation(/authors must be names only/, found)
+    end
+  end
+
+  def test_hyphenated_author_name_conforms
+    assert_empty results(with("authors" => ["Reni Eddo-Lodge"]))
+  end
+
   def test_old_format_block_is_deprecated
     old = without("formats").merge("format" => { "type" => "Audiobook" }, "edition_iri" => FORMAT["edition_iri"])
     found = results(old)
