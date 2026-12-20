@@ -16,6 +16,8 @@ formats:
     publisher:
       name: Orion Publishing Group
     library_item_id: 98b385d6-b441-430d-b838-b22f38168531
+    translators:
+      - David French
 title: The Tower of the Swallow
 rating: 3
 ---

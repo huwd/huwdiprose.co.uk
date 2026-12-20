@@ -15,6 +15,8 @@ formats:
     publisher:
       name: Orion Publishing Group
     library_item_id: bb9d4c1c-dae1-4c2d-bbb1-7613bed85ea1
+    translators:
+      - Danusia Stok
 title: The Last Wish
 rating: 4
 ---
