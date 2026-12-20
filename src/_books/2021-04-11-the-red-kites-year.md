@@ -13,6 +13,7 @@ formats:
       name: Pelagic Publishing
     language: English
     pages: 176
+    edition_iri: https://www.wikidata.org/wiki/Q142849421
 title: The Red Kite's Year
 rating: 5
 ---

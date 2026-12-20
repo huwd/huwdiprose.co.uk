@@ -15,5 +15,6 @@ formats:
     runtime: 3 hours and 46 minutes
     type: Audiobook
     library_item_id: 68258b06-8202-48de-846d-fe55c9893ca8
+    edition_iri: https://www.wikidata.org/wiki/Q142849422
 ---
 
