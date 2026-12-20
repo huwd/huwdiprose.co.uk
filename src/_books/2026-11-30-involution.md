@@ -17,4 +17,5 @@ formats:
     edition_iri: https://www.wikidata.org/wiki/Q142838135
     translators:
       - Eli Friedman
+    library_item_id: '1849'
 ---

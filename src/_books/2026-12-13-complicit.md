@@ -15,4 +15,5 @@ formats:
     publisher:
       name: OR Books
     type: Digital Book
+    library_item_id: '1879'
 ---
