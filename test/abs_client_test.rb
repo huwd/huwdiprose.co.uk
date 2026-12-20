@@ -22,6 +22,10 @@ class ABSClientTest < Minitest::Test
     assert_equal ["Jane Doe"], found[:editors]
   end
 
+  def test_a_repeated_role_is_split_off_whole
+    assert_equal ["Lin King"], people(["Yang Shuang-Zi", "Lin King - Translator - translator"])[:translators]
+  end
+
   def test_hyphenated_names_stay_authors
     assert_equal({ authors: ["Reni Eddo-Lodge"], translators: [], editors: [] }, people(["Reni Eddo-Lodge"]))
   end
