@@ -3,7 +3,6 @@ layout: book
 title: "Thinking in Systems: A Primer"
 authors:
   - Donella H. Meadows
-  - Dana Wright
 work_iri: https://www.wikidata.org/wiki/Q111945826
 date_started: 2025-10-26T23:45:00.000Z
 rating: 3
@@ -17,6 +16,8 @@ formats:
     library_item_id: 998fe478-b258-4839-80f5-2868879a3c41
     narrators:
       - Tia Rider Sorensen
+    editors:
+      - Diana Wright
     runtime: 6 hours and 26 minutes
     language: English
     publisher:
