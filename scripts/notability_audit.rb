@@ -12,6 +12,7 @@ require 'json'
 require 'yaml'
 require 'date'
 require_relative 'support/notability'
+require_relative 'support/authors'
 
 module NotabilityAudit
   module_function
@@ -28,12 +29,7 @@ module NotabilityAudit
         f.is_a?(Hash) && f['edition_iri'].to_s[QID, 1]&.then { |q| roles[q] << 'edition' }
       end
     end
-    authors = File.join(root, '_data/author_qids.json')
-    if File.exist?(authors)
-      JSON.parse(File.read(authors)).each_value do |v|
-        Array(v.is_a?(Hash) ? v.values : v).flatten.grep(/\AQ\d+\z/).each { |q| roles[q] << 'author' }
-      end
-    end
+    Authors.load(File.join(root, '_data/authors.json')).qids.each_value { |q| roles[q] << 'author' }
     roles.transform_values(&:uniq)
   end
 

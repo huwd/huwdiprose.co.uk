@@ -1,6 +1,7 @@
 require 'json'
 require_relative 'helpers'
 require_relative 'data_model'
+require_relative 'authors'
 require_relative 'wikidata_sparql'
 
 WikidataMatchResult = Struct.new(
@@ -22,8 +23,8 @@ class WikidataMatcher
   CORRECT_WORK_TYPES = DataModel.new.work_types.keys.freeze
   EDITION_TYPES      = DataModel.new.edition_types.keys.freeze
 
-  def initialize(author_cache_path: '_data/author_qids.json')
-    @author_cache = load_author_cache(author_cache_path)
+  def initialize(authors: Authors.load)
+    @author_cache = authors.qids
     @sparql       = WikidataSparql.new
     @data_model   = DataModel.new
   end
@@ -176,10 +177,5 @@ class WikidataMatcher
     intersection = (q_words & c_words).count
     union        = (q_words | c_words).count
     intersection.to_f / union
-  end
-
-  def load_author_cache(path)
-    return {} unless File.exist?(path)
-    JSON.parse(File.read(path))
   end
 end
