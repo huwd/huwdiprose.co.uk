@@ -17,5 +17,5 @@ formats:
     language: English
     publisher:
       name: Macmillan Digital Audio
-    edition_iri: https://www.wikidata.org/wiki/Q140237236
+    edition_iri: https://www.wikidata.org/wiki/Q116192046
 ---

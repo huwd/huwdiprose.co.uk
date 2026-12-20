@@ -19,5 +19,5 @@ formats:
     language: English
     publisher:
       name: Recorded Books
-    edition_iri: https://www.wikidata.org/wiki/Q140237198
+    edition_iri: https://www.wikidata.org/wiki/Q137646690
 ---
