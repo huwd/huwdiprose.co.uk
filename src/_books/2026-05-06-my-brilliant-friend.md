@@ -12,6 +12,18 @@ date: 2026-05-17
 date_finished: 2026-05-06T13:45:00.000+01:00
 categories: review book
 version: 1.0.1
+formats:
+  - type: Audiobook
+    asin: B00UG3N8TG
+    library_item_id: 6b15dd83-4fa5-408c-b2ed-c5d7081e3e2d
+    narrators:
+      - Hillary Huber
+    runtime: 12 hours and 38 minutes
+    language: English
+    publisher:
+      name: Blackstone Publishing
+    translators:
+      - Ann Goldstein
 ---
 
 I came to this series too late.

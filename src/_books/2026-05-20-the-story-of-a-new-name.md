@@ -12,6 +12,19 @@ date: 2026-05-31T00:00:00.000+01:00
 date_finished: 2026-05-20T20:40:00.000+01:00
 categories: review book
 version: 1.0.1
+formats:
+  - type: Audiobook
+    asin: B00WF91PTO
+    isbn13: '9781483080543'
+    library_item_id: d5846b77-a78d-4b1c-8136-98da64b30c87
+    narrators:
+      - Hillary Huber
+    runtime: 19 hours and 4 minutes
+    language: English
+    publisher:
+      name: Blackstone Audio, Inc.
+    translators:
+      - Ann Goldstein
 ---
 
 This didn't really feel like a new book so much as the next sentence after the final words of the first. It just rolled on.

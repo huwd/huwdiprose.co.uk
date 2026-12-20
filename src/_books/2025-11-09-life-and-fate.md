@@ -10,6 +10,22 @@ date: 2025-11-09
 date_finished: 2025-11-09T20:36:00.000+00:00
 categories: review book
 version: 1.0.1
+formats:
+  - type: Audiobook
+    asin: B005VEO4GQ
+    isbn13: '9781445816388'
+    library_item_id: e523f86c-34e9-477d-8741-5afdb8d3dd0f
+    narrators:
+      - Kenneth Branagh
+      - David Tennant
+      - Raquel Cassidy
+      - Greta Scacchi
+      - Adrian Scarborough
+      - Alex Tregear
+    runtime: 7 hours and 35 minutes
+    language: English
+    publisher:
+      name: BBC Audio
 ---
 
 I have a growing sense of urgency to understand the totalitarian.

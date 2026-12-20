@@ -10,6 +10,19 @@ date: 2026-05-31T00:00:00.000+01:00
 date_finished: 2026-05-25T14:49:53.000+01:00
 categories: review book
 version: 1.0.1
+formats:
+  - type: Audiobook
+    asin: B09CF1X2FJ
+    isbn13: '9781705046043'
+    library_item_id: a7ace042-84f5-4c18-9c82-c415a1ec1274
+    narrators:
+      - L.J. Ganser
+    runtime: 8 hours and 2 minutes
+    language: English
+    publisher:
+      name: Recorded Books
+    translators:
+      - Kristin Couper
 ---
 
 I've been interested in Thomas Piketty since seeing the book of an avowed French Socialist turn up on the desk of people who were very much not, from around 2013.
