@@ -235,8 +235,9 @@ class ABSClient
   end
 
   # Audible lists translators and editors among the authors, with their role
-  # appended: "Michael Berry (translator)" or "Elizabeth Chandler - translator".
-  ROLE_SUFFIX = /(?:\s*\(\s*(translator|editor)\s*\)|\s+-\s*(translator|editor))\s*\z/i
+  # appended: "Michael Berry (translator)", "Elizabeth Chandler - translator"
+  # or, with an em dash, "Ros Schwartz — Translator".
+  ROLE_SUFFIX = /(?:\s*\(\s*(translator|editor)\s*\)|\s+[-–—]\s*(translator|editor))\s*\z/i
 
   def people(names)
     found = { authors: [], translators: [], editors: [] }
