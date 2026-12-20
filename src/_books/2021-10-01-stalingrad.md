@@ -2,8 +2,6 @@
 date_finished: "2021-10-01T00:00:00Z"
 authors:
   - Vasily Grossman
-  - Robert Chandler
-  - Elizabeth Chandler - translator
 date_started: "2021-09-13T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q85803121
 formats:
@@ -17,6 +15,9 @@ formats:
     publisher:
       name: Penguin Audio
     library_item_id: 47849b6e-c1f0-4a13-a9bd-bda0dc68797a
+    translators:
+      - Robert Chandler
+      - Elizabeth Chandler
 title: Stalingrad
 rating: 4
 ---

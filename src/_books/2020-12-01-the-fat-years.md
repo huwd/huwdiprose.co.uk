@@ -2,7 +2,6 @@
 layout: book
 authors:
   - Chan Koonchung
-  - Michael S. Duke
 date_started: "2020-11-28T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q7733522
 formats:
@@ -15,6 +14,8 @@ formats:
     publisher:
       name: Random House AudioBooks
     library_item_id: 0f522c8e-4252-4c1e-b51d-72040616e98a
+    translators:
+      - Michael S. Duke
 title: The Fat Years
 rating: 3
 date: 2021-04-28

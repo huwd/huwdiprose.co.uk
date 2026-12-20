@@ -2,7 +2,6 @@
 date_finished: "2022-01-25T00:00:00Z"
 authors:
   - Andrzej Sapkowski
-  - David French - translator
 series_entry: 5
 date_started: "2022-01-16T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q4113386
@@ -17,6 +16,8 @@ formats:
     publisher:
       name: Orion
     library_item_id: 3f26ba52-39e3-42e0-abcc-ee913191cfb6
+    translators:
+      - David French
 subtitle: The Witcher, Book 5
 title: The Lady of the Lake
 rating: 3

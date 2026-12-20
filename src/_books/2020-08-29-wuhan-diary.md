@@ -2,7 +2,6 @@
 layout: book
 authors:
   - Fang Fang
-  - Michael Berry (translator)
 date_started: "2020-08-20T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q91452788
 formats:
@@ -15,6 +14,8 @@ formats:
     publisher:
       name: HarperCollins
     library_item_id: 4f9076b9-5e6d-47c6-8170-4096f2aaf91e
+    translators:
+      - Michael Berry
 title: Wuhan Diary
 subtitle: Dispatches from the Original Epicenter
 rating: 4
