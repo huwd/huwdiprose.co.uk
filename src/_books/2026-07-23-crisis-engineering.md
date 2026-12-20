@@ -20,4 +20,5 @@ formats:
       name: Balance
     type: Audiobook
     library_item_id: 936a7e48-b47a-41c1-9b4f-73e2b610bf51
+    edition_iri: https://www.wikidata.org/wiki/Q142849424
 ---
