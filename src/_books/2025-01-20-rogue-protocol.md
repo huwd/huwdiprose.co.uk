@@ -9,5 +9,15 @@ series: The Murderbot Diaries
 title: Rogue Protocol
 rating: 4
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237196
+  - type: Audiobook
+    asin: B07D9RWWR4
+    isbn13: '9781501999796'
+    library_item_id: 844c26ec-fd84-4f6f-a1b3-0c7561a551e9
+    narrators:
+      - Kevin R. Free
+    runtime: 3 hours and 46 minutes
+    language: English
+    publisher:
+      name: Recorded Books
+    edition_iri: https://www.wikidata.org/wiki/Q140237196
 ---

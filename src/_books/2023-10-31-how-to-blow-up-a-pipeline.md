@@ -7,5 +7,14 @@ work_iri: https://www.wikidata.org/wiki/Q123478630
 date_started: "2023-10-30T00:00:00Z"
 rating: 4
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q123916813
+  - type: Audiobook
+    asin: B0BLTDLW6S
+    library_item_id: fe63040a-a753-4315-9ae7-8e56ef40cf61
+    narrators:
+      - Brian Arens
+    runtime: 4 hours and 19 minutes
+    language: English
+    publisher:
+      name: Echo Point Books & Media, LLC
+    edition_iri: https://www.wikidata.org/wiki/Q123916813
 ---

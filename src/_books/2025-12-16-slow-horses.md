@@ -13,7 +13,17 @@ date_finished: 2025-12-16T11:55:00.000+00:00
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237263
+  - type: Audiobook
+    asin: B0CP4GG9WX
+    isbn13: '9781399817042'
+    library_item_id: 892a08e5-df08-4028-befe-262780185bbf
+    narrators:
+      - Sean Barrett
+    runtime: 9 hours and 44 minutes
+    language: English
+    publisher:
+      name: Baskerville
+    edition_iri: https://www.wikidata.org/wiki/Q140237263
 ---
 
 I'd enjoyed the le Carré books earlier in the year. The core of those I read were from a deeply analogue world. I wondered, could you do similar after the digital cut off? Or would it be like horror films, that have to invent a reason why our wonder devices stop working right before the claustrophobia creeps in.

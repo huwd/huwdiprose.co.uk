@@ -11,7 +11,18 @@ date_finished: 2026-02-22T17:37:00.000+00:00
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q137627155
+  - type: Audiobook
+    asin: B0CYTMWN2Y
+    isbn13: '9780008501891'
+    library_item_id: 4c42f77f-0c46-49e7-b034-1db95529803b
+    narrators:
+      - Morag Sims
+      - Will Watt
+    runtime: 18 hours and 33 minutes
+    language: English
+    publisher:
+      name: HarperVoyager
+    edition_iri: https://www.wikidata.org/wiki/Q137627155
 ---
 
 I enjoyed this, but not as much as Kuang's other books.

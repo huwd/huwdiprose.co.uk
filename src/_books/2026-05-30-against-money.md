@@ -12,7 +12,17 @@ date_finished: 2026-05-30T19:22:24.000+01:00
 categories: review book
 version: 1.0.0
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237282
+  - type: Audiobook
+    asin: B0GZWY2Y3Z
+    isbn13: '9780226856209'
+    library_item_id: 86f99afa-a25e-44f4-9e34-a482e5ea7412
+    narrators:
+      - Derek Botten
+    runtime: 10 hours and 51 minutes
+    language: English
+    publisher:
+      name: University of Chicago Press
+    edition_iri: https://www.wikidata.org/wiki/Q140237282
 ---
 
 ## How do you price a Freddo?

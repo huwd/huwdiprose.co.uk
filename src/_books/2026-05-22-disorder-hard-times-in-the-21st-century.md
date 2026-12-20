@@ -14,7 +14,17 @@ redirect_from:
   - /review/book/2026/05/30/disorder/
   - /review/book/2026/05/31/disorder/
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237281
+  - type: Audiobook
+    asin: B09W7LMTGY
+    isbn13: '9798765008768'
+    library_item_id: cfa1889d-a6fc-48b7-b36b-47a65781e9c1
+    narrators:
+      - Kitty Kelly
+    runtime: 11 hours and 39 minutes
+    language: English
+    publisher:
+      name: Tantor Audio
+    edition_iri: https://www.wikidata.org/wiki/Q140237281
 ---
 
 This book felt a bit like someone incredibly smart sat down next to you at a party and started talking - and after an hour you realised you weren't sure what the question was anymore.

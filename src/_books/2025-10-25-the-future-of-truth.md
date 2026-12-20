@@ -11,7 +11,17 @@ date_finished: 2025-10-25T13:44:00.000Z
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237252
+  - type: Audiobook
+    asin: B0DYF4C34C
+    isbn13: '9781529942422'
+    library_item_id: 5e6989c8-8fde-43ab-a043-60dee16bc616
+    narrators:
+      - Werner Herzog
+    runtime: 3 hours and 39 minutes
+    language: English
+    publisher:
+      name: Vintage Digital
+    edition_iri: https://www.wikidata.org/wiki/Q140237252
 ---
 
 Herzog's last book really stuck with me.

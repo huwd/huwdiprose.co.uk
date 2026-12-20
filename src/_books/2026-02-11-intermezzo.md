@@ -11,7 +11,17 @@ date_finished: 2026-02-11T22:54:00.000+00:00
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237268
+  - type: Audiobook
+    asin: B0CX97YXLM
+    isbn13: '9780571365531'
+    library_item_id: ce849e54-505f-43bf-9703-ff9ab80c208b
+    narrators:
+      - Éanna Hardwicke
+    runtime: 16 hours and 30 minutes
+    language: English
+    publisher:
+      name: Faber & Faber
+    edition_iri: https://www.wikidata.org/wiki/Q140237268
 ---
 
 Damn you Rooney,

@@ -9,5 +9,15 @@ series: The Murderbot Diaries
 title: System Collapse
 rating: 2
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q137646807
+  - type: Audiobook
+    asin: B0C5NBS73K
+    isbn13: '9781705041024'
+    library_item_id: 9b0c16e0-3bb1-493a-9b09-ad90280f2e4a
+    narrators:
+      - Kevin R. Free
+    runtime: 6 hours and 36 minutes
+    language: English
+    publisher:
+      name: Recorded Books
+    edition_iri: https://www.wikidata.org/wiki/Q137646807
 ---

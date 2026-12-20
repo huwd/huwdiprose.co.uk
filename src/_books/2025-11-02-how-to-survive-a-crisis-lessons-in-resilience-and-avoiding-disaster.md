@@ -13,7 +13,17 @@ version: 1.0.1
 redirect_from:
   - /review/book/2025/11/02/how-to-survive-a-crisis/
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237254
+  - type: Audiobook
+    asin: B0BYT42Z9B
+    isbn13: '9780241999561'
+    library_item_id: 3f390b31-b44e-4396-9282-f4d33d52599f
+    narrators:
+      - David Omand
+    runtime: 13 hours and 12 minutes
+    language: English
+    publisher:
+      name: Penguin Audio
+    edition_iri: https://www.wikidata.org/wiki/Q140237254
 ---
 
 A manual for crisis.

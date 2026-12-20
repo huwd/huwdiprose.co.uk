@@ -9,5 +9,15 @@ series: Poppy War trilogy
 title: The Poppy War
 rating: 5
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237200
+  - type: Audiobook
+    asin: B07BQ1D8LC
+    isbn13: '9780008239831'
+    library_item_id: 62c43a5d-fd0c-43b8-afe4-37afa257de69
+    narrators:
+      - Emily Woo Zeller
+    runtime: 18 hours and 57 minutes
+    language: English
+    publisher:
+      name: HarperCollins
+    edition_iri: https://www.wikidata.org/wiki/Q140237200
 ---

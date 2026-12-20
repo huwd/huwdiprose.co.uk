@@ -11,7 +11,17 @@ date_finished: 2026-02-25T23:12:00.000+00:00
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237269
+  - type: Audiobook
+    asin: B0CSRWPF83
+    isbn13: '9781802067200'
+    library_item_id: f951e860-e368-4b07-b22c-8df755477dac
+    narrators:
+      - Jesse L. Martin
+    runtime: 2 hours and 26 minutes
+    language: English
+    publisher:
+      name: Penguin
+    edition_iri: https://www.wikidata.org/wiki/Q140237269
 ---
 
 I don't know James Baldwin, other than as an eloquent voice and an American writer.

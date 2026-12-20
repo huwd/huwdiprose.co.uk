@@ -11,7 +11,17 @@ date_finished: 2025-12-22T22:35:00.000+00:00
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237264
+  - type: Audiobook
+    asin: B0F4L1PMZW
+    isbn13: '9781837311286'
+    library_item_id: 68e6ee83-068e-4d69-80d9-9a70ccb8a330
+    narrators:
+      - Justin Avoth
+    runtime: 6 hours and 43 minutes
+    language: English
+    publisher:
+      name: Penguin
+    edition_iri: https://www.wikidata.org/wiki/Q140237264
 ---
 
 I'd read Crack-Up Capitalism earlier in 2025 and felt like returning to Quinn's books.

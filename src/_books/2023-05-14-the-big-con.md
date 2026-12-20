@@ -11,5 +11,15 @@ date_started: "2023-04-10T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q116872080
 rating: 3
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q117572606
+  - type: Audiobook
+    asin: B0BJFLH2H6
+    isbn13: '9780241603987'
+    library_item_id: d6602dfb-230a-4105-9bc9-a14d7d76732d
+    narrators:
+      - Amy Finegan
+    runtime: 8 hours and 56 minutes
+    language: English
+    publisher:
+      name: Allen Lane
+    edition_iri: https://www.wikidata.org/wiki/Q117572606
 ---

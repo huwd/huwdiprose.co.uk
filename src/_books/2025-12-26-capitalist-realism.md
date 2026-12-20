@@ -11,7 +11,16 @@ date_finished: 2025-12-26T08:31:00.000+00:00
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237265
+  - type: Audiobook
+    asin: B0CRF1P5CD
+    library_item_id: abf9b74c-20be-470c-bdc1-ecf615cdc310
+    narrators:
+      - Tom Lawrence
+    runtime: 4 hours and 10 minutes
+    language: English
+    publisher:
+      name: Watkins Publishing
+    edition_iri: https://www.wikidata.org/wiki/Q140237265
 ---
 
 A few pages into this book took me back to the late 2000s.
