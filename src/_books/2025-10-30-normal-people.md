@@ -11,7 +11,16 @@ date_finished: 2025-10-30 22:58:00 +0000
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237253
+  - type: Audiobook
+    asin: B07FP3383V
+    library_item_id: 494ea90e-9952-4f82-adfe-d403d5f3b32b
+    narrators:
+      - Aoife McMahon
+    runtime: 7 hours and 36 minutes
+    language: English
+    publisher:
+      name: W. F. Howes Ltd
+    edition_iri: https://www.wikidata.org/wiki/Q140237253
 ---
 
 I saw the TV show first, then fled to the book to hold on to a scrap of those feelings.

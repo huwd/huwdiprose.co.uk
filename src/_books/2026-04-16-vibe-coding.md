@@ -12,7 +12,16 @@ date_finished: 2026-04-17T00:26:00.000+01:00
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237271
+  - type: Audiobook
+    asin: B0FPGJPYDS
+    library_item_id: a735c7d0-04ac-41bd-aeb4-9ad16e7636f5
+    narrators:
+      - David Cui Cui
+    runtime: 11 hours and 48 minutes
+    language: English
+    publisher:
+      name: IT Revolution
+    edition_iri: https://www.wikidata.org/wiki/Q140237271
 ---
 
 I desperately wanted something from this book it failed to provide.

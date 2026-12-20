@@ -9,5 +9,15 @@ series: The Murderbot Diaries
 title: Fugitive Telemetry
 rating: 3
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237199
+  - type: Audiobook
+    asin: '1980080631'
+    isbn13: '9781980080633'
+    library_item_id: 94d4ef4e-b584-4eb9-b5c0-dc9571fb6273
+    narrators:
+      - Kevin R. Free
+    runtime: 4 hours and 24 minutes
+    language: English
+    publisher:
+      name: Recorded Books
+    edition_iri: https://www.wikidata.org/wiki/Q140237199
 ---

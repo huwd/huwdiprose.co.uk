@@ -11,7 +11,17 @@ date_finished: 2026-04-30T12:05:00.000Z
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237279
+  - type: Audiobook
+    asin: '1666102261'
+    isbn13: '9781666102260'
+    library_item_id: d20af765-e9c0-4ef9-bd0b-b89e0ce012fb
+    narrators:
+      - Bob Souer
+    runtime: 7 hours and 46 minutes
+    language: English
+    publisher:
+      name: Tantor Media
+    edition_iri: https://www.wikidata.org/wiki/Q140237279
 ---
 
 China looms increasingly large in European lives, its rise must have caused it to be discussed around more tables than it was in my Childhood.

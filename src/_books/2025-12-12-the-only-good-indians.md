@@ -11,7 +11,17 @@ date_finished: 2025-12-12T12:22:00.000+00:00
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237262
+  - type: Audiobook
+    asin: '1004016875'
+    isbn13: '9781004016877'
+    library_item_id: bc7a930b-c44c-4979-98be-63e680734157
+    narrators:
+      - Shaun Taylor-Corbett
+    runtime: 8 hours and 37 minutes
+    language: English
+    publisher:
+      name: QUEST from W. F. Howes Ltd
+    edition_iri: https://www.wikidata.org/wiki/Q140237262
 ---
 
 I've really struggled to find horror writing that I really enjoy. I get a real thrill out of the new film wave of "elevated horror" (translation, it's horror but also a well made film with something interesting to say).

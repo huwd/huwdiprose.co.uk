@@ -11,7 +11,17 @@ date_finished: 2026-03-22T22:30:00.000+00:00
 categories: review book
 version: 1.0.0
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237273
+  - type: Audiobook
+    asin: '1509888853'
+    isbn13: '9781509888856'
+    library_item_id: ea4eaf49-5b5e-441f-8a35-6018ab5810c8
+    narrators:
+      - Natalie Haynes
+    runtime: 8 hours and 34 minutes
+    language: English
+    publisher:
+      name: Mantle
+    edition_iri: https://www.wikidata.org/wiki/Q140237273
 ---
 
 Alright... turns out you can have too much of a good thing.

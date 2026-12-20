@@ -13,7 +13,17 @@ date_finished: 2026-03-31T22:18:00.000+01:00
 categories: review book
 version: 1.1.0
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237274
+  - type: Audiobook
+    asin: B0F9LJZ5DQ
+    isbn13: '9781035057825'
+    library_item_id: 2d36419e-1cd5-4062-98b5-0ec233fca12f
+    narrators:
+      - Mel Hudson
+    runtime: 20 hours and 7 minutes
+    language: English
+    publisher:
+      name: Tor
+    edition_iri: https://www.wikidata.org/wiki/Q140237274
 ---
 
 Aliens can be the worst bit of Sci-fi.

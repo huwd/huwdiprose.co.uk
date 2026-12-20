@@ -11,7 +11,17 @@ date_finished: 2025-12-07T13:38:00.000+00:00
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237260
+  - type: Audiobook
+    asin: '1473585791'
+    isbn13: '9781473585799'
+    library_item_id: f04e8370-05cb-4b47-b771-7b723a639e66
+    narrators:
+      - Paul Hodgson
+    runtime: 10 hours and 4 minutes
+    language: English
+    publisher:
+      name: Vintage Digital
+    edition_iri: https://www.wikidata.org/wiki/Q140237260
 ---
 
 A deeply frustrating book, for the sole reason of its publication date.

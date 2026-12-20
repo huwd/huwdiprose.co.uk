@@ -11,7 +11,18 @@ date_finished: 2026-02-24T10:40:00.000+00:00
 categories: review book
 version: 1.0.0
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237270
+  - type: Audiobook
+    asin: B0087HRHYU
+    isbn13: '9780857865700'
+    library_item_id: 7ab6104f-6f97-4f1d-bd16-0cab82a7c808
+    narrators:
+      - Margaret Atwood
+      - Laural Merlington
+    runtime: 3 hours and 34 minutes
+    language: English
+    publisher:
+      name: Canongate Books
+    edition_iri: https://www.wikidata.org/wiki/Q140237270
 ---
 
 Reading around Greek myth as an adult feels like going back to somewhere I spent a youthful summer. Not that I ever really did read much of it when I was younger, but the stories have always been around. There's a familiarity and nostalgia to them.

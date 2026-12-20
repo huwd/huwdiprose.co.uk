@@ -11,7 +11,17 @@ date_finished: 2026-02-06T09:34:00.000+00:00
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237267
+  - type: Audiobook
+    asin: B0FCYTBMXX
+    isbn13: '9781526665065'
+    library_item_id: 1f0f6cdd-6cb6-41c0-b6f8-d66d376f7385
+    narrators:
+      - Jimmy Wales
+    runtime: 5 hours and 35 minutes
+    language: English
+    publisher:
+      name: Bloomsbury Publishing
+    edition_iri: https://www.wikidata.org/wiki/Q140237267
 ---
 
 A short book, and one that felt homey.

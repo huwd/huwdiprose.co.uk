@@ -9,5 +9,15 @@ series: The Murderbot Diaries
 title: Exit Strategy
 rating: 4
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237197
+  - type: Audiobook
+    asin: B07FF93ZKY
+    isbn13: '9781501999994'
+    library_item_id: a86baf2b-d827-4270-b3df-2b53e753718d
+    narrators:
+      - Kevin R. Free
+    runtime: 3 hours and 46 minutes
+    language: English
+    publisher:
+      name: Recorded Books
+    edition_iri: https://www.wikidata.org/wiki/Q140237197
 ---

@@ -9,5 +9,15 @@ series: The Murderbot Diaries
 title: All Systems Red
 rating: 4
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237194
+  - type: Audiobook
+    asin: B076X8W9NS
+    isbn13: '9781501977824'
+    library_item_id: fcf97a20-41e2-4848-b047-5b01fbc403e8
+    narrators:
+      - Kevin R. Free
+    runtime: 3 hours and 17 minutes
+    language: English
+    publisher:
+      name: Recorded Books
+    edition_iri: https://www.wikidata.org/wiki/Q140237194
 ---

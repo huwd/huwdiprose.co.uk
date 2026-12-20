@@ -12,7 +12,17 @@ date_finished: 2025-12-01T21:30:00.000+00:00
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237259
+  - type: Audiobook
+    asin: B0F38QJS53
+    isbn13: '9781837311262'
+    library_item_id: 3c2118ca-88a8-4496-907b-3057b0323310
+    narrators:
+      - Karen Hao
+    runtime: 17 hours and 50 minutes
+    language: English
+    publisher:
+      name: Penguin
+    edition_iri: https://www.wikidata.org/wiki/Q140237259
 ---
 
 I wonder what it'll be like to read this post, or Karen Hao's book, at a later time.

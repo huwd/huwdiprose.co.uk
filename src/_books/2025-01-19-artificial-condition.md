@@ -9,5 +9,15 @@ series: The Murderbot Diaries
 title: Artificial Condition
 rating: 4
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237195
+  - type: Audiobook
+    asin: B07BFD86TD
+    isbn13: '9781501977831'
+    library_item_id: 2724ae0e-feed-4a3f-9026-269f8e97a554
+    narrators:
+      - Kevin R. Free
+    runtime: 3 hours and 21 minutes
+    language: English
+    publisher:
+      name: Recorded Books
+    edition_iri: https://www.wikidata.org/wiki/Q140237195
 ---

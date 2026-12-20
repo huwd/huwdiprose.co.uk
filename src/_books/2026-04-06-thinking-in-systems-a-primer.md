@@ -12,7 +12,16 @@ date_finished: 2026-04-06T09:38:00.000+01:00
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237255
+  - type: Audiobook
+    asin: B07FWB75PJ
+    library_item_id: 998fe478-b258-4839-80f5-2868879a3c41
+    narrators:
+      - Tia Rider Sorensen
+    runtime: 6 hours and 26 minutes
+    language: English
+    publisher:
+      name: Chelsea Green Publishing
+    edition_iri: https://www.wikidata.org/wiki/Q140237255
 ---
 
 Will Larson referenced this book when I read "An Elegant Puzzle" about a year ago. Not long after that I picked up thinking in systems, a short book, and have spent the rest of the year reading it in short bursts.

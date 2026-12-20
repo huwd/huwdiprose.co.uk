@@ -11,7 +11,17 @@ date_finished: 2026-05-25T01:46:44.420+01:00
 categories: review book
 version: 1.0.1
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237280
+  - type: Audiobook
+    asin: B00O3INUFW
+    isbn13: '9780571322992'
+    library_item_id: 90ef923b-dd56-4593-834d-522ef36fd7d8
+    narrators:
+      - David Case
+    runtime: 6 hours and 24 minutes
+    language: English
+    publisher:
+      name: Faber & Faber
+    edition_iri: https://www.wikidata.org/wiki/Q140237280
 ---
 
 The pitch for Ishiguro is that he's like a genre box of chocolates, you never know what you're going to get.
