@@ -1,6 +1,6 @@
 ---
 date_finished: "2023-10-09T00:00:00Z"
-title: Nature in focus
+title: Animals in Focus
 authors:
   - P. S. Crowson
 work_iri: https://www.wikidata.org/wiki/Q122969865
