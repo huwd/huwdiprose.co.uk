@@ -3,7 +3,7 @@ layout: book
 title: Designing Freedom
 authors:
   - Stafford Beer
-work_iri: https://www.wikidata.org/wiki/Q124832831
+work_iri: https://www.wikidata.org/wiki/Q142847015
 date_started: 2026-04-08T22:24:00.000+01:00
 rating: 5
 date: 2026-05-01
@@ -11,7 +11,13 @@ date_finished: 2026-04-10T15:29:00.000+01:00
 categories: review book
 version: 1.0.2
 formats:
-  - edition_iri: https://www.wikidata.org/wiki/Q140237276
+  - type: Lecture recording
+    narrators:
+      - Stafford Beer
+    language: English
+    publisher:
+      name: CBC Radio
+    source: Huw's own compilation of the CBC broadcasts of the 1973 Massey Lectures
 ---
 
 Ok so not strictly a book... I listened to the Massy lectures here.
