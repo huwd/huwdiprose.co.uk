@@ -50,6 +50,41 @@ class ItemImproverTest < Minitest::Test
     assert_equal :skip, step.kind
   end
 
+  MINUTES = "http://www.wikidata.org/entity/Q7727".freeze
+
+  def test_an_existing_runtime_is_not_duplicated
+    existing = { "P2047" => [statement("s1", { "amount" => "+760", "unit" => MINUTES })] }
+    step = plan(existing, { "add" => "P2047", "value_type" => "quantity", "value" => "760", "unit" => "Q7727" }).first
+    assert_equal :skip, step.kind
+  end
+
+  def test_a_different_runtime_is_created
+    existing = { "P2047" => [statement("s1", { "amount" => "+654", "unit" => MINUTES })] }
+    step = plan(existing, { "add" => "P2047", "value_type" => "quantity", "value" => "760", "unit" => "Q7727" }).first
+    assert_equal :create, step.kind
+  end
+
+  def test_an_existing_date_is_not_duplicated
+    existing = { "P577" => [statement("s1", { "time" => "+2014-08-14T00:00:00Z", "precision" => 11 })] }
+    step = plan(existing, { "add" => "P577", "value_type" => "time", "value" => "+2014-08-14T00:00:00Z", "precision" => 11 }).first
+    assert_equal :skip, step.kind
+  end
+
+  def test_a_new_quantity_and_date_are_written_with_their_unit_and_precision
+    posted = []
+    api = Object.new
+    api.define_singleton_method(:post_item_statement) { |_, body| posted << body; Struct.new(:code, :body).new(201, "") }
+    improver = ItemImprover.new(summary: "test")
+    improver.define_singleton_method(:api) { api }
+    improver.define_singleton_method(:write) { |&blk| blk.call }
+    steps = plan({}, { "add" => "P2047", "value_type" => "quantity", "value" => "760", "unit" => "Q7727" },
+                     { "add" => "P577", "value_type" => "time", "value" => "+2014-08-14T00:00:00Z", "precision" => 11 })
+
+    capture_io { improver.apply!(steps) }
+    assert_equal({ amount: "+760", unit: MINUTES }, posted[0][:statement][:value][:content])
+    assert_equal 11, posted[1][:statement][:value][:content][:precision]
+  end
+
   def test_a_failed_run_says_how_many_edits_were_written
     created = Struct.new(:code, :body).new(201, "")
     api = Object.new
