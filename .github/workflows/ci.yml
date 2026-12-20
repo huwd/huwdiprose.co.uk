@@ -22,10 +22,14 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.event_name == 'pull_request' && github.ref || github.sha }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
+# Ubuntu 24.04, not ubuntu-latest: newer images only have prebuilt Ruby
+# for the latest patch of each series, and .ruby-version pins 3.4.4.
+# Move to a newer image when .ruby-version moves to a patch built for it.
+
 jobs:
   test:
     name: Unit tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7.0.1
         with:
@@ -41,7 +45,7 @@ jobs:
 
   validate-books:
     name: Validate books
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7.0.1
         with:
