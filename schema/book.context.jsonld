@@ -24,7 +24,9 @@
     "date": "hd:publishDate",
     "published": "hd:published",
     "redirect_from": "hd:redirectFrom",
-    "review_url": "hd:reviewUrl",
+    "review_url": "old:review_url",
+    "has_review_text": "hd:hasReviewText",
+    "books_reviewed": { "@id": "schema:itemReviewed", "@type": "@id" },
     "filename_date": { "@id": "hd:filenameDate", "@type": "xsd:date" },
 
     "formats": {

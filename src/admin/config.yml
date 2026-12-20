@@ -24,7 +24,7 @@ collections:
       - { label: 'Title', name: 'title', widget: 'string' }
       - { label: 'Publish Date', name: 'date', widget: 'datetime', format: 'YYYY-MM-DD', date_format: 'YYYY-MM-DD', time_format: false }
       - { label: 'Categories', name: 'categories', widget: 'hidden', default: 'review book' }
-      - { label: 'Books Reviewed', name: 'books_reviewed', widget: 'list', hint: 'URLs of _books/ entries covered by this review, using the finish date from the filename, e.g. /review/book/2020/06/30/wolf-hall/' }
+      - { label: 'Books Reviewed', name: 'books_reviewed', widget: 'list', hint: 'The page path of each book this review covers, e.g. /review/book/2020/06/30/wolf-hall/. Its date is the book''s date, or the date in its filename if it has none. The validator checks each one exists.' }
       - { label: 'Version', name: 'version', widget: 'string', default: '1.0.0' }
       - { label: 'Body', name: 'body', widget: 'markdown' }
   - label: "Pages"

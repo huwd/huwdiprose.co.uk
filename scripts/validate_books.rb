@@ -1,18 +1,22 @@
-# Validate book frontmatter against SHACL shapes.
+# Validate book and review frontmatter against SHACL shapes.
 #
 # Each src/_books/*.md frontmatter block is mapped to RDF with
-# schema/book.context.jsonld, typed hd:BookRecord, and checked against
-# schema/book.shapes.ttl.
+# schema/book.context.jsonld and typed hd:BookRecord. Each
+# src/_reviews/*.md block, a review covering one or more books, is typed
+# schema:Review. All the records are validated together as one graph
+# against schema/book.shapes.ttl, so a review's books_reviewed can be
+# checked against the books that exist. Results are reported against the
+# file each one belongs to.
 #
 # Usage:
 #   bundle exec ruby scripts/validate_books.rb                 # summary, with up to 3 files per problem
 #   bundle exec ruby scripts/validate_books.rb --full          # summary listing every file
 #   bundle exec ruby scripts/validate_books.rb --match aisn    # only problems whose message matches
-#   bundle exec ruby scripts/validate_books.rb FILE...         # full results for these books
-#   bundle exec ruby scripts/validate_books.rb --turtle FILE   # print the book's graph as Turtle
+#   bundle exec ruby scripts/validate_books.rb FILE...         # full results for these files
+#   bundle exec ruby scripts/validate_books.rb --turtle FILE   # print the file's graph as Turtle
 #   bundle exec ruby scripts/validate_books.rb --jsonld FILE   # print it as JSON-LD
 #
-# Exits 1 if any book has a violation. Warnings never fail the run.
+# Exits 1 if any file has a violation. Warnings never fail the run.
 
 require "date"
 require "json"
@@ -26,6 +30,7 @@ require "yaml"
 module BookValidation
   ROOT     = File.expand_path("..", __dir__)
   BOOKS    = File.join(ROOT, "src/_books")
+  REVIEWS  = File.join(ROOT, "src/_reviews")
   CONTEXT  = File.join(ROOT, "schema/book.context.jsonld")
   SHAPES   = File.join(ROOT, "schema/book.shapes.ttl")
   SITE     = "https://www.huwdiprose.co.uk"
@@ -93,17 +98,40 @@ module BookValidation
     YAML.safe_load(yaml, permitted_classes: [Date, Time]) || {}
   end
 
-  def record_for(path)
+  def review?(path)
+    File.basename(File.dirname(path)) == "_reviews"
+  end
+
+  # A book's or review's page URL. A book record's IRI is its page URL
+  # plus #record: the page itself is the review, when it has one.
+  def page_path(fm, match)
+    date = (fm["date"] || match.captures.first(3).join("-")).to_s[0, 10]
+    "/review/book/#{date.tr('-', '/')}/#{match[4]}/"
+  end
+
+  # A review's books_reviewed lists the books' page paths. Each names the
+  # book record at that path.
+  def book_iri(page)
+    page.is_a?(String) && page.start_with?("/") ? "#{SITE}#{page}#record" : page
+  end
+
+  def record_for(path, review: review?(path))
     name = File.basename(path)
     match = FILENAME.match(name) or raise "filename does not start with a date"
+    text = File.read(path)
     fm = normalise(frontmatter(path))
-    date = (fm["date"] || match.captures.first(3).join("-")).to_s[0, 10]
     document = {
       "@context" => context,
-      "@id" => "#{SITE}/review/book/#{date.tr('-', '/')}/#{match[4]}/#record",
-      "@type" => "hd:BookRecord",
       "filename_date" => match.captures.first(3).join("-"),
-    }.merge(fm)
+    }
+    if review
+      fm["books_reviewed"] = Array(fm["books_reviewed"]).map { |page| book_iri(page) } if fm.key?("books_reviewed")
+      document.merge!("@id" => "#{SITE}#{page_path(fm, match)}", "@type" => "schema:Review")
+    else
+      document.merge!("@id" => "#{SITE}#{page_path(fm, match)}#record", "@type" => "hd:BookRecord")
+      document["has_review_text"] = true unless text.sub(/\A---\n.*?\n---\n?/m, "").strip.empty?
+    end
+    document.merge!(fm)
     graph = RDF::Graph.new
     JSON::LD::API.toRdf(document) { |statement| graph << statement }
     Record.new(path, document, graph, nil)
@@ -111,8 +139,33 @@ module BookValidation
     Record.new(path, nil, nil, e)
   end
 
-  def results_for(record)
-    shapes.execute(record.graph).results.reject { |r| r.resultSeverity.nil? }
+  # Validate records together as one graph, so a review is checked against
+  # the books it covers. Returns { path => [result, ...] } for each record
+  # in `records`; `others` are only there to be pointed at.
+  def results_by_path(records, others: [])
+    graph = RDF::Graph.new
+    owner = {}
+    (records + others).uniq(&:path).each do |record|
+      next if record.error
+      record.graph.each do |statement|
+        graph << statement
+        owner[statement.subject] ||= record.path
+      end
+    end
+    found = Hash.new { |h, k| h[k] = [] }
+    shapes.execute(graph).results.each do |result|
+      next if result.resultSeverity.nil?
+      found[owner[result.focus]] << result
+    end
+    records.to_h { |record| [record.path, found[record.path]] }
+  end
+
+  def results_for(record, others: [])
+    results_by_path([record], others: others)[record.path]
+  end
+
+  def all_paths
+    Dir[File.join(BOOKS, "*.md")].sort + Dir[File.join(REVIEWS, "*.md")].sort
   end
 
   def severity(result)
@@ -146,7 +199,7 @@ module BookValidation
     mode = %w[--turtle --jsonld].include?(argv.first) ? argv.shift : nil
     full  = !argv.delete("--full").nil?
     match = (i = argv.index("--match")) ? Regexp.new(argv.slice!(i, 2).last, Regexp::IGNORECASE) : nil
-    paths = argv.empty? ? Dir[File.join(BOOKS, "*.md")].sort : argv.map { |p| File.expand_path(p) }
+    paths = argv.empty? ? all_paths : argv.map { |p| File.expand_path(p) }
     records = paths.map { |p| record_for(p) }
 
     if mode
@@ -168,6 +221,8 @@ module BookValidation
     detailed = !argv.empty?
     hits = Hash.new { |h, k| h[k] = [] } # [severity, message] => [[path, value], ...]
     failing = 0
+    others = detailed ? (all_paths - paths).map { |p| record_for(p) } : []
+    by_path = results_by_path(records, others: others)
 
     records.each do |record|
       name = File.basename(record.path)
@@ -177,7 +232,7 @@ module BookValidation
         puts "#{relative(record.path)}\n  Violation could not read: #{record.error.message}" if detailed
         next
       end
-      results = results_for(record)
+      results = by_path[record.path]
       failing += 1 if results.any? { |r| severity(r) == "Violation" }
       results.each { |r| hits[[severity(r), message(r)]] << [relative(record.path), shown_value(r)] }
       next unless detailed
@@ -187,7 +242,8 @@ module BookValidation
     end
 
     unless detailed
-      puts "#{records.size} books, #{failing} with violations\n\n"
+      reviews = records.count { |r| review?(r.path) }
+      puts "#{records.size - reviews} books and #{reviews} reviews, #{failing} with violations\n\n"
       hits.select { |(_, msg), _| match.nil? || msg.match?(match) }
           .sort_by { |(sev, msg), where| [sev == "Violation" ? 0 : 1, -where.size, msg] }
           .each do |(sev, msg), where|

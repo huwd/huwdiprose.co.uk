@@ -9,6 +9,7 @@
 Warning[:deprecated] = false
 
 require "minitest/autorun"
+require "fileutils"
 require "tmpdir"
 require "yaml"
 require_relative "../scripts/validate_books"
@@ -194,14 +195,75 @@ class ValidateBooksTest < Minitest::Test
 
   # --- The collection -------------------------------------------------------
 
-  def test_every_book_in_the_collection_has_no_violations
-    failing = Dir[File.join(BookValidation::BOOKS, "*.md")].sort.filter_map do |path|
-      record = BookValidation.record_for(path)
-      next "#{File.basename(path)}: #{record.error.message}" if record.error
-      found = BookValidation.results_for(record).select { |r| BookValidation.severity(r) == "Violation" }
-      "#{File.basename(path)}: #{found.map { |r| BookValidation.message(r) }.join('; ')}" if found.any?
+  def test_every_book_and_review_in_the_collection_has_no_violations
+    records = BookValidation.all_paths.map { |path| BookValidation.record_for(path) }
+    by_path = BookValidation.results_by_path(records)
+    failing = records.filter_map do |record|
+      next "#{File.basename(record.path)}: #{record.error.message}" if record.error
+      found = by_path[record.path].select { |r| BookValidation.severity(r) == "Violation" }
+      "#{File.basename(record.path)}: #{found.map { |r| BookValidation.message(r) }.join('; ')}" if found.any?
     end
-    assert_empty failing, "books with violations:\n#{failing.join("\n")}"
+    assert_empty failing, "files with violations:\n#{failing.join("\n")}"
+  end
+
+  # --- Reviews of one or more books (src/_reviews/) ------------------------
+
+  REVIEW = {
+    "layout" => "review",
+    "title" => "Invisible Women, reconsidered",
+    "date" => "2024-01-10",
+    "categories" => "review book",
+    "books_reviewed" => ["/review/book/2023/12/05/invisible-women/"],
+    "version" => "1.0.0",
+  }.freeze
+
+  # Write VALID as a book (with `book_body` below its frontmatter) and
+  # `review` as a review, validate them together, and return
+  # { book: [[severity, message], ...], review: [...] }.
+  def review_results(review, book_body: "")
+    Dir.mktmpdir do |dir|
+      FileUtils.mkdir_p([File.join(dir, "_books"), File.join(dir, "_reviews")])
+      book = File.join(dir, "_books", "2023-12-02-invisible-women.md")
+      File.write(book, "#{YAML.dump(VALID)}---\n#{book_body}")
+      rev = File.join(dir, "_reviews", "2024-01-10-invisible-women-reconsidered.md")
+      File.write(rev, "#{YAML.dump(review)}---\nText.\n")
+      records = [book, rev].map { |p| BookValidation.record_for(p) }
+      records.each { |r| raise r.error if r.error }
+      by_path = BookValidation.results_by_path(records)
+      { book: by_path[book], review: by_path[rev] }.transform_values do |rs|
+        rs.map { |r| [BookValidation.severity(r), BookValidation.message(r)] }
+      end
+    end
+  end
+
+  def test_review_of_an_existing_book_conforms
+    assert_equal({ book: [], review: [] }, review_results(REVIEW))
+  end
+
+  def test_review_of_a_missing_book_is_rejected
+    found = review_results(REVIEW.merge("books_reviewed" => ["/review/book/2023/12/06/invisible-women/"]))
+    assert_violation(/books_reviewed must name existing books/, found[:review])
+  end
+
+  def test_review_with_no_books_is_rejected
+    assert_violation(/books_reviewed must list at least one book/, review_results(REVIEW.reject { |k, _| k == "books_reviewed" })[:review])
+  end
+
+  def test_review_without_a_date_is_rejected
+    assert_violation(/a review needs a date/, review_results(REVIEW.reject { |k, _| k == "date" })[:review])
+  end
+
+  def test_unknown_review_key_is_reported_by_name
+    assert_violation(/unknown key 'rating'/, review_results(REVIEW.merge("rating" => 4))[:review])
+  end
+
+  def test_covered_book_with_its_own_review_text_warns
+    found = review_results(REVIEW, book_body: "A review of its own.\n")
+    assert_warning(/has its own review text and is also covered/, found[:book])
+  end
+
+  def test_review_url_on_a_book_is_deprecated
+    assert_warning(/review_url is deprecated/, results(with("review_url" => "/review/book/2024/01/10/invisible-women-reconsidered/")))
   end
 
   def test_unreadable_frontmatter_is_an_error_not_a_crash
