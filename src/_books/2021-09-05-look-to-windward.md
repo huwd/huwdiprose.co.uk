@@ -3,6 +3,8 @@ date_finished: "2021-09-05T00:00:00Z"
 title: Look to Windward
 authors:
   - Iain M. Banks
+series_entry: 7
+series: Culture Series
 formats:
   - asin: B00HRIMRO0
     narrators:
