@@ -20,4 +20,5 @@ formats:
     language: English
     publisher:
       name: Tantor Audio
+    edition_iri: https://www.wikidata.org/wiki/Q142846877
 ---
