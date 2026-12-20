@@ -6,7 +6,7 @@ authors:
 date_started: "2020-12-24T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q114051065
 formats:
-  - asin: B002SQ23UY
+  - asin: B004EVMC0M
     narrators:
       - David Attenborough
     runtime: 3 hours and 13 minutes

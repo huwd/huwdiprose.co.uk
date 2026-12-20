@@ -5,7 +5,7 @@ authors:
 date_started: "2020-08-11T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q117479841
 formats:
-  - asin: B07TS4ZDLL
+  - asin: '1528867467'
     narrators:
       - Sarfraz Manzoor
     language: English
