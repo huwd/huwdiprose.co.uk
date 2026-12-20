@@ -10,4 +10,9 @@ authors:
 work_iri: https://www.wikidata.org/wiki/Q142838002
 date_started: 2026-05-01T19:00:00.000+01:00
 rating: 5
+formats:
+  - type: Digital Book
+    isbn13: '9781907994807'
+    library_item_id: '450'
+    language: English
 ---
