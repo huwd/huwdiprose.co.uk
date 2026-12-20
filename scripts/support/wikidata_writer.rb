@@ -278,9 +278,21 @@ class WikidataWriter
   # account once, before the first write, and stop with an explanation
   # rather than failing part-way through. Reads are unaffected.
   # https://www.wikidata.org/wiki/Wikidata:REST_API
+  # Seconds between edits. Wikidata rate-limits scripts that edit as fast
+  # as they can; WIKIDATA_EDIT_PAUSE overrides the default.
+  def edit_pause = Float(ENV.fetch('WIKIDATA_EDIT_PAUSE', '1'))
+
+  # Rate-limited edits are retried after waits that double from
+  # RATE_LIMIT_FIRST_WAIT seconds. Wikidata refused them, so retrying
+  # cannot duplicate anything. Timeouts are not retried: the edit may
+  # have landed.
+  RATE_LIMIT_RETRIES    = 4
+  RATE_LIMIT_FIRST_WAIT = 10
+
   def write
     ensure_can_edit_without_captcha!
-    yield
+    pace_edits
+    retry_when_rate_limited { yield }
   rescue ApiAdaptor::HTTPForbidden => e
     raise unless captcha_required?(e)
 
@@ -288,6 +300,38 @@ class WikidataWriter
                            "(#{captcha_error(e) || 'no detail'}). This edit was not written; earlier edits " \
                            "in this run may have been. #{CaptchaRequired::HOW_TO_FIX}"
   end
+
+  def pace_edits
+    if @last_edit_at
+      wait = edit_pause - (monotonic_now - @last_edit_at)
+      pause(wait) if wait.positive?
+    end
+  end
+
+  def retry_when_rate_limited
+    attempts = 0
+    begin
+      yield
+    rescue *rate_limit_errors
+      raise if attempts >= RATE_LIMIT_RETRIES
+
+      wait = RATE_LIMIT_FIRST_WAIT * (2**attempts)
+      attempts += 1
+      warn "  Wikidata rate limit: waiting #{wait}s, then retrying (#{attempts}/#{RATE_LIMIT_RETRIES})"
+      pause(wait)
+      retry
+    end
+  ensure
+    @last_edit_at = monotonic_now
+  end
+
+  def rate_limit_errors
+    [ApiAdaptor::HTTPTooManyRequests, (RestClient::TooManyRequests if defined?(RestClient::TooManyRequests))].compact
+  end
+
+  def pause(seconds) = sleep(seconds)
+
+  def monotonic_now = Process.clock_gettime(Process::CLOCK_MONOTONIC)
 
   def ensure_can_edit_without_captcha!
     return if @can_edit_without_captcha
