@@ -2,7 +2,7 @@
 layout: book
 title: Exit Party
 authors:
-- Emily St John Mandel
+- Emily St. John Mandel
 work_iri: https://www.wikidata.org/wiki/Q137651123
 categories: review book
 date: 2026-11-08
