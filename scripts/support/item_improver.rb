@@ -69,7 +69,11 @@ class ItemImprover < WikidataWriter
     end
   end
 
+  # Writes each step in order. If one fails, says how many were written
+  # first: rerunning the same proposal carries on, because plan_all skips
+  # what is already there.
   def apply!(steps)
+    written = 0
     steps.each do |step|
       case step.kind
       when :create
@@ -86,6 +90,11 @@ class ItemImprover < WikidataWriter
         next
       end
       puts "  #{step.qid} #{step.describe}"
+      written += 1
     end
+  rescue StandardError
+    warn "\n#{written} edit(s) were written before this one failed. " \
+         "Rerun the same proposal to carry on: edits already made are skipped."
+    raise
   end
 end
