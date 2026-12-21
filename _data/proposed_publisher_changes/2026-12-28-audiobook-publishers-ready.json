@@ -1,0 +1,1562 @@
+{
+  "edit_summary": "Add publisher (imprint as credited), referenced to the Audible UK catalogue",
+  "note": "DRAFT, not for writing before 2026-12-28. Only rows with status ready. Re-fetch the catalogue and the retrieved date before writing.",
+  "people": [
+    {
+      "qid": "Q140236356",
+      "name": "Ancillary Justice",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B00LPNR9QE?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236369",
+      "name": "Ancillary Sword",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q117570770",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B00MH4EBC0?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236296",
+      "name": "The Long Way to a Small, Angry Planet",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q133897313",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B00W8DPMZU?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236289",
+      "name": "Wolf Hall",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733651",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B004FTXVEY?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236364",
+      "name": "Will Save the Galaxy for Food",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q66425206",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B06WLGX93W?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236373",
+      "name": "The Collapsing Empire",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q66425206",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B01L2PHDVA?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236230",
+      "name": "The Consuming Fire",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q66425206",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B07HNM8X4Y?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236376",
+      "name": "Greetings from Bury Park",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733651",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1528867467?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236415",
+      "name": "Lovecraft Country",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7190491",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/152901395X?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236446",
+      "name": "A Closed and Common Orbit",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q133897313",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B01HIXNAOY?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236447",
+      "name": "The Song of Achilles",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q133446100",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B008EKTQEO?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Isis Publishing Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236449",
+      "name": "Bring Up the Bodies",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733651",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0080E6RPU?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236453",
+      "name": "Quest under Capricorn",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q2071905",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B004F406HE?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "BBC Worldwide Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236462",
+      "name": "October",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q66425206",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B06XWGCN7S?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237098",
+      "name": "Half of a Yellow Sun",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q80558647",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B01MSPM1QV?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Fourth Estate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237104",
+      "name": "The State of the Art",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B00HS4UEQQ?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237106",
+      "name": "Excession",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B00BIPQV0Y?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237105",
+      "name": "Dawn",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q66425206",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B00HZOL9PO?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142849984",
+      "name": "Ball Lightning",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733651",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B07BWNZ2CJ?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237107",
+      "name": "Exercised",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q23295184",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/0241503620?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237108",
+      "name": "Project Hail Mary",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q66425206",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B08GB2RLKM?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237109",
+      "name": "Adulthood Rites",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q66425206",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B00I3K0SLU?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237110",
+      "name": "Red Mars",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q17109628",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B004FU9CYG?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237111",
+      "name": "Mine!",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733651",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1004032188?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237113",
+      "name": "Inversions",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B00CZGG08I?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237112",
+      "name": "2001",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q40131371",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B004EW2292?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237114",
+      "name": "The Undercover Economist",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B004F2XCHW?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237115",
+      "name": "Look to Windward",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B00HRIMRO0?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237117",
+      "name": "Shutdown",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q23295184",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/0241508932?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237118",
+      "name": "The Mirror and the Light",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733651",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1528880005?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237120",
+      "name": "Matter",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B004ER01OU?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237132",
+      "name": "Leviathan Falls",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q17109628",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1980035962?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237135",
+      "name": "River Town",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q66425206",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B004FT977E?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237134",
+      "name": "Kindred",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q66425206",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1472962141?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237138",
+      "name": "Surface Detail",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B004ER1VLC?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237140",
+      "name": "Oracle Bones",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q66425206",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B004FTAUE8?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237143",
+      "name": "Country Driving",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q66425206",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B004FT97EC?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q123916806",
+      "name": "Reflections",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q107906800",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0CBW5C1ZG?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q123915790",
+      "name": "The Hydrogen Sonata",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B009H8H69E?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q123915767",
+      "name": "Rebirding",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q107906800",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B08884P5LZ?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q124273716",
+      "name": "Back to nature",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q1232629",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1529350425?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q124273194",
+      "name": "Wilding",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7190491",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B07DDMZ16R?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q124273861",
+      "name": "Cinema Speculation",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q3567082",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0B2KD4LQS?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q124823022",
+      "name": "The Old Ways",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q197707",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0093QHJJM?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q124822964",
+      "name": "Children of Ash and Elm",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q17109628",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1980074879?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237164",
+      "name": "We Should All Be Feminists",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q80558647",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B01MR3D7QW?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Fourth Estate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237148",
+      "name": "The Hidden Girl and Other Stories",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733651",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1838939520?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237173",
+      "name": "Imaginary Friend",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q861799",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1409184846?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Orion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237186",
+      "name": "The Women of Troy",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q197707",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/024148264X?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237177",
+      "name": "Yellowface",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q119803396",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0BXM243X1?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237192",
+      "name": "The Art of Uncertainty",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q10622327",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0D391TV33?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Pelican"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237193",
+      "name": "The Witch's Heart",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q40132019",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/0593346629?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237201",
+      "name": "The Bear",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q41703951",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1684574900?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "HighBridge, a division of Recorded Books"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237203",
+      "name": "Feeding Britain",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q10622327",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/0241531802?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Pelican"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237204",
+      "name": "The Age of Surveillance Capitalism",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7257286",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1478947276?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237202",
+      "name": "An Elegant Puzzle",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q111226046",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B07SGZ5K1C?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237230",
+      "name": "Demography",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7683856",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1541447034?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237227",
+      "name": "Crack-Up Capitalism",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q40132019",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0BHL5BKKF?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237231",
+      "name": "Engineering Management for the Rest of Us",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q136800484",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0D5YVXWVH?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850019",
+      "name": "Notes from the Underground",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q133456550",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B004EWBJNM?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Christian Audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237233",
+      "name": "The Mercy of Gods",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q17109628",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0CQZ4V3W2?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237234",
+      "name": "Economics",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q10622327",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/0241394929?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Pelican"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237237",
+      "name": "The Gone-Away World",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733651",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B00K5SD4OQ?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237655",
+      "name": "A Place of Greater Safety",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733651",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B00CEF576G?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237238",
+      "name": "Livesuit",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q17109628",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0DG37D7W8?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237240",
+      "name": "How the World Ran Out of Everything",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6764360",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0CJ5VRLND?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237242",
+      "name": "A Psalm for the Wild-Built",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733392",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1250807743?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237243",
+      "name": "One Day, Everyone Will Have Always Been Against This",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q5033341",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0DM2HP7W8?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237245",
+      "name": "The Left Hand of Darkness",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q17109628",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B01N1WTK01?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237246",
+      "name": "The City & The City",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7190491",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0G5PHT58P?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237247",
+      "name": "The Woman in Black",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q66425206",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0BHP5XSJ4?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237248",
+      "name": "Strange Stones",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q66425206",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B00BCPAJDU?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142849422",
+      "name": "Ethics (2nd Edition)",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7683856",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1666120308?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237253",
+      "name": "Normal People",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733651",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B07FP3383V?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237254",
+      "name": "How to Survive a Crisis",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q40132019",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0BYT42Z9B?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850023",
+      "name": "Tomorrow Is Yesterday",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733392",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0F1DPW32M?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237266",
+      "name": "The Age of Revolution",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/0349144176?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237270",
+      "name": "The Penelopiad",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q5033341",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0087HRHYU?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237272",
+      "name": "Slow Gods",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0F29WWQLK?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237279",
+      "name": "China - The bubble that never pops",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7683856",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1666102261?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237281",
+      "name": "Disorder",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q101445883",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B09W7LMTGY?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142849759",
+      "name": "Time for Socialism",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q17109628",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B09CF1X2FJ?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237282",
+      "name": "Against Money",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q1814982",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0GZWY2Y3Z?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850031",
+      "name": "Staying Power",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733651",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0D7F151X3?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850032",
+      "name": "Taiwan Travelogue",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7683856",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0F15GNLJJ?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142849423",
+      "name": "Everybody Loves Our Dollars - How Money Laundering Won",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q3567082",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0FRSWP7CZ?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850033",
+      "name": "A Prayer for the Crown-Shy",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733392",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B09K9SX49X?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850036",
+      "name": "Station Eleven",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7190491",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0F9LHDHV4?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850061",
+      "name": "Exit Party",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7190491",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0FSSGDHWG?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850070",
+      "name": "The Rouse",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7190491",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0FZKYN6BB?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237239",
+      "name": "The Essays",
+      "changes": [
+        {
+          "add": "P123",
+          "value_type": "somevalue",
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "SNR Audio"
+            }
+          ],
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B09Q3N9KFG?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237658",
+      "name": "Classic Chinese Stories by Lu Xun",
+      "changes": [
+        {
+          "add": "P123",
+          "value_type": "somevalue",
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "The Lindsay Players"
+            }
+          ],
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B00CBXCLRE?response_groups=product_details,contributors",
+              "P813": "+2026-12-21T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
