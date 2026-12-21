@@ -20,3 +20,15 @@
 /.well-known/webfinger
   Content-Type: application/jrd+json
   Access-Control-Allow-Origin: *
+
+# The book vocabulary's static files. /ns/book itself is negotiated by
+# functions/ns/book.js, which sets its own headers (docs/linked-data.md).
+/ns/book.ttl
+  Content-Type: text/turtle; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Link: </ns/book>; rel="canonical"
+
+/ns/book.jsonld
+  Content-Type: application/ld+json; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Link: </ns/book>; rel="canonical"
