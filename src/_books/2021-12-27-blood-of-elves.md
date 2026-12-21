@@ -1,9 +1,9 @@
 ---
-date_finished: "2021-12-27T00:00:00Z"
+date_finished: "2021-12-26T00:00:00Z"
 authors:
   - Andrzej Sapkowski
 series_entry: 1
-date_started: "2021-12-26T00:00:00Z"
+date_started: "2021-12-24T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q2652386
 series: The Witcher Saga
 formats:
