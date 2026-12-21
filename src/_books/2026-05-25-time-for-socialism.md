@@ -24,6 +24,7 @@ formats:
       name: Recorded Books
     translators:
       - Kristin Couper
+    edition_iri: https://www.wikidata.org/wiki/Q142849759
 ---
 
 I've been interested in Thomas Piketty since seeing the book of an avowed French Socialist turn up on the desk of people who were very much not, from around 2013.
