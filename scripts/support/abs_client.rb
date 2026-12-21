@@ -83,6 +83,24 @@ class ABSClient
     items.filter_map { |item| parse_in_progress_item(item) }
   end
 
+  # Returns every listening session, newest first, each reduced to the
+  # fields the year-in-reading report needs: the local date, seconds
+  # listened, the position at start and end (book seconds), and the item.
+  def listening_sessions(per_page: 500)
+    sessions = []
+    page = 0
+    loop do
+      body = JSON.parse(get(URI("#{@base}/api/me/listening-sessions?itemsPerPage=#{per_page}&page=#{page}")).body)
+      sessions.concat(body.fetch("sessions", []).map do |s|
+        { "date" => s["date"], "seconds" => s["timeListening"].to_i, "item_id" => s["libraryItemId"],
+          "from" => s["startTime"].to_f, "to" => s["currentTime"].to_f }
+      end)
+      page += 1
+      break if page >= body["numPages"].to_i
+    end
+    sessions
+  end
+
   # Returns all items finished at or after cutoff_time, sorted by finished_at asc.
   # Uses /api/me for batch progress (1 call) + /api/libraries/:id/items (paginated).
   def finished_since(cutoff_time)
