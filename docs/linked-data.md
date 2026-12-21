@@ -2,7 +2,7 @@
 
 Each book review page, the reading log at `/reading/` and the book vocabulary at `/ns/book` are published as linked data. The same URL that shows a person a web page gives a program Turtle or JSON-LD when it asks for one with the `Accept` header. This document is the publication contract: what is published, under which identifiers, and how requests are answered.
 
-It started as the spike in [issue #261](https://github.com/huwd/huwdiprose.co.uk/issues/261). [Deployment and caching](#deployment-and-caching) lists what has still to be tested on a deployed site.
+It started as the spike in [issue #261](https://github.com/huwd/huwdiprose.co.uk/issues/261), which recommended keeping negotiated URLs. [Deployment and caching](#deployment-and-caching) records how it was tested, why there is no edge cache rule, and how to roll it back.
 
 ## Publication contract
 
@@ -130,13 +130,27 @@ The Pages build bundled the Functions and their shared module unchanged. Against
 - Responses had no `cf-cache-status` header: the preview served every request fresh from the Function, so it says nothing about the custom domain's cache.
 - The first request, seconds after the deployment finished, got a `404` for a review that then served normally. Checks against a new deployment should wait briefly or retry.
 
-### Still to test
+### Live site: tested 21 December 2026
 
-- **The custom domain's cache.** Cloudflare caches by URL unless a cache rule says to vary on `Accept`. The `Vary` header alone doesn't do it. Without that rule, a cached Turtle response could be served to a browser, or HTML to a data client. The rule is zone configuration outside this repository. It needs testing with HTML and data requests alternating in both orders, after the cache has warmed, and after a deployment and a purge.
-- **Accept normalisation.** Cloudflare's `Vary` support can normalise `Accept` before caching. Normalised and passed-through headers need comparing against the selection rules above before choosing one.
-- **Function usage.** Every request to a review page, `/reading/` or `/ns/book` now runs a Function and counts towards the Workers request allowance. What happens when the free allowance runs out needs checking against Cloudflare's current documentation, then recording here.
+After the merge, `check_linked_data.rb` passed all 78 checks against `https://www.huwdiprose.co.uk`, and `check_webid.rb` passed. 30 requests alternating HTML, Turtle and JSON-LD, in both orders, each got the format asked for. A Turtle request to a bare-domain identifier followed the `301` to `www` and got Turtle.
 
-Rollback: delete the three Function files and redeploy. The pages then serve HTML as before, and the data stays reachable at `index.ttl` and `index.jsonld`.
+### Edge caching: not used
+
+Cloudflare's edge doesn't cache these responses. Review pages, `/reading/`, `/ns/book` and `/profile` all report `cf-cache-status: DYNAMIC`. Every request reaches the Function, which fetches the right file from Pages' asset store, so the edge can't serve one format in place of another. The `Vary: Accept` header is still sent, for browser and other downstream caches.
+
+A cache rule that varies on `Accept` would save Function runs and a little latency. It would also bring a risk of mixed-up formats if Cloudflare normalised `Accept` differently from the rules above, stale pages after deploys until a purge, and configuration outside this repository. Traffic doesn't justify that, so there is no cache rule. Don't add one for these paths without revisiting this decision.
+
+### Function usage
+
+The site is on the Workers Free plan. Static files are free and unlimited, but every request to a review page, `/reading/`, `/ns/book` or `/profile` runs a Function. Together they share the plan's 100,000 requests a day, which resets at midnight UTC. On launch day the count was 216.
+
+If the allowance ran out, Pages would follow the project's fail-open or fail-closed setting, which hadn't been checked on 21 December 2026. Cloudflare documents the two modes for Workers: failing open skips the Function, and failing closed shows an error page. If Pages behaves the same, failing open would keep reviews working for people, but `/profile` would return HTML instead of Turtle, breaking Solid logins until midnight UTC. Failing closed would show an error on every page with a Function. Fail open is the less harmful choice.
+
+If daily Function requests approach about 20% of the allowance, either upgrade to Workers Paid or roll back as below.
+
+### Rollback
+
+Delete `functions/review/book/[[path]].js`, `functions/reading/[[path]].js` and `functions/ns/book.js`, then redeploy. The pages then serve HTML as before. The data stays reachable at `index.ttl` and `index.jsonld`, advertised with `<link rel="alternate">` and embedded in each page as JSON-LD. `/profile` is unaffected.
 
 ## Known limits
 
