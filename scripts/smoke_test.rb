@@ -284,7 +284,9 @@ PAGES = [
     name: 'keybase proof',
     file: '.well-known/keybase.txt',
     checks: [
-      ['holds the Keybase proof', ->(body) { body.include?('keybase.io') }],
+      ['holds the signed Keybase proof', lambda { |body|
+        body.include?('I hereby claim:') && body.include?('which yields the signature:')
+      }],
     ],
   },
   {
@@ -292,7 +294,10 @@ PAGES = [
     file: '_headers',
     checks: [
       ['serves webfinger as application/jrd+json', lambda { |body|
-        body.match?(%r{^/\.well-known/webfinger\n(?:[ \t]+.*\n)*?[ \t]+Content-Type: application/jrd\+json})
+        # A rule is a path line followed by indented header lines.
+        rule = body.lines.map(&:chomp).slice_before { |line| !line.start_with?(' ', "\t") }
+                   .find { |block| block.first == '/.well-known/webfinger' }
+        rule&.drop(1)&.any? { |line| line.strip == 'Content-Type: application/jrd+json' }
       }],
     ],
   },
