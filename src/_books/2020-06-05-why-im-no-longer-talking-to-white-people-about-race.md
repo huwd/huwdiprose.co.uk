@@ -18,7 +18,7 @@ formats:
 title: Why I'm No Longer Talking to White People About Race
 rating: 5
 date: 2021-01-31
-date_finished: 2020-06-30T00:00:00Z
+date_finished: 2020-06-05T00:00:00Z
 categories: review book
 version: 1.0.0
 ---
