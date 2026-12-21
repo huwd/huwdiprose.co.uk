@@ -2,9 +2,6 @@
 layout: default
 ---
 <% yir = year_in_reading(data.year) %>
-<% r = yir["reading"] %>
-<% l = yir["listening"] %>
-<% months = Date::ABBR_MONTHNAMES.compact %>
 <article class="year-in-reading">
   <h1><%= data.title %></h1>
 
@@ -12,115 +9,7 @@ layout: default
 
   <%= yield %>
 
-  <dl class="yir-tiles">
-    <div><dt>Books finished</dt><dd><%= r["books_finished"] %></dd></div>
-    <% if l %>
-      <div><dt>Hours listened</dt><dd><%= l["hours"].round %></dd></div>
-      <div><dt>Days with listening</dt><dd><%= l["days_listened"] %></dd></div>
-      <div><dt>Longest streak</dt><dd><%= l["longest_streak"]["days"] %> days</dd></div>
-      <% if l["playback_speed"] %><div><dt>Playback speed</dt><dd><%= l["playback_speed"]["median"] %>×</dd></div><% end %>
-    <% end %>
-    <div><dt>Reviews written</dt><dd><%= r["reviews_written"] %></dd></div>
-  </dl>
-
-  <section>
-    <h2>Month by month</h2>
-    <figure>
-      <figcaption>Books finished each month</figcaption>
-      <%= yir_columns r["by_month"], months, "Books finished each month in #{data.year}", "books" %>
-    </figure>
-    <% if l %>
-      <figure>
-        <figcaption>Hours listened each month</figcaption>
-        <%= yir_columns l["by_month_hours"], months, "Hours listened each month in #{data.year}", "hours" %>
-      </figure>
-    <% end %>
-    <details>
-      <summary>Show as a table</summary>
-      <table>
-        <thead><tr><th scope="col">Month</th><th scope="col">Books finished</th><% if l %><th scope="col">Hours listened</th><% end %></tr></thead>
-        <tbody>
-          <% months.each_with_index do |m, i| %>
-            <tr><th scope="row"><%= m %></th><td><%= r["by_month"][i] %></td><% if l %><td><%= l["by_month_hours"][i] %></td><% end %></tr>
-          <% end %>
-        </tbody>
-      </table>
-    </details>
-  </section>
-
-  <% if l %>
-    <section>
-      <h2>When I listened</h2>
-      <% if l["covers"]["from"] > "#{data.year}-01-01" %>
-        <p class="yir-note">Listening was recorded from <%= Date.parse(l["covers"]["from"]).strftime("%-d %B") %>.</p>
-      <% end %>
-      <figure class="yir-wide">
-        <figcaption>Each day of the year, shaded by how much I listened</figcaption>
-        <div class="yir-scroll"><%= yir_contributions l["days"], data.year, l["covers"]["from"], "Listening on each day of #{data.year}" %></div>
-        <%= yir_contributions_legend %>
-      </figure>
-      <p>
-        The longest run of listening days was <%= l["longest_streak"]["days"] %> days,
-        from <%= Date.parse(l["longest_streak"]["from"]).strftime("%-d %B") %> to <%= Date.parse(l["longest_streak"]["to"]).strftime("%-d %B") %>.
-        The biggest week, starting <%= Date.parse(l["biggest_week"]["week_of"]).strftime("%-d %B") %>, had <%= l["biggest_week"]["hours"] %> hours.
-      </p>
-      <figure>
-        <figcaption>Average minutes listened, by day of the week</figcaption>
-        <% days = l["weekday_average_minutes"] %>
-        <%= yir_columns days.values, days.keys.map { _1[0, 3] }, "Average minutes listened by day of the week", "minutes" %>
-      </figure>
-      <details>
-        <summary>Show as a table</summary>
-        <table>
-          <thead><tr><th scope="col">Day</th><th scope="col">Average minutes</th></tr></thead>
-          <tbody><% days.each do |d, m| %><tr><th scope="row"><%= d %></th><td><%= m %></td></tr><% end %></tbody>
-        </table>
-      </details>
-    </section>
-  <% end %>
-
-  <section>
-    <h2>How I read</h2>
-    <% if (dtf = r["days_to_finish"]) %>
-      <p>
-        A book took me <%= dtf["median"].round %> days from start to finish, at the median.
-        The quickest was <cite><%= dtf["quickest"]["title"] %></cite>, in <%= dtf["quickest"]["days"] %> day<%= "s" unless dtf["quickest"]["days"] == 1 %>,
-        and the slowest <cite><%= dtf["slowest"]["title"] %></cite>, in <%= dtf["slowest"]["days"] %> days.
-      </p>
-    <% end %>
-    <figure>
-      <figcaption>Books in progress on each day</figcaption>
-      <%= yir_in_progress r["in_parallel"]["by_day"], data.year, "Books in progress on each day of #{data.year}" %>
-    </figure>
-    <details>
-      <summary>Show as a table</summary>
-      <table>
-        <thead><tr><th scope="col">Book</th><th scope="col">Started</th><th scope="col">Finished</th></tr></thead>
-        <tbody><% r["timeline"].each do |b| %><tr><th scope="row"><cite><%= b["title"] %></cite></th><td><%= b["from"] %></td><td><%= b["to"] %></td></tr><% end %></tbody>
-      </table>
-    </details>
-  </section>
-
-  <section>
-    <h2>Who I read</h2>
-    <div class="yir-columns">
-      <div>
-        <h3>Authors</h3>
-        <ol><% r["authors"].first(5).each do |a| %><li><%= a["name"] %> <span class="yir-count"><%= a["books"] %></span></li><% end %></ol>
-      </div>
-      <div>
-        <h3>Narrators</h3>
-        <ol><% r["narrators"].first(5).each do |a| %><li><%= a["name"] %> <span class="yir-count"><%= a["books"] %></span></li><% end %></ol>
-      </div>
-    </div>
-    <figure>
-      <figcaption>Books by rating, out of 5</figcaption>
-      <% stars = (1..5).map { |s| r["ratings"][s.to_s].to_i } %>
-      <%= yir_columns stars, (1..5).map(&:to_s), "Books by rating, from 1 to 5", "books" %>
-    </figure>
-  </section>
-
   <p class="yir-note">
-    Built on <%= Date.parse(yir["generated_on"]).strftime("%-d %B %Y") %> from my book records<% if l %> and my audiobook player's listening history<% end %>.
+    Built on <%= Date.parse(yir["generated_on"]).strftime("%-d %B %Y") %> from my book records<% if yir["listening"] %> and my audiobook player's listening history<% end %>.
   </p>
 </article>

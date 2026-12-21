@@ -1,29 +1,38 @@
-require_relative "../year_in_reading_charts"
+require_relative "../year_in_reading_inserts"
 
 module Builders
-  # Helpers for the year_in_reading layout: the year's data from
-  # src/_data/year_in_reading/YEAR.json, and its charts as inline SVG.
+  # Helpers for a year-in-reading page's markdown (#393). Both read the
+  # report for the page's `year` from src/_data/year_in_reading/YEAR.json.
+  #
+  #   <%= wrapped :listening_days %>              a chart, with its table
+  #   <%= fact "listening.longest_streak.days" %> a figure, for the copy
+  #
+  # An unknown insert or fact fails the build, so a typo can't publish.
   class YearInReadingHelpers < SiteBuilder
     def build
+      helper "wrapped" do |name|
+        report, year = page_report
+        YearInReadingInserts.render(name, report, year).html_safe
+      end
+
+      helper "fact" do |path|
+        report, = page_report
+        YearInReadingInserts.fact(report, path)
+      end
+
       helper "year_in_reading" do |year|
         site.data.dig("year_in_reading", year.to_s)
       end
+    end
 
-      helper "yir_columns" do |values, labels, title, unit|
-        YearInReadingCharts.columns(values, labels:, title:, unit:).html_safe
-      end
+    private
 
-      helper "yir_contributions" do |days, year, from, title|
-        YearInReadingCharts.contributions(days, year: year.to_i, from:, title:).html_safe
-      end
+    def page_report
+      year = @helpers.view.resource.data.year.to_s
+      report = site.data.dig("year_in_reading", year)
+      raise ArgumentError, "No year-in-reading report for #{year.inspect}" unless report
 
-      helper "yir_contributions_legend" do
-        YearInReadingCharts.contributions_legend.html_safe
-      end
-
-      helper "yir_in_progress" do |counts, year, title|
-        YearInReadingCharts.in_progress(counts, year: year.to_i, title:).html_safe
-      end
+      [report, year]
     end
   end
 end
