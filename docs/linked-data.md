@@ -144,7 +144,7 @@ A cache rule that varies on `Accept` would save Function runs and a little laten
 
 The site is on the Workers Free plan. Static files are free and unlimited, but every request to a review page, `/reading/`, `/ns/book` or `/profile` runs a Function. Together they share the plan's 100,000 requests a day, which resets at midnight UTC. On launch day the count was 216.
 
-If the allowance ran out, Pages would follow the project's fail-open or fail-closed setting, which hadn't been checked on 21 December 2026. Cloudflare documents the two modes for Workers: failing open skips the Function, and failing closed shows an error page. If Pages behaves the same, failing open would keep reviews working for people, but `/profile` would return HTML instead of Turtle, breaking Solid logins until midnight UTC. Failing closed would show an error on every page with a Function. Fail open is the less harmful choice.
+If the allowance ran out, Pages would follow the project's **Fail open / closed** setting (Workers & Pages → the project → Settings → Runtime). It is set to **fail open**, confirmed on 21 December 2026. Failing open, Pages keeps serving static assets where a Function would normally run first ([Pages Functions routing](https://developers.cloudflare.com/pages/functions/routing/)). Reviews, `/reading/` and the rest of the site would keep working for people, but only as HTML, and `/profile` would return its HTML page instead of Turtle, breaking Solid logins until midnight UTC. Failing closed would instead show an error page on every path with a Function, including the WebID.
 
 If daily Function requests approach about 20% of the allowance, either upgrade to Workers Paid or roll back as below.
 
