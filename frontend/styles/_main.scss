@@ -111,7 +111,8 @@ main > article {
 }
 
 .listing,
-.post {
+.post,
+.year-in-reading {
 	max-width: var(--measure);
 	display: flex;
 	flex-direction: column;
@@ -119,7 +120,7 @@ main > article {
 
 // Flow: space between blocks depends on what kind of block it is
 
-$flow: ".post, .listing, .specimen, .tool-sample, blockquote, .error-summary";
+$flow: ".post, .listing, .year-in-reading, .yir-columns > div, .specimen, .tool-sample, blockquote, .error-summary";
 
 :is(#{$flow}) > * {
 	margin-block: 0;
@@ -145,12 +146,14 @@ $flow: ".post, .listing, .specimen, .tool-sample, blockquote, .error-summary";
 // Title and its motif
 
 .post > h1,
-.listing > h1 {
+.listing > h1,
+.year-in-reading > h1 {
 	margin-bottom: var(--s-2);
 }
 
 .post > h1::after,
-.listing > h1::after {
+.listing > h1::after,
+.year-in-reading > h1::after {
 	content: "";
 	display: block;
 	width: 3rem;
