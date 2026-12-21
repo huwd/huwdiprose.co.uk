@@ -14,3 +14,9 @@
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=300
   Link: </profile>; rel="canonical"
+
+# WebFinger (RFC 7033) answers in JRD, and clients may fetch it from
+# other origins.
+/.well-known/webfinger
+  Content-Type: application/jrd+json
+  Access-Control-Allow-Origin: *

@@ -266,6 +266,36 @@ PAGES = [
     file: 'blog/feed.xml',
     checks: atom_feed_checks('Blog', '/blog/feed.xml'),
   },
+  # Files under /.well-known/ are fetched by other services, not people:
+  # Tailscale's OIDC discovery reads webfinger and Keybase reads its proof.
+  # The directory is a dotfile, which the build skips unless told to
+  # include it, so check that both arrive.
+  {
+    name: 'webfinger',
+    file: '.well-known/webfinger',
+    checks: [
+      ['is a JRD naming the OIDC issuer', lambda { |body|
+        jrd = JSON.parse(body) rescue nil
+        jrd.is_a?(Hash) && Array(jrd['links']).any? { |l| l['rel'] == 'http://openid.net/specs/connect/1.0/issuer' }
+      }],
+    ],
+  },
+  {
+    name: 'keybase proof',
+    file: '.well-known/keybase.txt',
+    checks: [
+      ['holds the Keybase proof', ->(body) { body.include?('keybase.io') }],
+    ],
+  },
+  {
+    name: '_headers',
+    file: '_headers',
+    checks: [
+      ['serves webfinger as application/jrd+json', lambda { |body|
+        body.match?(%r{^/\.well-known/webfinger\n(?:[ \t]+.*\n)*?[ \t]+Content-Type: application/jrd\+json})
+      }],
+    ],
+  },
 ].freeze
 
 failures = 0

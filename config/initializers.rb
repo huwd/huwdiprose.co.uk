@@ -36,6 +36,11 @@ Bridgetown.configure do |config|
   # Pages' other underscore-prefixed control file.
   include "_headers"
 
+  # Dot-directories are skipped too, but /.well-known/ must publish: it
+  # holds the webfinger JRD for Tailscale's OIDC discovery and the
+  # Keybase proof.
+  include ".well-known"
+
   # Custom collections, ported from Jekyll's _config.yml. :books and
   # :reviews intentionally share a permalink - book reviews and
   # multi-book reviews both publish under /review/book/.
