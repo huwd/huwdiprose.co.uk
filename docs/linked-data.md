@@ -78,7 +78,7 @@ Every negotiated response, including errors and redirects, includes:
 - a `Link` header giving the Turtle and JSON-LD alternates
 - `Cache-Control: public, max-age=0, must-revalidate`
 
-Each format has its own `ETag`, from its own file. `If-None-Match` and `If-Modified-Since` are passed through, so a client revalidating with an ETag gets a `304` for that format only. An HTML request carrying a Turtle ETag gets the HTML in full.
+Turtle and JSON-LD each have their own `ETag`, from their own file. `If-None-Match` and `If-Modified-Since` are passed through, so a client revalidating with an ETag gets a `304` for that format only, and an HTML request carrying a Turtle ETag gets the HTML in full. Deployed Pages sends no `ETag` on HTML, on the live site as well as previews, so HTML can't be revalidated. Local `wrangler pages dev` does send one.
 
 HTML pages also advertise their data with `<link rel="alternate">` in the head, and embed the same graph as JSON-LD in a `<script>` element.
 
@@ -121,9 +121,17 @@ The HTTP checks cover every row of the table in [How it is served](#how-it-is-se
 
 ## Deployment and caching
 
-These still have to be tested on a deployed site:
+### Pages preview: tested 21 December 2026
 
-- **A Pages preview.** That the Pages build bundles the Functions and their shared module, and that the checks pass against the preview URL.
+The Pages build bundled the Functions and their shared module unchanged. Against the preview deployment for [pull request #389](https://github.com/huwd/huwdiprose.co.uk/pull/389):
+
+- `check_linked_data.rb` passed all 78 HTTP checks, and `check_webid.rb` passed.
+- 24 requests alternating HTML, Turtle and JSON-LD, in both orders, each got the format asked for.
+- Responses had no `cf-cache-status` header: the preview served every request fresh from the Function, so it says nothing about the custom domain's cache.
+- The first request, seconds after the deployment finished, got a `404` for a review that then served normally. Checks against a new deployment should wait briefly or retry.
+
+### Still to test
+
 - **The custom domain's cache.** Cloudflare caches by URL unless a cache rule says to vary on `Accept`. The `Vary` header alone doesn't do it. Without that rule, a cached Turtle response could be served to a browser, or HTML to a data client. The rule is zone configuration outside this repository. It needs testing with HTML and data requests alternating in both orders, after the cache has warmed, and after a deployment and a purge.
 - **Accept normalisation.** Cloudflare's `Vary` support can normalise `Accept` before caching. Normalised and passed-through headers need comparing against the selection rules above before choosing one.
 - **Function usage.** Every request to a review page, `/reading/` or `/ns/book` now runs a Function and counts towards the Workers request allowance. What happens when the free allowance runs out needs checking against Cloudflare's current documentation, then recording here.
