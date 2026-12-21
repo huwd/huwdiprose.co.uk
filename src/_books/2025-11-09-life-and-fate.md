@@ -26,6 +26,7 @@ formats:
     language: English
     publisher:
       name: BBC Audio
+    edition_iri: https://www.wikidata.org/wiki/Q142850026
 ---
 
 I have a growing sense of urgency to understand the totalitarian.

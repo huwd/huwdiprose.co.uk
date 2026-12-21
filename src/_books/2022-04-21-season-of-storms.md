@@ -14,6 +14,7 @@ formats:
     library_item_id: b44fd553-d5c2-4e45-ae7c-d8375026b664
     translators:
       - David French
+    edition_iri: https://www.wikidata.org/wiki/Q142849998
 subtitle: The Witcher, Book 6
 title: Season of Storms
 rating: 4

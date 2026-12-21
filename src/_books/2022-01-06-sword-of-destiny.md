@@ -17,6 +17,7 @@ formats:
     library_item_id: 5edd677b-810e-4562-9d6f-05d2f410de08
     translators:
       - David French
+    edition_iri: https://www.wikidata.org/wiki/Q142849992
 title: Sword of Destiny
 rating: 3
 ---

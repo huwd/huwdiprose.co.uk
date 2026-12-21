@@ -11,4 +11,5 @@ formats:
     isbn13: '9798217058907'
     library_item_id: '438'
     language: English
+    edition_iri: https://www.wikidata.org/wiki/Q142849961
 ---

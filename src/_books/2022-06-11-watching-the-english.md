@@ -17,4 +17,5 @@ formats:
     language: English
     publisher:
       name: Hodder & Stoughton
+    edition_iri: https://www.wikidata.org/wiki/Q142850001
 ---

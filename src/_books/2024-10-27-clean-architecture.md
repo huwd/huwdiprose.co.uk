@@ -17,4 +17,5 @@ formats:
     language: English
     publisher:
       name: Ascent Audio
+    edition_iri: https://www.wikidata.org/wiki/Q142850008
 ---

@@ -18,4 +18,5 @@ formats:
     language: English
     publisher:
       name: Ebury Digital
+    edition_iri: https://www.wikidata.org/wiki/Q142850011
 ---

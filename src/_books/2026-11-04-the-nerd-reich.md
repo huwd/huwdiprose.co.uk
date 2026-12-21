@@ -22,6 +22,7 @@ formats:
       name: Simon & Schuster Audio UK
     type: Audiobook
     library_item_id: a03f6802-ed18-4635-9d31-7247727fcdca
+    edition_iri: https://www.wikidata.org/wiki/Q142850063
 ---
 
 I found the introduction stark and a little off-puttingly polemic.

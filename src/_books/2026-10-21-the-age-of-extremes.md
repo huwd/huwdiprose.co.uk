@@ -18,6 +18,7 @@ formats:
     runtime: 25 hours and 39 minutes
     type: Audiobook
     library_item_id: e9f9d5f4-14f5-4d42-a16e-6ffc88bea3ca
+    edition_iri: https://www.wikidata.org/wiki/Q142850060
 ---
 
 As always Hobsbawm is his own best reviewer in his introduction.

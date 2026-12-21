@@ -17,5 +17,6 @@ formats:
     library_item_id: 1cc3b6b4-df9b-478c-bc42-76506dc7eccb
     translators:
       - Constance Garnett
+    edition_iri: https://www.wikidata.org/wiki/Q142850019
 ---
 

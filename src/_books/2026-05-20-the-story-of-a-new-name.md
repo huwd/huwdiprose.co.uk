@@ -25,6 +25,7 @@ formats:
       name: Blackstone Audio, Inc.
     translators:
       - Ann Goldstein
+    edition_iri: https://www.wikidata.org/wiki/Q142850030
 ---
 
 This didn't really feel like a new book so much as the next sentence after the final words of the first. It just rolled on.

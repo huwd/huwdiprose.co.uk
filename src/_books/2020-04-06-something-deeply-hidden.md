@@ -14,6 +14,7 @@ formats:
     publisher:
       name: Penguin Audio
     library_item_id: 401b7de8-98a6-474c-a67f-814f81bff10d
+    edition_iri: https://www.wikidata.org/wiki/Q142849959
 title: Something Deeply Hidden
 subtitle: Quantum Worlds and the Emergence of Spacetime
 rating: 4

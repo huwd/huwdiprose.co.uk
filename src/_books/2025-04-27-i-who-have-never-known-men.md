@@ -19,4 +19,5 @@ formats:
       name: Vintage Digital
     translators:
       - Ros Schwartz
+    edition_iri: https://www.wikidata.org/wiki/Q142850014
 ---

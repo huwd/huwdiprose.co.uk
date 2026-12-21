@@ -18,6 +18,7 @@ formats:
     library_item_id: c8752017-0547-47ce-95b8-a574094761ab
     translators:
       - David French
+    edition_iri: https://www.wikidata.org/wiki/Q142849993
 subtitle: The Witcher, Book 3
 title: Baptism of Fire
 rating: 2

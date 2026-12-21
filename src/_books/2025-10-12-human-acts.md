@@ -24,4 +24,5 @@ formats:
       name: Bolinda audio
     translators:
       - Deborah Smith
+    edition_iri: https://www.wikidata.org/wiki/Q142849962
 ---

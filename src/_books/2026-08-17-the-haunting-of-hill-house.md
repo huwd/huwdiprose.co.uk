@@ -19,6 +19,7 @@ formats:
       name: Blackstone Audio, Inc.
     type: Audiobook
     library_item_id: c55f8e45-eae8-421c-9118-be029a9d6f1e
+    edition_iri: https://www.wikidata.org/wiki/Q142850051
 ---
 
 Horror has to walk a fine line.

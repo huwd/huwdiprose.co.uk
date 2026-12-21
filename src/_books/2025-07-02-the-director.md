@@ -17,5 +17,6 @@ formats:
     library_item_id: e147396f-5c6b-44bc-beb2-cf4ddf15e645
     translators:
       - Ross Benjamin
+    edition_iri: https://www.wikidata.org/wiki/Q142850021
 ---
 

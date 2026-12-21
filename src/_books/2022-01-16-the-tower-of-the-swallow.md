@@ -18,6 +18,7 @@ formats:
     library_item_id: 98b385d6-b441-430d-b838-b22f38168531
     translators:
       - David French
+    edition_iri: https://www.wikidata.org/wiki/Q142849994
 title: The Tower of the Swallow
 rating: 3
 ---

@@ -19,6 +19,7 @@ formats:
       name: Tor
     type: Audiobook
     library_item_id: aee6947f-b0e6-403c-a089-392631b9cf69
+    edition_iri: https://www.wikidata.org/wiki/Q142850039
 ---
 
 An odd, fun book.

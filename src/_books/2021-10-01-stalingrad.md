@@ -18,6 +18,7 @@ formats:
     translators:
       - Robert Chandler
       - Elizabeth Chandler
+    edition_iri: https://www.wikidata.org/wiki/Q142849988
 title: Stalingrad
 rating: 4
 ---

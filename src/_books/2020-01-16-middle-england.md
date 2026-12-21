@@ -14,6 +14,7 @@ formats:
       name: Penguin
     language: English
     pages: 432
+    edition_iri: https://www.wikidata.org/wiki/Q142849973
 title: Middle England
 rating: 3
 date: 2020-12-07

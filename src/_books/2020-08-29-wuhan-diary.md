@@ -16,6 +16,7 @@ formats:
     library_item_id: 4f9076b9-5e6d-47c6-8170-4096f2aaf91e
     translators:
       - Michael Berry
+    edition_iri: https://www.wikidata.org/wiki/Q142849975
 title: Wuhan Diary
 subtitle: Dispatches from the Original Epicenter
 rating: 4

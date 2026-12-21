@@ -19,6 +19,7 @@ formats:
     runtime: 16 hours and 2 minutes
     type: Audiobook
     library_item_id: d48589c5-b698-4e87-a865-8674af300432
+    edition_iri: https://www.wikidata.org/wiki/Q142850050
 ---
 
 The final in the "Long 19th" series does not disappoint, but does begin unusually.
