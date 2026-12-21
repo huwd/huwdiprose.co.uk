@@ -85,6 +85,47 @@ class ItemImproverTest < Minitest::Test
     assert_equal 11, posted[1][:statement][:value][:content][:precision]
   end
 
+  NAMED_AS = [{ "property" => "P1932", "value_type" => "string", "value" => "SNR Audio" }].freeze
+
+  def unknown_value(id, named_as)
+    { "id" => id, "value" => { "type" => "somevalue" },
+      "qualifiers" => [{ "property" => { "id" => "P1932" }, "value" => { "type" => "value", "content" => named_as } }] }
+  end
+
+  def test_an_unknown_value_is_created_with_its_qualifiers
+    step = plan({}, { "add" => "P123", "value_type" => "somevalue", "qualifiers" => NAMED_AS }).first
+    assert_equal :create, step.kind
+    assert_equal NAMED_AS, step.qualifiers
+  end
+
+  def test_an_unknown_value_with_the_same_name_is_not_duplicated
+    existing = { "P123" => [unknown_value("s1", "SNR Audio")] }
+    step = plan(existing, { "add" => "P123", "value_type" => "somevalue", "qualifiers" => NAMED_AS }).first
+    assert_equal :skip, step.kind
+  end
+
+  def test_an_unknown_value_with_another_name_is_created
+    existing = { "P123" => [unknown_value("s1", "Another Audio")] }
+    step = plan(existing, { "add" => "P123", "value_type" => "somevalue", "qualifiers" => NAMED_AS }).first
+    assert_equal :create, step.kind
+  end
+
+  def test_a_statement_is_written_with_its_qualifiers_and_an_unknown_value
+    posted = []
+    api = Object.new
+    api.define_singleton_method(:post_item_statement) { |_, body| posted << body; Struct.new(:code, :body).new(201, "") }
+    improver = ItemImprover.new(summary: "test")
+    improver.define_singleton_method(:api) { api }
+    improver.define_singleton_method(:write) { |&blk| blk.call }
+    steps = plan({}, { "add" => "P123", "value" => "Q7190491", "qualifiers" => NAMED_AS },
+                     { "add" => "P123", "value_type" => "somevalue", "qualifiers" => NAMED_AS })
+
+    capture_io { improver.apply!(steps) }
+    assert_equal({ type: "value", content: "Q7190491" }, posted[0][:statement][:value])
+    assert_equal [{ property: { id: "P1932" }, value: { type: "value", content: "SNR Audio" } }], posted[0][:statement][:qualifiers]
+    assert_equal({ type: "somevalue" }, posted[1][:statement][:value])
+  end
+
   def test_a_failed_run_says_how_many_edits_were_written
     created = Struct.new(:code, :body).new(201, "")
     api = Object.new
