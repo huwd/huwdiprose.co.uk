@@ -1,6 +1,8 @@
-// The year-in-reading page (#393). Its charts are single-series SVG in the
+// The year-in-reading page (#393). Each chart is a single series in the
 // accent colour; the contributions graph steps from the faint paper to the
 // full accent in four levels, mixed from the same two tokens in both modes.
+// Bar charts and the books-in-progress labels are HTML, so their text stays
+// at the site's size; frontend/javascript/year_in_reading.js adds the tooltip.
 
 .year-in-reading {
   --yir-l0: var(--paper-2);
@@ -9,17 +11,9 @@
   --yir-l3: color-mix(in oklab, var(--accent) 78%, var(--paper-2));
   --yir-l4: var(--accent);
 
-  figure {
-    margin: var(--s-5) 0;
-  }
-
   figcaption {
     color: var(--ink-2);
-    margin-bottom: var(--s-2);
-  }
-
-  details {
-    margin-bottom: var(--s-5);
+    margin-bottom: var(--s-3);
   }
 
   table {
@@ -31,11 +25,14 @@
   }
 }
 
+.yir-figure details {
+  margin-top: var(--s-4);
+}
+
 .yir-tiles {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
-  gap: var(--s-4);
-  margin: var(--s-6) 0;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--s-5) var(--s-4);
 
   div {
     border-top: var(--rule) solid var(--rule-faint);
@@ -49,9 +46,16 @@
 
   dd {
     margin: 0;
-    font-size: 2rem;
+    font-size: 1.75rem;
+    font-variant-numeric: tabular-nums;
     font-weight: 600;
     line-height: 1.2;
+  }
+}
+
+.yir-tiles {
+  @media screen and (min-width: 40rem) {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
@@ -66,47 +70,210 @@
   overflow-x: auto;
 
   .yir-chart {
-    min-width: 40rem;
+    min-width: 38rem;
   }
 }
 
-.yir-mark,
-.yir-dot {
-  fill: var(--accent);
+.yir-axis {
+  fill: var(--ink-2);
+  font-size: 13px;
 }
 
-.yir-dot {
-  stroke: var(--paper);
-  stroke-width: 2px;
+// Charts the tooltip script works on: one tab stop each
+
+.yir-interactive:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }
 
-.yir-line {
+.yir-tip {
+  position: fixed;
+  z-index: 10;
+  padding: var(--s-1) var(--s-2);
+  border-radius: var(--corner);
+  background: var(--ink);
+  color: var(--paper);
+  font-size: var(--text-min);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+// Bar charts: a list, one item per bar
+
+.yir-bars {
+  display: grid;
+  grid-template-columns: repeat(var(--n), 1fr);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-min);
+  font-variant-numeric: tabular-nums;
+
+  li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+  }
+}
+
+.yir-bar-track {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+  height: 8rem;
+  border-bottom: 1px solid var(--rule-faint);
+}
+
+.yir-bar {
+  width: min(24px, 70%);
+  height: calc(var(--v) * (100% - 1.75em));
+  min-height: 2px;
+  border-radius: 4px 4px 0 0;
+  background: var(--accent);
+  transition: opacity 0.15s;
+}
+
+.yir-bar-value {
+  line-height: 1.75em;
+  font-weight: 600;
+}
+
+.yir-bar-label {
+  margin-top: var(--s-1);
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+// Twelve labels don't fit a phone's width: show every other one there
+@media screen and (max-width: 30rem) {
+  .yir-bars-dense li:nth-child(even) .yir-bar-label {
+    visibility: hidden;
+  }
+}
+
+.yir-bars.is-active li:not(.is-current) .yir-bar {
+  opacity: 0.4;
+}
+
+// The contributions graph marks the day under the pointer
+
+.yir-days.is-active .yir-cell.is-current {
+  stroke: var(--ink);
+  stroke-width: 1.5px;
+}
+
+// Books in progress: an SVG line stretched to the plot, labels in HTML
+
+.yir-trend {
+  padding: 1.75em 0 0 1.5em;
+  font-size: var(--text-min);
+  font-variant-numeric: tabular-nums;
+}
+
+.yir-trend-plot {
+  position: relative;
+  height: 8rem;
+
+  svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+}
+
+.yir-trend-line,
+.yir-trend-grid,
+.yir-trend-base {
   fill: none;
+  vector-effect: non-scaling-stroke;
+}
+
+.yir-trend-line {
   stroke: var(--accent);
   stroke-width: 2px;
   stroke-linejoin: round;
 }
 
-.yir-wash {
+.yir-trend-wash {
   fill: var(--accent);
   opacity: 0.1;
 }
 
-.yir-baseline,
-.yir-grid {
+.yir-trend-grid,
+.yir-trend-base {
   stroke: var(--rule-faint);
   stroke-width: 1px;
 }
 
-.yir-axis {
-  fill: var(--ink-2);
-  font-size: 11px;
+.yir-trend-y {
+  position: absolute;
+  left: -1.5em;
+  color: var(--ink-2);
+  transform: translateY(-50%);
 }
 
-.yir-value {
-  fill: var(--ink);
-  font-size: 12px;
+.yir-trend-dot,
+.yir-trend-marker {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--paper);
+  border-radius: 50%;
+  background: var(--accent);
+  transform: translate(-50%, -50%);
+}
+
+.yir-trend-peak {
+  position: absolute;
+  margin: -2.1em 0 0 -0.5em;
   font-weight: 600;
+  white-space: nowrap;
+}
+
+.yir-trend-peak-end {
+  margin-left: 0.5em;
+  transform: translateX(-100%);
+}
+
+.yir-trend-cursor {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--ink-2);
+}
+
+.yir-trend-cursor,
+.yir-trend-marker {
+  display: none;
+}
+
+.yir-trend.is-active {
+  .yir-trend-cursor,
+  .yir-trend-marker {
+    display: block;
+  }
+
+  .yir-trend-dot,
+  .yir-trend-peak {
+    opacity: 0.3;
+  }
+}
+
+.yir-trend-months {
+  position: relative;
+  height: 1.75em;
+  margin-top: var(--s-1);
+  color: var(--ink-2);
+
+  span {
+    position: absolute;
+  }
 }
 
 .yir-cell,
@@ -139,8 +306,8 @@
 
 .yir-swatch {
   display: inline-block;
-  width: 11px;
-  height: 11px;
+  width: 9px;
+  height: 9px;
   border-radius: 2px;
 }
 
@@ -155,6 +322,7 @@
 
 .yir-columns {
   display: grid;
+  margin-top: var(--flow-after-heading);
   grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
   gap: var(--s-5);
 }
@@ -165,8 +333,28 @@
 }
 
 @media (forced-colors: active) {
-  .yir-mark,
-  .yir-dot,
+  .yir-bar,
+  .yir-trend-dot,
+  .yir-trend-marker,
+  .yir-trend-cursor,
+  .yir-swatch {
+    forced-color-adjust: none;
+    background: CanvasText;
+  }
+
+  .yir-trend-line {
+    stroke: CanvasText;
+  }
+
+  .yir-tip {
+    border: 1px solid CanvasText;
+  }
+
+  .yir-swatch.yir-l0 { opacity: 0.1; }
+  .yir-swatch.yir-l1 { opacity: 0.25; }
+  .yir-swatch.yir-l2 { opacity: 0.5; }
+  .yir-swatch.yir-l3 { opacity: 0.75; }
+
   .yir-l1,
   .yir-l2,
   .yir-l3,
