@@ -16,4 +16,12 @@ formats:
       name: OR Books
     type: Digital Book
     library_item_id: '1879'
+    edition_iri: https://www.wikidata.org/wiki/Q142855724
+  - isbn13: '9781682194263'
+    pages: 360
+    language: English
+    publisher:
+      name: OR Books
+    type: Paperback
+    edition_iri: https://www.wikidata.org/wiki/Q142855725
 ---
