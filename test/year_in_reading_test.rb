@@ -40,8 +40,16 @@ class YearInReadingTest < Minitest::Test
   def test_books_read_in_parallel
     books = [book("A", "2025-01-01", "2025-01-10"), book("B", "2025-01-05", "2025-01-06"), book("C", "2025-01-06", "2025-01-20")]
     p = YearInReading.reading(books, 2025)["in_parallel"]
-    assert_equal 3, p["most"]
-    assert_equal "2025-01-06", p["first_day_at_most"]
+    assert_equal 2, p["most"]
+    assert_equal "2025-01-05", p["first_day_at_most"]
+    assert_equal 365, p["by_day"].size
+  end
+
+  def test_finishing_one_book_and_starting_the_next_the_same_day_is_not_two_at_once
+    books = [book("A", "2025-01-01", "2025-01-05"), book("B", "2025-01-05", "2025-01-09"), book("C", "2025-01-12", "2025-01-12")]
+    p = YearInReading.reading(books, 2025)["in_parallel"]
+    assert_equal 1, p["most"]
+    assert_equal 1, p["by_day"][11] # C, read in a day
   end
 
   def test_reviews_are_counted_by_the_year_they_were_written

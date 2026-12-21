@@ -105,12 +105,21 @@ module YearInReading
 
   def brief(book) = { "title" => book.title, "days" => book.days_to_finish }
 
-  # The most books in progress on one day, and the average over the year.
+  # Books in progress on each day, the most on one day, and the average.
+  # A book counts from the day it was started to the day before it was
+  # finished, so finishing one book and starting the next on the same day
+  # isn't two at once. A book started and finished on one day counts on it.
   def parallel(books, range)
-    counts = range.map { |d| [d, books.count { |b| b.started <= d && d <= b.finished }] }
+    counts = range.map { |d| [d, books.count { |b| in_progress?(b, d) }] }
     max = counts.map(&:last).max.to_i
     { "most" => max, "first_day_at_most" => counts.find { |_, c| c == max }&.first&.iso8601,
-      "average" => (counts.sum(&:last).to_f / counts.size).round(2) }
+      "average" => (counts.sum(&:last).to_f / counts.size).round(2), "by_day" => counts.map(&:last) }
+  end
+
+  def in_progress?(book, day)
+    return day == book.started if book.started == book.finished
+
+    book.started <= day && day < book.finished
   end
 
   def weekday_averages(listened, covered)
