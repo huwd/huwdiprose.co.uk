@@ -18,8 +18,8 @@
 @prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix schema: <https://schema.org/> .
-@prefix hd:     <https://www.huwdiprose.co.uk/ns/book#> .
-@prefix old:    <https://www.huwdiprose.co.uk/ns/deprecated#> .
+@prefix hd:     <https://huwdiprose.co.uk/ns/book#> .
+@prefix old:    <https://huwdiprose.co.uk/ns/deprecated#> .
 
 hd:BookRecordShape
   a sh:NodeShape ;
@@ -210,12 +210,12 @@ hd:FilenameDateShape
     sh:message "a reviewed book's filename date must be its date_finished" ;
     sh:select """
       SELECT $this ?value WHERE {
-        $this <https://www.huwdiprose.co.uk/ns/book#filenameDate> ?fd .
+        $this <https://huwdiprose.co.uk/ns/book#filenameDate> ?fd .
         $this <https://schema.org/endTime> ?value .
         FILTER (SUBSTR(STR(?value), 1, 10) != STR(?fd))
-        $this <https://www.huwdiprose.co.uk/ns/book#hasReviewText> ?reviewed .
+        $this <https://huwdiprose.co.uk/ns/book#hasReviewText> ?reviewed .
         FILTER (?reviewed)
-        $this <https://www.huwdiprose.co.uk/ns/book#categories> ?categories .
+        $this <https://huwdiprose.co.uk/ns/book#categories> ?categories .
         FILTER (CONTAINS(STR(?categories), "review book"))
       }
     """ ;

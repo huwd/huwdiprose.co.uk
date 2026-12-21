@@ -7,7 +7,7 @@
 # Values already in the environment win.
 module UserAgent
   NAME    = "huwdiprose-book-pipeline"
-  CONTACT = "https://www.huwdiprose.co.uk/; https://www.wikidata.org/wiki/User:Huw_Diprose"
+  CONTACT = "https://huwdiprose.co.uk/; https://www.wikidata.org/wiki/User:Huw_Diprose"
 
   module_function
 
