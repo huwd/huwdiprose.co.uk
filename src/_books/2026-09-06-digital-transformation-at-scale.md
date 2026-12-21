@@ -15,6 +15,7 @@ formats:
     isbn13: '9781907994807'
     library_item_id: '450'
     language: English
+    edition_iri: https://www.wikidata.org/wiki/Q142856210
   - type: Paperback
     isbn13: '9781907994784'
     language: English
