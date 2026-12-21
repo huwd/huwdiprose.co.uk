@@ -6,8 +6,18 @@ require_relative 'wikidata_writer'
 #   { "people" => [{ "qid" => "Q1", "name" => "...", "changes" => [
 #       { "add" => "P244", "value_type" => "string", "value" => "n123",
 #         "references" => [{ "P854" => url, "P813" => "+2026-12-19T00:00:00Z" }] },
-#       { "reference_existing" => "P106", "value" => "Q188094", "references" => [...] }
+#       { "reference_existing" => "P106", "value" => "Q188094", "references" => [...] },
+#       { "add" => "P123", "value" => "Q7190491",
+#         "qualifiers" => [{ "property" => "P1932", "value_type" => "string", "value" => "Picador UK" }],
+#         "references" => [...] },
+#       { "add" => "P123", "value_type" => "somevalue",
+#         "qualifiers" => [{ "property" => "P1932", "value_type" => "string", "value" => "SNR Audio" }] }
 #   ] }] }
+#
+# "qualifiers" are written only with a new statement. "somevalue" is
+# Wikidata's "unknown value": it matches an existing unknown value only
+# when that statement has the same qualifiers, so each credited name gets
+# one statement.
 #
 # "add" creates the statement with its references, or, when the item
 # already has that value, adds only the references it lacks.
@@ -17,9 +27,10 @@ require_relative 'wikidata_writer'
 # reference URL (P854).
 class ItemImprover < WikidataWriter
   Step = Struct.new(:qid, :kind, :property, :value, :statement_id, :references, :value_type, :unit, :precision,
-                    keyword_init: true) do
+                    :qualifiers, keyword_init: true) do
     def describe
-      what = "#{property} #{value}"
+      what = "#{property} #{value_type == 'somevalue' ? 'unknown value' : value}"
+      what += " (#{Array(qualifiers).map { |q| "#{q['property']} #{q['value'].inspect}" }.join(', ')})" if Array(qualifiers).any?
       case kind
       when :create    then "+ #{what}#{references.any? ? " with #{references.size} reference(s)" : ''}"
       when :reference then "+ #{references.size} reference(s) on existing #{what}"
@@ -35,10 +46,17 @@ class ItemImprover < WikidataWriter
       prop  = c['add'] || c['reference_existing']
       value = c['value']
       refs  = Array(c['references'])
-      found = Array(existing[prop]).find { |s| same_value?(s.dig('value', 'content'), value) }
+      quals = Array(c['qualifiers'])
+      found = Array(existing[prop]).find do |s|
+        if c['value_type'] == 'somevalue'
+          s.dig('value', 'type') == 'somevalue' && same_qualifiers?(s['qualifiers'], quals)
+        else
+          s.dig('value', 'type') != 'somevalue' && same_value?(s.dig('value', 'content'), value)
+        end
+      end
 
       if found.nil?
-        Step.new(qid:, kind: :create, property: prop, value:, references: refs,
+        Step.new(qid:, kind: :create, property: prop, value:, references: refs, qualifiers: quals,
                  value_type: c['value_type'] || guess_type(value), unit: c['unit'], precision: c['precision'])
       else
         have = Array(found['references']).flat_map { |r| r['parts'] }.select { |p| p.dig('property', 'id') == 'P854' }
@@ -58,6 +76,16 @@ class ItemImprover < WikidataWriter
       v.to_s.sub(%r{/\z}, '').sub(/\A\+(?=\d+(\.\d+)?\z)/, '')
     end
     norm.(content) == norm.(value)
+  end
+
+  def self.same_qualifiers?(have, want)
+    pairs = lambda do |qs|
+      Array(qs).map do |q|
+        prop, val = q.values_at('property', 'value')
+        [prop.is_a?(Hash) ? prop['id'] : prop, (val.is_a?(Hash) ? val['content'] : val).to_s]
+      end.sort
+    end
+    pairs.(have) == pairs.(want)
   end
 
   def self.guess_type(value) = value.to_s.match?(/\AQ\d+\z/) ? 'qid' : 'string'
@@ -85,8 +113,10 @@ class ItemImprover < WikidataWriter
       case step.kind
       when :create
         statement = { property: { id: step.property },
-                      value: { type: 'value', content: build_value_content(step.to_h.slice(:value_type, :value, :unit, :precision)
-                                                                                .transform_keys(&:to_s)) } }
+                      value: build_value(step.to_h.slice(:value_type, :value, :unit, :precision).transform_keys(&:to_s)) }
+        if Array(step.qualifiers).any?
+          statement[:qualifiers] = step.qualifiers.map { |q| { property: { id: q['property'] }, value: build_value(q) } }
+        end
         statement[:references] = build_references(step.references) if step.references.any?
         r = write { api.post_item_statement(step.qid, { statement:, comment: @summary }) }
         raise "Wikidata API error #{r.code}: #{r.body}" unless r.code.to_i == 201
