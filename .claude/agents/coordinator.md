@@ -96,7 +96,7 @@ Before the first stage, read the frontmatter of a `_books/` file and check:
 - `work_iri` should be a complete Wikidata IRI (`Q` followed by digits). If it is an empty placeholder (`https://www.wikidata.org/wiki/Q`), search Wikidata for the work:
 
   ```bash
-  curl -s -A "huwdiprose-book-pipeline/coordinator (https://www.huwdiprose.co.uk/; https://www.wikidata.org/wiki/User:Huw_Diprose)" -G "https://www.wikidata.org/w/api.php" \
+  curl -s -A "huwdiprose-book-pipeline/coordinator (https://huwdiprose.co.uk/; https://www.wikidata.org/wiki/User:Huw_Diprose)" -G "https://www.wikidata.org/w/api.php" \
     --data-urlencode action=wbsearchentities --data-urlencode "search={title}" \
     --data-urlencode language=en --data-urlencode limit=10 --data-urlencode format=json
   ```

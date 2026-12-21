@@ -33,8 +33,8 @@ module BookValidation
   REVIEWS  = File.join(ROOT, "src/_reviews")
   CONTEXT  = File.join(ROOT, "schema/book.context.jsonld")
   SHAPES   = File.join(ROOT, "schema/book.shapes.ttl")
-  SITE     = "https://www.huwdiprose.co.uk"
-  UNMAPPED = "https://www.huwdiprose.co.uk/ns/unmapped#"
+  SITE     = "https://huwdiprose.co.uk"
+  UNMAPPED = "https://huwdiprose.co.uk/ns/unmapped#"
   FILENAME = /\A(\d{4})-(\d{2})-(\d{2})-(.+)\.md\z/
   SAMPLE   = 3 # files listed under each summary line without --full
 
@@ -208,7 +208,7 @@ module BookValidation
         if mode == "--turtle"
           puts record.graph.dump(:turtle, prefixes: {
             schema: "https://schema.org/", xsd: "http://www.w3.org/2001/XMLSchema#",
-            hd: "https://www.huwdiprose.co.uk/ns/book#", old: "https://www.huwdiprose.co.uk/ns/deprecated#",
+            hd: "https://huwdiprose.co.uk/ns/book#", old: "https://huwdiprose.co.uk/ns/deprecated#",
             unmapped: UNMAPPED,
           })
         else

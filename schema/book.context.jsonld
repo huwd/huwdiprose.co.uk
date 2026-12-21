@@ -1,11 +1,11 @@
 {
   "@context": {
     "@version": 1.1,
-    "@vocab": "https://www.huwdiprose.co.uk/ns/unmapped#",
+    "@vocab": "https://huwdiprose.co.uk/ns/unmapped#",
     "schema": "https://schema.org/",
     "xsd": "http://www.w3.org/2001/XMLSchema#",
-    "hd": "https://www.huwdiprose.co.uk/ns/book#",
-    "old": "https://www.huwdiprose.co.uk/ns/deprecated#",
+    "hd": "https://huwdiprose.co.uk/ns/book#",
+    "old": "https://huwdiprose.co.uk/ns/deprecated#",
 
     "title": "schema:name",
     "subtitle": "http://www.wikidata.org/prop/direct/P1680",
