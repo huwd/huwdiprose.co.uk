@@ -25,6 +25,19 @@ class WikidataWriterTest < Minitest::Test
     refute built.key?(:references)
   end
 
+  def test_unknown_value_carries_the_printed_name
+    stmts = [{ "property" => "P2438", "value_type" => "somevalue",
+               "qualifiers" => [{ "property" => "P1932", "value_type" => "string", "value" => "Mikhail Sen" }] }]
+    built = writer.send(:build_statements, stmts)["P2438"].first
+    assert_equal({ type: "somevalue" }, built[:value])
+    assert_equal [{ property: { id: "P1932" }, value: { type: "value", content: "Mikhail Sen" } }], built[:qualifiers]
+  end
+
+  def test_statements_without_qualifiers_have_none
+    built = writer.send(:build_statements, [{ "property" => "P31", "value_type" => "qid", "value" => "Q3331189" }])["P31"].first
+    refute built.key?(:qualifiers)
+  end
+
   def gate(level, data = {})
     fake = Object.new
     fake.define_singleton_method(:proposal) { |_| ["x", "y", level] }
