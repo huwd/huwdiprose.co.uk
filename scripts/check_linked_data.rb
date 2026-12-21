@@ -209,16 +209,27 @@ def http_mode(base, sample)
     check("#{name}: Link advertises both data formats") do
       r['link'].to_s.include?('type="text/turtle"') && r['link'].to_s.include?('type="application/ld+json"')
     end
+  end
+  # Deployed Pages sends no ETag on HTML (local wrangler does), so only
+  # the data formats must have one; HTML is revalidated when it has one.
+  [['Turtle', turtle], ['JSON-LD', jsonld]].each do |name, r|
     check("#{name}: has an ETag") { !r['etag'].to_s.empty? }
   end
-  check('each representation has its own ETag') { [turtle, jsonld, html].map { |r| r['etag'] }.uniq.size == 3 }
+  check('each representation has its own ETag') do
+    etags = [turtle, jsonld, html].map { |r| r['etag'] }.compact
+    etags.size >= 2 && etags.uniq.size == etags.size
+  end
 
   %w[text/turtle application/ld+json text/html].each do |accept|
     etag = request(URI(page), accept: accept)['etag']
+    if etag.nil? && accept == 'text/html'
+      puts '  note HTML has no ETag here (deployed Pages omits it), so no 304 check'
+      next
+    end
     again = request(URI(page), accept: accept, headers: { 'If-None-Match' => etag })
     check("#{accept}: If-None-Match with its own ETag gives 304") { again.code == '304' && again.body.to_s.empty? }
   end
-  cross = request(URI(page), accept: 'text/html', headers: { 'If-None-Match' => turtle['etag'] })
+  cross = request(URI(page), accept: 'text/html', headers: { 'If-None-Match' => turtle['etag'].to_s })
   check("HTML request with the Turtle ETag isn't validated (200 HTML)") { cross.code == '200' && type_of(cross) == 'text/html' }
 
   head = request(URI(page), accept: 'text/turtle', method: Net::HTTP::Head)
