@@ -23,6 +23,7 @@ formats:
       name: Penguin
     translators:
       - Martin Aitken
+    edition_iri: https://www.wikidata.org/wiki/Q142850027
 ---
 
 So this book is intentionally confusing. Which is forgiveable as it's very short. I feel fine being asked to sit in discomfort so long as I know it's not going to be that way for all my reading time across a week or more.

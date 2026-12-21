@@ -18,6 +18,7 @@ formats:
     library_item_id: 5b6aea78-acbe-4397-a7e1-bcce459b1f8e
     translators:
       - David French
+    edition_iri: https://www.wikidata.org/wiki/Q142849990
 title: Time of Contempt
 rating: 3
 ---

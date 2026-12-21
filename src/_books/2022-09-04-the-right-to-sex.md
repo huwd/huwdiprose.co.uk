@@ -10,6 +10,7 @@ formats:
     publisher:
       name: Bloomsbury Publishing
     isbn13: '9781526612540'
+    edition_iri: https://www.wikidata.org/wiki/Q142850003
 date_started: "2022-08-17T00:00:00Z"
 rating: 5
 work_iri: https://www.wikidata.org/wiki/Q109967298

@@ -24,6 +24,7 @@ formats:
       name: Blackstone Publishing
     translators:
       - Ann Goldstein
+    edition_iri: https://www.wikidata.org/wiki/Q142850029
 ---
 
 I came to this series too late.

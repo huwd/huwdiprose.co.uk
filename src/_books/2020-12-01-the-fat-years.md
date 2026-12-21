@@ -16,6 +16,7 @@ formats:
     library_item_id: 0f522c8e-4252-4c1e-b51d-72040616e98a
     translators:
       - Michael S. Duke
+    edition_iri: https://www.wikidata.org/wiki/Q142849983
 title: The Fat Years
 rating: 3
 date: 2021-04-28

@@ -11,6 +11,7 @@ formats:
       name: Vintage
     language: English
     pages: 352
+    edition_iri: https://www.wikidata.org/wiki/Q142849980
 title: Persepolis I & II
 rating: 4
 ---

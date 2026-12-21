@@ -18,6 +18,7 @@ formats:
     library_item_id: ee90d3a2-9c67-4d4f-9daa-77ac8f55fbdd
     translators:
       - Danusia Stok
+    edition_iri: https://www.wikidata.org/wiki/Q142849989
 title: Blood of Elves
 rating: 3
 ---

@@ -14,6 +14,7 @@ formats:
     publisher:
       name: Hachette Audio UK
     library_item_id: 285f8a7f-f1bd-4269-88c1-64a5c55690e9
+    edition_iri: https://www.wikidata.org/wiki/Q142849982
 title: Where the Crawdads Sing
 rating: 3
 date: 2021-04-28

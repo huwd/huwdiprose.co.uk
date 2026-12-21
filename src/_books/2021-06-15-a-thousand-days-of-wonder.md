@@ -10,6 +10,7 @@ formats:
     type: Paperback
     publisher:
       name: Avery Publishing Group
+    edition_iri: https://www.wikidata.org/wiki/Q142849986
 date_started: "2021-06-15T00:00:00Z"
 work_iri: https://www.wikidata.org/wiki/Q114051368
 ---

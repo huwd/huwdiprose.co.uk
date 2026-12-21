@@ -17,5 +17,6 @@ formats:
       name: Penguin Audio
     type: Audiobook
     library_item_id: 5b15bafe-4293-4831-871a-d57c83edbafd
+    edition_iri: https://www.wikidata.org/wiki/Q142850010
 ---
 

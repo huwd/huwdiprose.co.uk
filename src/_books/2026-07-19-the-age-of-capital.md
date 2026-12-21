@@ -19,6 +19,7 @@ formats:
     runtime: 13 hours and 51 minutes
     type: Audiobook
     library_item_id: dbcd2c77-cb6a-4623-96e8-e15cf89ebe83
+    edition_iri: https://www.wikidata.org/wiki/Q142850038
 ---
 
 Another explosive introduction heralds this book, a cavalcade of ideas that burst off the page in dense and lively prose.

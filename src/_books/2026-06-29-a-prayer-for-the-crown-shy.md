@@ -20,6 +20,7 @@ formats:
       name: Macmillan Audio
     type: Audiobook
     library_item_id: 3531ee83-ed17-48e0-bb99-611341248371
+    edition_iri: https://www.wikidata.org/wiki/Q142850033
 ---
 
 A short, beautiful follow-on.

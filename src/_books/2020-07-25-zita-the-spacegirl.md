@@ -14,6 +14,7 @@ formats:
       name: First Second
     language: English
     pages: 192
+    edition_iri: https://www.wikidata.org/wiki/Q142849974
 title: Zita the Spacegirl
 rating: 5
 date: 2020-09-29

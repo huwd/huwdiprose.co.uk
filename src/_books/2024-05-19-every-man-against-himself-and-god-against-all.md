@@ -20,4 +20,5 @@ formats:
       name: Vintage Digital
     translators:
       - Michael Hofmann
+    edition_iri: https://www.wikidata.org/wiki/Q142850005
 ---

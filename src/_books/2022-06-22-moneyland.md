@@ -17,4 +17,5 @@ formats:
     language: English
     publisher:
       name: QUEST from W. F. Howes Ltd
+    edition_iri: https://www.wikidata.org/wiki/Q142850002
 ---

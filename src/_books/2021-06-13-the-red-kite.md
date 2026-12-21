@@ -11,6 +11,7 @@ formats:
     publisher:
       name: Arlequin Press
     isbn13: '9781905268030'
+    edition_iri: https://www.wikidata.org/wiki/Q142849960
 date_started: "2021-04-12T00:00:00Z"
 rating: 5
 work_iri: https://www.wikidata.org/wiki/Q114051789

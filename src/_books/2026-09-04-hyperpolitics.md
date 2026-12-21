@@ -22,6 +22,7 @@ formats:
       name: Brilliance Audio
     type: Audiobook
     library_item_id: 153a02ab-0b8e-4b34-9f23-a4289f556ab4
+    edition_iri: https://www.wikidata.org/wiki/Q142850053
 ---
 
 Part of writing these reviews is an attempt to make the things I read stick.

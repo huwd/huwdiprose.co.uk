@@ -22,6 +22,7 @@ formats:
       name: Penguin
     type: Audiobook
     library_item_id: a46bbf9f-72e5-47b1-bc9f-8a56c05cfcec
+    edition_iri: https://www.wikidata.org/wiki/Q142849963
 ---
 
 Starting as a history of bonds it's a good romp through what can be done with good finance.
