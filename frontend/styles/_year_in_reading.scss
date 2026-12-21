@@ -1,0 +1,180 @@
+// The year-in-reading page (#393). Its charts are single-series SVG in the
+// accent colour; the contributions graph steps from the faint paper to the
+// full accent in four levels, mixed from the same two tokens in both modes.
+
+.year-in-reading {
+  --yir-l0: var(--paper-2);
+  --yir-l1: color-mix(in oklab, var(--accent) 30%, var(--paper-2));
+  --yir-l2: color-mix(in oklab, var(--accent) 55%, var(--paper-2));
+  --yir-l3: color-mix(in oklab, var(--accent) 78%, var(--paper-2));
+  --yir-l4: var(--accent);
+
+  figure {
+    margin: var(--s-5) 0;
+  }
+
+  figcaption {
+    color: var(--ink-2);
+    margin-bottom: var(--s-2);
+  }
+
+  details {
+    margin-bottom: var(--s-5);
+  }
+
+  table {
+    font-variant-numeric: tabular-nums;
+  }
+
+  cite {
+    font-style: italic;
+  }
+}
+
+.yir-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: var(--s-4);
+  margin: var(--s-6) 0;
+
+  div {
+    border-top: var(--rule) solid var(--rule-faint);
+    padding-top: var(--s-2);
+  }
+
+  dt {
+    color: var(--ink-2);
+    font-size: var(--text-min);
+  }
+
+  dd {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+}
+
+.yir-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.yir-scroll {
+  overflow-x: auto;
+
+  .yir-chart {
+    min-width: 40rem;
+  }
+}
+
+.yir-mark,
+.yir-dot {
+  fill: var(--accent);
+}
+
+.yir-dot {
+  stroke: var(--paper);
+  stroke-width: 2px;
+}
+
+.yir-line {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2px;
+  stroke-linejoin: round;
+}
+
+.yir-wash {
+  fill: var(--accent);
+  opacity: 0.1;
+}
+
+.yir-baseline,
+.yir-grid {
+  stroke: var(--rule-faint);
+  stroke-width: 1px;
+}
+
+.yir-axis {
+  fill: var(--ink-2);
+  font-size: 11px;
+}
+
+.yir-value {
+  fill: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.yir-cell,
+.yir-swatch {
+  fill: var(--yir-l0);
+  background: var(--yir-l0);
+}
+
+.yir-l1 { fill: var(--yir-l1); background: var(--yir-l1); }
+.yir-l2 { fill: var(--yir-l2); background: var(--yir-l2); }
+.yir-l3 { fill: var(--yir-l3); background: var(--yir-l3); }
+.yir-l4 { fill: var(--yir-l4); background: var(--yir-l4); }
+
+.yir-cell-none {
+  fill: none;
+  background: none;
+  stroke: var(--rule-faint);
+  stroke-width: 1px;
+  outline: var(--rule-thin) solid var(--rule-faint);
+  outline-offset: -1px;
+}
+
+.yir-legend {
+  display: flex;
+  align-items: center;
+  gap: var(--s-1);
+  color: var(--ink-2);
+  font-size: var(--text-min);
+}
+
+.yir-swatch {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 2px;
+}
+
+.yir-swatch.yir-cell-none {
+  margin-left: var(--s-3);
+}
+
+.yir-note {
+  color: var(--ink-2);
+  font-size: var(--text-min);
+}
+
+.yir-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--s-5);
+}
+
+.yir-count {
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (forced-colors: active) {
+  .yir-mark,
+  .yir-dot,
+  .yir-l1,
+  .yir-l2,
+  .yir-l3,
+  .yir-l4 {
+    fill: CanvasText;
+  }
+
+  .yir-l1 { fill-opacity: 0.25; }
+  .yir-l2 { fill-opacity: 0.5; }
+  .yir-l3 { fill-opacity: 0.75; }
+}
