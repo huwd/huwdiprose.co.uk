@@ -206,7 +206,8 @@ class WikidataWriter
   def build_statements(stmts)
     stmts.group_by { |s| s['property'] }.transform_values do |group|
       group.map do |s|
-        statement = { property: { id: s['property'] }, value: { type: 'value', content: build_value_content(s) } }
+        statement = { property: { id: s['property'] }, value: build_value(s) }
+        statement[:qualifiers] = s['qualifiers'].map { |q| { property: { id: q['property'] }, value: build_value(q) } } if s['qualifiers']
         statement[:references] = build_references(s['references']) if s['references']
         statement
       end
@@ -245,6 +246,15 @@ class WikidataWriter
                         "before creating it. Nothing was written."
     end
     warn "  ⚠ creating with notability #{n2}: #{reason}"
+  end
+
+  # "somevalue" is Wikidata's "unknown value": someone holds the role but no
+  # item names them. Pair it with an "object named as" (P1932) qualifier to
+  # keep the name as printed, e.g. a narrator not yet on Wikidata.
+  def build_value(stmt)
+    return { type: 'somevalue' } if stmt['value_type'] == 'somevalue'
+
+    { type: 'value', content: build_value_content(stmt) }
   end
 
   def build_value_content(stmt)
