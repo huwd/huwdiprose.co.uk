@@ -67,6 +67,17 @@ rescue JSON::ParserError
   nil
 end
 
+# The Review node from the page's JSON-LD @graph, with the nodes it refers
+# to (itemReviewed, author, reviewRating) put in place of their @id
+# references, so checks can read e.g. review.dig('author', 'name').
+def review_node(html)
+  graph = json_ld(html)&.fetch('@graph', nil) or return nil
+  by_id = graph.to_h { [_1['@id'], _1] }
+  review = graph.find { _1['@type'] == 'Review' } or return nil
+  resolve = ->(ref) { ref.is_a?(Hash) && ref['@id'] ? by_id.fetch(ref['@id'], ref) : ref }
+  review.transform_values { |v| v.is_a?(Array) ? v.map(&resolve) : resolve.(v) }
+end
+
 # Shared feature checks any "post-like" page (book, review, weeknote) should
 # pass. canonical_path derives from the page's own known output file, so it
 # can't drift out of sync with what's actually being tested.
@@ -191,11 +202,11 @@ PAGES = [
       # is the point.
       ['JSON-LD is not HTML-escaped (raw quotes, not &quot;)', ->(html) { html.include?('"@type":"Review"') }],
       ['JSON-LD itemReviewed matches the book title',
-       ->(html) { json_ld(html)&.dig('itemReviewed', 'name') == 'Whale' }],
+       ->(html) { review_node(html)&.dig('itemReviewed', 'name') == 'Whale' }],
       ['JSON-LD reviewRating.ratingValue matches the page\'s rating',
-       ->(html) { json_ld(html)&.dig('reviewRating', 'ratingValue') == 4 }],
+       ->(html) { review_node(html)&.dig('reviewRating', 'ratingValue') == 4 }],
       ['JSON-LD author is Huw Diprose, not the book\'s author',
-       ->(html) { json_ld(html)&.dig('author', 'name') == 'Huw Diprose' }],
+       ->(html) { review_node(html)&.dig('author', 'name') == 'Huw Diprose' }],
       feed_autodiscovery_check('/reviews/feed.xml'),
     ],
   },
@@ -214,7 +225,7 @@ PAGES = [
        }],
       ['shows each covered book\'s rating', ->(html) { html.scan('out of 5').size == 3 }],
       ['JSON-LD Review names the three books it covers',
-       ->(html) { Array(json_ld(html)&.dig('itemReviewed')).map { _1['name'] }.size == 3 }],
+       ->(html) { Array(review_node(html)&.dig('itemReviewed')).filter_map { _1['name'] }.size == 3 }],
       feed_autodiscovery_check('/reviews/feed.xml'),
     ],
   },
