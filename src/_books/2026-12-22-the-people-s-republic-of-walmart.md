@@ -20,5 +20,6 @@ formats:
     runtime: 7 hours and 35 minutes
     publisher:
       name: Tantor Audio
+    edition_iri: https://www.wikidata.org/wiki/Q142980009
 ---
 
