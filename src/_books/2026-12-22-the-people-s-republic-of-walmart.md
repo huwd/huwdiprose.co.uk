@@ -9,6 +9,8 @@ work_iri: https://www.wikidata.org/wiki/Q120467722
 categories: book
 version: 1.0.0
 date_started: '2026-12-12T13:26:10Z'
+rating: 4
+date_finished: '2026-12-22T23:08:04Z'
 formats:
   - type: Audiobook
     asin: '1515948919'
