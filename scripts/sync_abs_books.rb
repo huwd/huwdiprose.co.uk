@@ -50,7 +50,6 @@ IGNORE_IDS = %w[
   846a3ebd-fc69-4b10-8fe6-186cedaffb12
   bdb37a2e-12b8-490f-b3a8-df2e4932d167
   00370f03-8e03-4ab5-bdda-4384ecb01f69
-  783db8b8-f5b1-442d-9454-be3c0db3f743
   a11fdebd-bf0f-4117-a49a-68ee968f5ef9
   31532b7f-487a-46aa-9eae-a71624e4a3af
 ].freeze
