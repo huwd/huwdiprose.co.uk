@@ -4,7 +4,7 @@ title: Anti-Fascist Economics
 subtitle: In Defense of Affordability, Dignity, and Democracy
 authors:
 - Isabella Weber
-work_iri: https://www.wikidata.org/wiki/Q
+work_iri: https://www.wikidata.org/wiki/Q143185029
 categories: book
 version: 1.0.0
 date_started: '2026-12-28T17:41:27Z'
