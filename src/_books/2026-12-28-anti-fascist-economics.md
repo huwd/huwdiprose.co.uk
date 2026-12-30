@@ -1,0 +1,21 @@
+---
+layout: book
+title: Anti-Fascist Economics
+subtitle: In Defense of Affordability, Dignity, and Democracy
+authors:
+- Isabella Weber
+work_iri: https://www.wikidata.org/wiki/Q
+categories: book
+version: 1.0.0
+date_started: '2026-12-28T17:41:27Z'
+formats:
+- type: Audiobook
+  asin: B0HCV87SXP
+  library_item_id: d4ea81ed-3ba8-48de-9445-2aa43737fe45
+  narrators:
+  - Hillary Huber
+  runtime: 11 hours and 7 minutes
+  publisher:
+    name: Random House Audio
+---
+
