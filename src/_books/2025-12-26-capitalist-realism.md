@@ -19,7 +19,7 @@ formats:
     runtime: 4 hours and 10 minutes
     language: English
     publisher:
-      name: Watkins Publishing
+      name: Repeater Books
     edition_iri: https://www.wikidata.org/wiki/Q140237265
 ---
 
