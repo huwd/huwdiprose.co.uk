@@ -1,0 +1,73 @@
+{
+  "people": [
+    {
+      "qid": "Q140236355",
+      "name": "Why I'm No Longer Talking to White People About Race",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q138218859",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B06XGLP7NP?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Audible Studios for Bloomsbury"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850002",
+      "name": "Moneyland",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733651",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/152885599X?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "QUEST from W. F. Howes Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237262",
+      "name": "The Only Good Indians",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q122733651",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1004016875?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "QUEST from W. F. Howes Ltd"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
