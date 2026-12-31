@@ -41,6 +41,7 @@ Some edits were made by one-off scripts and are not in these files:
 - two UK editions, *Crack-Up Capitalism* and *How to Survive a Crisis*, moved from the US Penguin Audio item (Q40132019) to Penguin Books with P1932 "Penguin Audio". *The Witch's Heart* stays on the US item, because its ISBN (978-0-593) is a US one
 - the publication dates of *Recoding America* (2023-06-13) and *Capitalist Realism* (2024-01-04) were corrected from print edition dates
 - the new items listed below were created with the Wikidata API
+- *Material World* was moved from The Random House Group to Virgin Books (Q3138589), keeping P1932 "Virgin Digital", because Virgin Books has its own item
 
 ## New and merged publisher items
 
@@ -65,8 +66,8 @@ Duplicates merged on the same day:
 
 | Route | Editions |
 |---|---|
-| Existing item for the credited imprint | 164 |
-| Owning publisher with the imprint in P1932 | 49 |
+| Existing item for the credited imprint | 165 |
+| Owning publisher with the imprint in P1932 | 48 |
 | New publisher item | 5 |
 | Unknown value with the credit in P1932 | 2 |
 | **Total** | **220** |
@@ -75,7 +76,6 @@ Duplicates merged on the same day:
 
 ## Remaining work
 
-- *Material World* went to The Random House Group with P1932 "Virgin Digital", but Virgin Books (Q3138589) has an item and should be used instead.
 - Owners (P127) above Penguin Random House UK are recorded only on the global Penguin Random House item (Q2908540). A Bertelsmann UK Limited item was not created.
 - UK Penguin Audio has no item of its own. Its two editions can move to one if a MusicBrainz label or WikiProject consensus supports it.
 
