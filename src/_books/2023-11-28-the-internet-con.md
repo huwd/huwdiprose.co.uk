@@ -13,7 +13,7 @@ formats:
     narrators:
       - Cory Doctorow
     publisher:
-      name: Cordoc-Co LLC
+      name: Cory Doctorow
     language: English
     edition_iri: https://www.wikidata.org/wiki/Q123916723
 ---
