@@ -1,0 +1,23 @@
+{
+  "people": [
+    {
+      "qid": "Q39052974",
+      "name": "Repeater Books",
+      "changes": [
+        { "add": "P749", "value": "Q143469783",
+          "references": [ { "P854": "https://repeaterbooks.com/about/", "P813": "+2026-12-31T00:00:00Z" } ] }
+      ]
+    },
+    {
+      "qid": "Q140237265",
+      "name": "Capitalist Realism (audiobook)",
+      "changes": [
+        { "add": "P123", "value": "Q39052974",
+          "references": [
+            { "P854": "https://repeaterbooks.com/audiobooks/capitalist-realism-is-there-no-alternative-2/", "P813": "+2026-12-31T00:00:00Z" },
+            { "P854": "https://www.audible.co.uk/pd/Capitalist-Realism-Audiobook/B0CRF1P5CD", "P813": "+2026-12-31T00:00:00Z" }
+          ] }
+      ]
+    }
+  ]
+}
