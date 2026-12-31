@@ -3,7 +3,7 @@
 Draft publisher (P123) statements for the 220 audiobook editions that our records link to and that have no publisher on Wikidata.
 They follow the model proposed in #369 and on the WikiProject Books talk page on 21 December 2026.
 Nothing here has been written to Wikidata.
-The ready batch waits until at least 28 December 2026, a week after the talk page proposal.
+The talk page proposal had one reply, from Vicarage, which supported the imprint as credited and P1932 only when the credit differs. The week's wait ended on 28 December 2026.
 
 ## The rules
 
@@ -24,7 +24,7 @@ The ready batch waits until at least 28 December 2026, a week after the talk pag
 2. Run `bundle exec ruby scripts/improve_items.rb _data/proposed_publisher_changes/2026-12-28-audiobook-publishers-ready.json` under `with-secrets` to see the plan.
 3. Add `--write` only once the plan has been agreed.
 
-A dry run on 21 December 2026 planned 92 edits, with none already present.
+On 31 December 2026 the catalogue was fetched again for the 92 ready editions. Every credit matched, and none of the editions had gained a publisher. The retrieved dates are set to 31 December 2026, and a dry run planned 92 edits, with none already present.
 
 ## Status of the 220 editions
 
