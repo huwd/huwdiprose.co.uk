@@ -20,4 +20,12 @@ formats:
     translators:
       - Eli Friedman
     library_item_id: '1849'
+  - type: Paperback
+    isbn13: '9781836742951'
+    language: English
+    pages: 160
+    publisher:
+      name: Verso Books
+    translators:
+      - Eli Friedman
 ---
