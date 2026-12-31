@@ -1,0 +1,21 @@
+{
+  "people": [
+    {
+      "qid": "Q123916813",
+      "name": "How to Blow Up a Pipeline (audiobook)",
+      "changes": [
+        { "add": "P123", "value": "Q143469553",
+          "references": [ { "P854": "https://www.echopointbooks.com/products/how-to-blow-up-a-pipeline-audiobook", "P813": "+2026-12-31T00:00:00Z" } ] },
+        { "add": "P212", "value_type": "string", "value": "978-1-6666-8941-9",
+          "references": [ { "P854": "https://www.echopointbooks.com/products/how-to-blow-up-a-pipeline-audiobook", "P813": "+2026-12-31T00:00:00Z" } ] },
+        { "add": "P1476", "value_type": "monolingual_text", "value": { "text": "How to Blow Up a Pipeline", "language": "en" } },
+        { "add": "P1680", "value_type": "monolingual_text", "value": { "text": "Learning to Fight in a World on Fire", "language": "en" } },
+        { "add": "P407", "value": "Q1860" },
+        { "add": "P577", "value_type": "time", "value": "+2022-11-09T00:00:00Z", "precision": 11,
+          "references": [ { "P854": "https://api.audible.co.uk/1.0/catalog/products/B0BLTDLW6S?response_groups=product_details", "P813": "+2026-12-31T00:00:00Z" } ] },
+        { "add": "P2438", "value_type": "somevalue",
+          "qualifiers": [ { "property": "P1932", "value_type": "string", "value": "Brian Arens" } ] }
+      ]
+    }
+  ]
+}
