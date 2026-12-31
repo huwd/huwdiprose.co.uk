@@ -1,0 +1,803 @@
+{
+  "people": [
+    {
+      "qid": "Q107551407",
+      "name": "William Collins",
+      "changes": [
+        {
+          "add": "P966",
+          "value_type": "string",
+          "value": "8187fb42-4776-4fbb-87bd-4327e43840b5",
+          "references": [
+            {
+              "P854": "https://musicbrainz.org/label/8187fb42-4776-4fbb-87bd-4327e43840b5",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q143469553",
+      "name": "Echo Point Books & Media",
+      "changes": [
+        {
+          "add": "P966",
+          "value_type": "string",
+          "value": "f6972d9a-14cc-4875-91cf-ce0d4f88cb02",
+          "references": [
+            {
+              "P854": "https://musicbrainz.org/label/f6972d9a-14cc-4875-91cf-ce0d4f88cb02",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237184",
+      "name": "Clean Code",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469593",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B08X8JR5DB?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237188",
+      "name": "Clean Coder",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469593",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B08X8X3DN1?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850008",
+      "name": "Clean Architecture",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469593",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B08X8ZL22V?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236372",
+      "name": "Ancillary Mercy",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B014TE8M3E?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Little, Brown Audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236417",
+      "name": "The City We Became",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/140554290X?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Little, Brown Audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236460",
+      "name": "The Peregrine",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q107551407",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/0008388245?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237099",
+      "name": "Consider Phlebas",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B004EQUC4U?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Little, Brown Audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237100",
+      "name": "This Is Going to Hurt",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q2108217",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B071K6YYDN?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Macmillan Digital Audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237101",
+      "name": "The Player of Games",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B004EF2FXM?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Little, Brown Audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237103",
+      "name": "Use of Weapons",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B007O0J9BU?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Little, Brown Audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237141",
+      "name": "Butler to the World",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7248254",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B09TMB36H6?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Profile Audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237144",
+      "name": "Lavinia",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q2522363",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1473230683?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Gateway"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q123916853",
+      "name": "Journeys in the Wild",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q861799",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1409184463?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Seven Dials"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q123916512",
+      "name": "These Burning Stars",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q6648810",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0CCJXV15J?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Little, Brown Audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237171",
+      "name": "Ancestors",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q137121819",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1398500550?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Simon & Schuster Audio UK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237181",
+      "name": "The Unaccountability Machine",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7248254",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0CRJ2RHHH?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Profile Audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237653",
+      "name": "Nature's Ghosts",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q1586013",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0CWJ61BWX?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "HarperNorth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237183",
+      "name": "What Does Jeremy Think?",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q107551407",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/0008353158?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237182",
+      "name": "Lie of the Land",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q107551407",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0D5ZWZSG5?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237191",
+      "name": "Unmasked",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q1336200",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0C8B6XZ36?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Penguin Life"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237190",
+      "name": "Trials of Life",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q107551407",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0BHZVP718?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237208",
+      "name": "Abundance",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7248254",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0DVH6B4WZ?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Profile Audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237209",
+      "name": "The Wager",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q137121819",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0BPTJBSB6?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Simon & Schuster Audio UK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237232",
+      "name": "The New Age of Sexism",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q137121819",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0DD8YB6MG?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Simon & Schuster Audio UK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850021",
+      "name": "The Director",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7271329",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0DD9BG5FW?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "riverrun"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237235",
+      "name": "Glorious Exploits",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q1336200",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0CB8WRK5X?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Fig Tree"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q116192046",
+      "name": "Dark Matter",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q2108217",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B01HH0J9KW?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Macmillan Digital Audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237250",
+      "name": "End State",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q861799",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1398702218?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Trapeze"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237263",
+      "name": "Slow Horses",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q1232629",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0CP4GG9WX?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Baskerville"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237273",
+      "name": "A Thousand Ships",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q2108217",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1509888853?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Mantle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142849424",
+      "name": "Crisis Engineering",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q137249276",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0FMHRSC8X?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850059",
+      "name": "In the Realm of the Last Man",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q7248254",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0GWJ668TN?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Profile Audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850062",
+      "name": "Proto",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q107551407",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0D6HC4GK4?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850063",
+      "name": "The Nerd Reich",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q137121819",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0G6FFXZWX?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Simon & Schuster Audio UK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236452",
+      "name": "David Attenborough's New Life Stories",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q4834788",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B005HJBHR4?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "BBC Digital Audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142849426",
+      "name": "Designing Data-Intensive Applications, 2nd Edition",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q41497708",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0GS3WVPP4?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Ascent Audio"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
