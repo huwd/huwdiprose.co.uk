@@ -16,7 +16,7 @@ formats:
     publisher:
       name: Verso Books
     type: Digital Book
-    edition_iri: https://www.wikidata.org/wiki/Q142838135
+    edition_iri: https://www.wikidata.org/wiki/Q143455127
     translators:
       - Eli Friedman
     library_item_id: '1849'
@@ -28,4 +28,5 @@ formats:
       name: Verso Books
     translators:
       - Eli Friedman
+    edition_iri: https://www.wikidata.org/wiki/Q143455120
 ---
