@@ -12,7 +12,7 @@ formats:
     narrators:
       - Kevin Pariseau
     publisher:
-      name: Audible Studios
+      name: Audible Frontiers
     language: English
     edition_iri: https://www.wikidata.org/wiki/Q140236416
 title: The Word for World is Forest
