@@ -1,0 +1,515 @@
+{
+  "people": [
+    {
+      "qid": "Q1336200",
+      "name": "Penguin Books",
+      "changes": [
+        {
+          "add": "P2622",
+          "value_type": "string",
+          "value": "00861590",
+          "references": [
+            {
+              "P854": "https://find-and-update.company-information.service.gov.uk/company/00861590",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        },
+        {
+          "add": "P749",
+          "value": "Q143469869",
+          "references": [
+            {
+              "P854": "https://find-and-update.company-information.service.gov.uk/company/00861590/persons-with-significant-control",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P580",
+              "value_type": "time",
+              "value": "+2013-07-01T00:00:00Z",
+              "precision": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q2908540",
+      "name": "Penguin Random House",
+      "changes": [
+        {
+          "add": "P355",
+          "value": "Q143469869",
+          "references": [
+            {
+              "P854": "https://find-and-update.company-information.service.gov.uk/company/00734421",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236275",
+      "name": "Educated",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B079C1S8ZH?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Cornerstone Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236363",
+      "name": "The Good Immigrant",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B071CQ77S3?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Cornerstone Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236412",
+      "name": "Vesper Flights",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1473564999?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Vintage Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142849983",
+      "name": "The Fat Years",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B005H0KP1M?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "RH AudioGo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140236451",
+      "name": "Atomic Habits",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1473565421?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Cornerstone Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237133",
+      "name": "Entangled Life",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/147358082X?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Vintage Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q123916845",
+      "name": "Material World",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0BSH71SB5?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Virgin Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q123916557",
+      "name": "Invisible Women",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1473569001?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Vintage Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q123915783",
+      "name": "Ultra-Processed People",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0BL1M9XCL?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Cornerstone Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q124274349",
+      "name": "Not the end of the world",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0C9R944N1?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Vintage Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850005",
+      "name": "Every Man for Himself and God against All",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0C6BDV23D?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Vintage Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237185",
+      "name": "We Are Free to Change the World",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0CDXVTJHN?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Vintage Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850014",
+      "name": "I Who Have Never Known Men",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1529191440?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Vintage Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237229",
+      "name": "David Attenborough's Life Stories",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B09DRFQL7Q?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "BBC Digital Audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237252",
+      "name": "The Future of Truth",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0DYF4C34C?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Vintage Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237260",
+      "name": "Pale Rider",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/1473585791?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Vintage Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q140237261",
+      "name": "On Tyranny",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B06WW6X2L7?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Vintage Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850028",
+      "name": "V13",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0DDLHVZBV?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Vintage Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850057",
+      "name": "The Memory Police",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0CK4ZDTKT?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Vintage Digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q142850066",
+      "name": "The Thinking Machine",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q143469871",
+          "references": [
+            {
+              "P854": "https://api.audible.co.uk/1.0/catalog/products/B0D9R4BQJ8?response_groups=product_details,contributors",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ],
+          "qualifiers": [
+            {
+              "property": "P1932",
+              "value_type": "string",
+              "value": "Vintage Digital"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
