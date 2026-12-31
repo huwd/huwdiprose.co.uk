@@ -1,0 +1,85 @@
+{
+  "people": [
+    {
+      "qid": "Q140237277",
+      "name": "Recoding America",
+      "changes": [
+        {
+          "add": "P123",
+          "value": "Q66425206",
+          "references": [
+            {
+              "P854": "https://www.audible.com/pd/Recoding-America-Audiobook/B0C5S4MHCN",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "Q123916723",
+      "name": "The Internet Con (audiobook)",
+      "changes": [
+        {
+          "add": "P11354",
+          "value_type": "string",
+          "value": "3491776366",
+          "references": [
+            {
+              "P854": "https://corydoctorow.bandcamp.com/album/the-internet-con-how-to-seize-the-means-of-computation",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        },
+        {
+          "add": "P123",
+          "value": "Q110436",
+          "references": [
+            {
+              "P854": "https://corydoctorow.bandcamp.com/album/the-internet-con-how-to-seize-the-means-of-computation",
+              "P813": "+2026-12-31T00:00:00Z"
+            },
+            {
+              "P854": "https://craphound.com/category/internetcon/",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        },
+        {
+          "add": "P1476",
+          "value_type": "monolingual_text",
+          "value": {
+            "text": "The Internet Con: How to Seize the Means of Computation",
+            "language": "en"
+          }
+        },
+        {
+          "add": "P407",
+          "value": "Q1860"
+        },
+        {
+          "add": "P577",
+          "value_type": "time",
+          "value": "+2023-09-05T00:00:00Z",
+          "precision": 11,
+          "references": [
+            {
+              "P854": "https://corydoctorow.bandcamp.com/album/the-internet-con-how-to-seize-the-means-of-computation",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        },
+        {
+          "add": "P2438",
+          "value": "Q110436",
+          "references": [
+            {
+              "P854": "https://corydoctorow.bandcamp.com/album/the-internet-con-how-to-seize-the-means-of-computation",
+              "P813": "+2026-12-31T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
