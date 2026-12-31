@@ -9,6 +9,7 @@ rating: 4
 formats:
   - type: Audiobook
     asin: B0BLTDLW6S
+    isbn13: '9781666689419'
     library_item_id: fe63040a-a753-4315-9ae7-8e56ef40cf61
     narrators:
       - Brian Arens
