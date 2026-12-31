@@ -11,6 +11,8 @@ The talk page proposal had one reply, from Vicarage, which supported the imprint
 - Each statement is referenced to the catalogue URL that the earlier ASIN and ISBN batches used, with the date it was retrieved.
 - Where the credit differs from the item's name, the statement carries object of statement named as (P1932) with the exact credit.
 - A name with no evidence behind it gets unknown value, with the credit in P1932.
+- The publisher is the one credited when the edition was published, and it is not changed afterwards. Mergers, sales, renames and closures are recorded on the publisher items: a dated parent organisation (P749) or owner (P127) when an imprint survives, and dissolved (P576) with replaced by (P1366) or merged into (P7888) when it does not. That keeps a trace from every edition to the company behind its publisher today, without editing editions after each deal. The trace shows corporate succession, not who holds the rights to a title now.
+- Catalogues rewrite publisher names after mergers, so the catalogue's credit is checked against the edition's ℗ line and its ISBN prefix and publication date. Where they show a different publisher at the time, that publisher is used, with the catalogue's credit in P1932. For example, two BBC titles from 2006 and 2008 now carry "(P) BBC Studios Distribution Ltd", but were published by BBC Audiobooks.
 
 ## Files
 
@@ -25,6 +27,18 @@ The talk page proposal had one reply, from Vicarage, which supported the imprint
 3. Add `--write` only once the plan has been agreed.
 
 On 31 December 2026 the catalogue was fetched again for the 92 ready editions. Every credit matched, and none of the editions had gained a publisher. The retrieved dates are set to 31 December 2026, and a dry run planned 92 edits, with none already present.
+
+## Second batch: the editions marked check
+
+On 31 December 2026, 64 of the 69 editions marked check were settled, in `2026-12-31-audiobook-publishers-checked.json`:
+
+- the two "duplicates to merge first" were not duplicates: Q2516668 is a former Leipzig publisher, and Q137621961 is the US HarperVoyager
+- a missing identifier on a publisher item doesn't block P123; it belongs to the work on publisher items
+- "Penguin" goes to Penguin Books (Q1336200). The ISBN prefixes identify the company behind the imprint, so they can't choose between Penguin imprints
+- "BBC Audio" goes to BBC Audiobooks (Q4834788, later AudioGO), which published those editions under its BBC Audio imprint
+- "Blackstone Audio, Inc." goes to Blackstone Audio (Q4923391), and "Blackstone Publishing" to Q116175101
+
+The other 5 (William Collins) need an item for the modern imprint. The table below still shows the statuses from 21 December.
 
 ## Status of the 220 editions
 
