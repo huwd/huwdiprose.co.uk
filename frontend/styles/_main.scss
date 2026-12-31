@@ -137,8 +137,8 @@ $flow: ".post, .listing, .specimen, .tool-sample, blockquote, .error-summary";
 	margin-top: var(--flow-after-heading);
 }
 
-:is(#{$flow}) > :is(figure, table, blockquote, hr, pre, form, .project-box, .specimen, .table-wrap, .tool-sample, .error-summary),
-:is(#{$flow}) > :is(figure, table, blockquote, hr, pre, form, .project-box, .specimen, .table-wrap, .tool-sample, .error-summary) + * {
+:is(#{$flow}) > :is(figure, table, blockquote, hr, pre, form, iframe, .project-box, .specimen, .table-wrap, .tool-sample, .error-summary),
+:is(#{$flow}) > :is(figure, table, blockquote, hr, pre, form, iframe, .project-box, .specimen, .table-wrap, .tool-sample, .error-summary) + * {
 	margin-top: var(--flow-break);
 }
 
@@ -214,6 +214,15 @@ img,
 video {
 	max-width: 100%;
 	height: auto;
+}
+
+// Video embeds fill the text column and keep their shape at any width
+iframe[src*="youtube.com/embed/"],
+iframe[src*="youtube-nocookie.com/embed/"] {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 9;
 }
 
 figcaption {
