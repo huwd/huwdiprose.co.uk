@@ -16,6 +16,6 @@
     "postcss-preset-env": "^11.6.3",
     "read-cache": "^1.0.2",
     "sass": "^2.3.0",
-    "wrangler": "^4.176.0"
+    "wrangler": "^4.177.0"
   }
 }
